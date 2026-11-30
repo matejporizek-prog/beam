@@ -1,51 +1,7 @@
 {
-  "generated_at": "2026-11-29T13:57:49+00:00",
+  "generated_at": "2026-11-30T16:33:24+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "premieres": [
-    {
-      "film_id": "prvni hvezda",
-      "title_cz": "První hvězda",
-      "title_en": "První hvězda",
-      "original_title": "První hvězda",
-      "year": 2026,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [
-        "Drama",
-        "Rodinný"
-      ],
-      "director": [
-        "Gabriela Sittová"
-      ],
-      "screenwriter": [
-        "Gabriela Sittová",
-        "Radek Pálka"
-      ],
-      "cast": [
-        "Tomáš Magnusek",
-        "Daniela Kolářová",
-        "Michaela Badinková",
-        "Jiří Štrébl",
-        "Igor Bareš",
-        "Sofie Filippi",
-        "Zdeněk Rohlíček",
-        "Václav Rašilov"
-      ],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": 1791792,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Prvn%C3%AD+hv%C4%9Bzda+2026",
-      "resolved": true,
-      "match_reason": "TMDb discover: upcoming CZ theatrical release",
-      "match_score": 1.0,
-      "resolved_at": "2026-10-09T11:39:40+00:00",
-      "release_date": "2026-11-29"
-    },
     {
       "film_id": "asterix a obelix kralovstvi nubie",
       "title_cz": "Asterix a Obelix: Království Núbie",
@@ -190,6 +146,48 @@
       "match_reason": "TMDb discover: upcoming CZ theatrical release",
       "match_score": 1.0,
       "resolved_at": "2026-11-02T13:05:04+00:00",
+      "release_date": "2026-12-03"
+    },
+    {
+      "film_id": "na vanoce se vratim",
+      "title_cz": "Na Vánoce se vrátím",
+      "title_en": "Karácsonyra megjövök",
+      "original_title": "Karácsonyra megjövök",
+      "year": 2026,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [
+        "Komedie"
+      ],
+      "director": [
+        "Gábor Herendi"
+      ],
+      "screenwriter": [
+        "Réka Divinyi"
+      ],
+      "cast": [
+        "Sándor Csányi",
+        "Rozi Lovas",
+        "Zara Krausz",
+        "Róza Tóth",
+        "Anna Szijártó",
+        "Szijártó Emma",
+        "Tibor Fehér",
+        "Imre Csuja"
+      ],
+      "production_company": [],
+      "poster_path": "/eQK8ptTctBg7B2477aS8FmXZUSf.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/toupzybci8A0EKshkf78OLkGNCD.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "12+",
+      "tmdb_id": 1708035,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Na+V%C3%A1noce+se+vr%C3%A1t%C3%ADm+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:20+00:00",
       "release_date": "2026-12-03"
     },
     {
@@ -777,6 +775,52 @@
       "release_date": "2026-12-10"
     },
     {
+      "film_id": "posledni sezona",
+      "title_cz": "Poslední sezóna",
+      "title_en": "The Last Season",
+      "original_title": "Posledná sezóna",
+      "year": 2026,
+      "synopsis": "Alan, chlapec vyrůstající u kolotočů, se snaží najít svou vlastní cestu a odlišit se od rodinných očekávání.",
+      "synopsis_language": "cs",
+      "runtime_min": 83,
+      "genres": [
+        "Drama",
+        "Romantický"
+      ],
+      "director": [
+        "Pavol Hirjak"
+      ],
+      "screenwriter": [
+        "Pavol Hirjak"
+      ],
+      "cast": [
+        "Tadeáš Moravec",
+        "Mária Miklošková",
+        "Tomáš Havlínek",
+        "Broňa Kováčiková",
+        "Marko Igonda",
+        "Michal Soltész",
+        "František Beleš",
+        "Katka Krajčovičová"
+      ],
+      "production_company": [
+        "inframe pictures",
+        "FAMU"
+      ],
+      "poster_path": "/jxwZyhwkq7wpFxAfCxKgBOOOLo7.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "9puFrnjDd98",
+      "age_rating": "15+",
+      "tmdb_id": 1448030,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Posledn%C3%AD+sez%C3%B3na+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:16+00:00",
+      "release_date": "2026-12-10"
+    },
+    {
       "film_id": "avengers doomsday",
       "title_cz": "Avengers: Doomsday",
       "title_en": "Avengers: Doomsday",
@@ -1071,6 +1115,51 @@
       "release_date": "2026-12-25"
     },
     {
+      "film_id": "rodinne svatky",
+      "title_cz": "Rodinné svátky",
+      "title_en": "Family Xmas",
+      "original_title": "Родинне свято",
+      "year": 2026,
+      "synopsis": "Taras Hrynchenko, a lonely elderly war veteran, decides to cut all contacts with his family for reasons unbeknownst to anyone but himself. His eight-year-old son Mirchyk accidentally comes across a pile of unopened letters that the family has been trying to send to Taras for years, yet, as they were never able to trace him, the letters never reached their intended destination. However, after a surprising mishap, the family ultimately ends up together at the Christmas table. However, things aren't as idyllic as it seems, with the many unresolved conflicts and grievances threatening to undermine an idyllic reunion.",
+      "synopsis_language": "en",
+      "runtime_min": 120,
+      "genres": [
+        "Komedie",
+        "Drama"
+      ],
+      "director": [
+        "Denis Tarasov"
+      ],
+      "screenwriter": [
+        "Anna Halytzka"
+      ],
+      "cast": [
+        "Anna Birzul",
+        "Angelina Tekucheva",
+        "Lesia Samaieva",
+        "Nina Naboka",
+        "Andrii Ponomarenko",
+        "Viktor Zhdanov",
+        "Іоланта Богдюн",
+        "Olha Sumska"
+      ],
+      "production_company": [
+        "MO Films"
+      ],
+      "poster_path": "/56PXif3ZPvhngEEWEjp8DIJ7GTH.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1741037,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Rodinn%C3%A9+sv%C3%A1tky+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:20+00:00",
+      "release_date": "2026-12-25"
+    },
+    {
       "film_id": "the only living pickpocket in new york",
       "title_cz": "The Only Living Pickpocket in New York",
       "title_en": "The Only Living Pickpocket in New York",
@@ -1118,60 +1207,47 @@
       "release_date": "2026-12-25"
     },
     {
-      "film_id": "znenadani",
-      "title_cz": "Znenadání",
-      "title_en": "All of a Sudden",
-      "original_title": "急に具合が悪くなる",
+      "film_id": "bts world tour arirang in jakarta",
+      "title_cz": "BTS WORLD TOUR 'ARIRANG' In Jakarta",
+      "title_en": "BTS WORLD TOUR 'ARIRANG' In Jakarta",
+      "original_title": "BTS WORLD TOUR 'ARIRANG' In Jakarta",
       "year": 2026,
-      "synopsis": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
+      "synopsis": "End the year with a spectacular finale: BTS LIVE in cinemas. The record-breaking journey continues as BTS’s history-making tour across Asia makes its way to the big screen. Join BTS for the grand year-end finale in Jakarta in December and experience the breathtaking performances and electrifying energy of BTS’s stadium tour. Don't miss your chance to witness BTS WORLD TOUR 'ARIRANG' in all its glory in cinemas worldwide.",
       "synopsis_language": "en",
-      "runtime_min": 196,
+      "runtime_min": 195,
       "genres": [
-        "Drama"
+        "Hudební"
       ],
       "director": [
-        "Ryusuke Hamaguchi"
+        "Ha Jung-jae"
       ],
-      "screenwriter": [
-        "Ryusuke Hamaguchi",
-        "Léa Le Dimna"
-      ],
+      "screenwriter": [],
       "cast": [
-        "Virginie Efira",
-        "Tao Okamoto",
-        "Kyōzō Nagatsuka",
-        "Kodai Kurosaki",
-        "Jean-Charles Clichet",
-        "Marie Bunel",
-        "Romain Cottard",
-        "Marie Denarnaud"
+        "RM",
+        "Jin",
+        "SUGA",
+        "j-hope",
+        "Jimin",
+        "V",
+        "Jung Kook"
       ],
       "production_company": [
-        "Cinéfrance Studios",
-        "Office Shirous",
-        "Bitters End",
-        "Tarantula",
-        "Heimatfilm",
-        "ARTE France Cinéma",
-        "GapBusters",
-        "Same Player",
-        "Marignan Films",
-        "Fictive",
-        "Dauphin Films",
-        "Saudade Film"
+        "Trafalgar Releasing",
+        "HYBE",
+        "Bighit Music"
       ],
-      "poster_path": "/gniQjGg0LaLaiWQOqxdVJkMH0Jx.jpg",
+      "poster_path": "/gEMCs6RPDJFSAFkc9JXxhaL0AGV.jpg",
       "poster_fallback_url": "",
-      "backdrop_path": "/yF4vFj0BSle87KSuRLhtT1PPfvs.jpg",
-      "trailer_youtube_key": "2AxtdPvDojA",
-      "age_rating": "PG-13 (US)",
-      "tmdb_id": 1476614,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Znenad%C3%A1n%C3%AD+2026",
+      "backdrop_path": "",
+      "trailer_youtube_key": "xzTFYPnoum8",
+      "age_rating": "",
+      "tmdb_id": 1820088,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=BTS+WORLD+TOUR+%27ARIRANG%27+In+Jakarta+2026",
       "resolved": true,
       "match_reason": "TMDb discover: upcoming CZ theatrical release",
       "match_score": 1.0,
-      "resolved_at": "2026-11-02T13:05:05+00:00",
-      "release_date": "2026-12-25"
+      "resolved_at": "2026-11-30T16:33:21+00:00",
+      "release_date": "2026-12-29"
     },
     {
       "film_id": "kyvadlo",
@@ -1222,58 +1298,6 @@
       "release_date": "2026-12-31"
     },
     {
-      "film_id": "zivot zeny",
-      "title_cz": "Život ženy",
-      "title_en": "A Woman's Life",
-      "original_title": "La vie d'une femme",
-      "year": 2026,
-      "synopsis": "Gabrielle, a dedicated surgeon and head of a hospital department, is stretched thin by the weight of responsibility. There is little time left for her private life: a loving husband and a mother who depends on her care. Yet this is the life she wanted, the life she chose. When a novelist comes to observe her at work for a book, her balance begins to shift.",
-      "synopsis_language": "en",
-      "runtime_min": 98,
-      "genres": [
-        "Drama",
-        "Komedie"
-      ],
-      "director": [
-        "Charline Bourgeois-Tacquet"
-      ],
-      "screenwriter": [
-        "Charline Bourgeois-Tacquet"
-      ],
-      "cast": [
-        "Léa Drucker",
-        "Mélanie Thierry",
-        "Charles Berling",
-        "Laurent Capelluto",
-        "Marie-Christine Barrault",
-        "Yumi Narita",
-        "Suzanne de Baecque",
-        "Erri De Luca"
-      ],
-      "production_company": [
-        "ARTE France Cinéma",
-        "Les Films Pelléas",
-        "Versus Production",
-        "Auvergne-Rhône-Alpes Cinéma",
-        "La Femme qui aimait les films",
-        "Proximus",
-        "BeTV & Orange",
-        "RTBF"
-      ],
-      "poster_path": "/9xAYLvWZGASDKJZjt5XgvD7ugsn.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/rFST4zAaG20VSIxSvYO57nhkkV4.jpg",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": 1258181,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%BDivot+%C5%BEeny+2026",
-      "resolved": true,
-      "match_reason": "TMDb discover: upcoming CZ theatrical release",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-02T13:05:06+00:00",
-      "release_date": "2026-12-31"
-    },
-    {
       "film_id": "maso",
       "title_cz": "MASO",
       "title_en": "MEAT",
@@ -1316,6 +1340,54 @@
       "match_score": 1.0,
       "resolved_at": "2026-10-01T11:22:47+00:00",
       "release_date": "2027-01-01"
+    },
+    {
+      "film_id": "club kid",
+      "title_cz": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "year": 2026,
+      "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "synopsis_language": "en",
+      "runtime_min": 122,
+      "genres": [
+        "Komedie",
+        "Drama"
+      ],
+      "director": [
+        "Jordan Firstman"
+      ],
+      "screenwriter": [
+        "Jordan Firstman"
+      ],
+      "cast": [
+        "Jordan Firstman",
+        "Reggie Absolom",
+        "Cara Delevingne",
+        "Diego Calva",
+        "Kirby Howell-Baptiste",
+        "Colleen Camp",
+        "Vicki Pepperdine",
+        "Nigil Whyte"
+      ],
+      "production_company": [
+        "Topic Studios",
+        "Stay Gold Features",
+        "Rapt Films",
+        "Twin Productions"
+      ],
+      "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
+      "trailer_youtube_key": "guKEdb_iRXw",
+      "age_rating": "12+",
+      "tmdb_id": 1585239,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Club+Kid+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:19+00:00",
+      "release_date": "2027-01-07"
     },
     {
       "film_id": "jaroslav seifert v rytmu bezcasi",
@@ -1391,6 +1463,107 @@
       "resolved": true,
       "match_reason": "TMDb discover: upcoming CZ theatrical release",
       "match_score": 1.0,
+      "release_date": "2027-01-07"
+    },
+    {
+      "film_id": "memory of princess mumbi",
+      "title_cz": "Memory of Princess Mumbi",
+      "title_en": "Memory of Princess Mumbi",
+      "original_title": "Memory of Princess Mumbi",
+      "year": 2026,
+      "synopsis": "In 2093, filmmaker Kuve travels to Umata to document the aftermath of a war that revived ancient kingdoms. There, he meets Mumbi, who challenges him to make his film without the use of AI. As Kuve searches for his own voice, he begins to realize that even in a broken world, beauty can be found in the small human moments we often overlook.",
+      "synopsis_language": "en",
+      "runtime_min": 81,
+      "genres": [
+        "Vědeckofantastický",
+        "Romantický"
+      ],
+      "director": [
+        "Damien Hauser"
+      ],
+      "screenwriter": [
+        "Damien Hauser"
+      ],
+      "cast": [
+        "Shandra Apondi",
+        "Ibrahim Joseph",
+        "Samson Waithaka",
+        "Michael Garama",
+        "Damien Hauser",
+        "Newton Ronnoh",
+        "Fayrouz Gabriel",
+        "Jakob Fessler"
+      ],
+      "production_company": [
+        "Out of My Mind Films",
+        "Hauserfilm",
+        "Red Sea Fund"
+      ],
+      "poster_path": "/jHRUPGptt9fSalcDaxTfVYuUtp4.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/knhbKdKeJcDH6SegNC57si0UuGk.jpg",
+      "trailer_youtube_key": "Bz88MzLOHFw",
+      "age_rating": "12+",
+      "tmdb_id": 1520504,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Memory+of+Princess+Mumbi+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:15+00:00",
+      "release_date": "2027-01-07"
+    },
+    {
+      "film_id": "nezkrotne princezny",
+      "title_cz": "Nezkrotné princezny",
+      "title_en": "ViQueens",
+      "original_title": "ViQueens",
+      "year": 2026,
+      "synopsis": "Fearless Viking girls Ingrid and Hedvig defy tradition to return a stowaway boy to China. Their journey spans icy fjords, Byzantine intrigue, and the fabled Silk Road, blending Viking grit with ancient Chinese wisdom, unexpected alliances, and a touch of magic.",
+      "synopsis_language": "en",
+      "runtime_min": 87,
+      "genres": [
+        "Animovaný",
+        "Dobrodružný",
+        "Rodinný"
+      ],
+      "director": [
+        "Harald Zwart"
+      ],
+      "screenwriter": [
+        "Veslemøy Ruud Zwart",
+        "Harald Zwart"
+      ],
+      "cast": [
+        "Ella Purnell",
+        "Rita Ora",
+        "Steve Speirs",
+        "Anton Lesser",
+        "Alan Carr",
+        "Erling Haaland",
+        "Isaac Highams",
+        "Michele Moran"
+      ],
+      "production_company": [
+        "Sola Media",
+        "OPCM",
+        "Space Age Films",
+        "Zwart Arbeid",
+        "Gimpville AS",
+        "Vamonos Films",
+        "Rumba AS",
+        "Capelight Pictures"
+      ],
+      "poster_path": "/2C1Ywrg9hVWinGxUBH3XAbbxTzv.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/h4Et8b9q1CfybgpoffXilm2Rpjt.jpg",
+      "trailer_youtube_key": "tOsMimVMy2Y",
+      "age_rating": "U",
+      "tmdb_id": 1571521,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Nezkrotn%C3%A9+princezny+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:21+00:00",
       "release_date": "2027-01-07"
     },
     {
@@ -1487,6 +1660,51 @@
       "match_score": 1.0,
       "resolved_at": "2026-08-10T06:11:00+00:00",
       "release_date": "2027-01-07"
+    },
+    {
+      "film_id": "studio dva divadlo beckham",
+      "title_cz": "STUDIO DVA DIVADLO: BECKHAM",
+      "title_en": "STUDIO DVA DIVADLO: BECKHAM",
+      "original_title": "STUDIO DVA DIVADLO: BECKHAM",
+      "year": 2027,
+      "synopsis": "Komedie Petra Zelenky ze světa bulváru s Jaroslavem Pleslem v hlavní roli. Přímý přenos derniéry v kinech pouze 13. ledna 2027 od 19:00! Co se vlastně stalo mezi fotbalovou hvězdou Davidem Beckhamem a jeho sekretářkou Rebekou Loos na podzim roku 2004? Byl to jen nevinný flirt? Možná. Jenže Max Clifford, šedá eminence britského bulváru, se rozhodne z toho udělat skandál století a udržet jej na titulních stránkách světového tisku dlouhé týdny. Vášnivý podvodník, který stál za největšími skandály naší doby, přes třicet let cynicky žongloval s intimními informacemi ze života světových celebrit. Jedněm pomohl k vzestupu a slávě, druhým do vězení. Co žene kupředu člověka, kterému není nic svaté?",
+      "synopsis_language": "cs",
+      "runtime_min": 140,
+      "genres": [
+        "Komedie",
+        "Drama"
+      ],
+      "director": [
+        "Petr Zelenka"
+      ],
+      "screenwriter": [
+        "Petr Zelenka"
+      ],
+      "cast": [
+        "Jaroslav Plesl",
+        "Elizaveta Maximová",
+        "Miroslav Hanuš",
+        "Roman Štabrňák",
+        "Kryštof Hádek",
+        "Lucie Pernetová",
+        "Bohumil Klepl",
+        "Jiří Ployhar"
+      ],
+      "production_company": [
+        "Aero Film"
+      ],
+      "poster_path": "/qdKzZr8MbBRMWn4LcEBkANumiAj.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/xzNo69ibyGrWpkOVVl35NnPjyN4.jpg",
+      "trailer_youtube_key": "cNEisOrDgak",
+      "age_rating": "",
+      "tmdb_id": 1853482,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=STUDIO+DVA+DIVADLO%3A+BECKHAM+2027",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:22+00:00",
+      "release_date": "2027-01-13"
     },
     {
       "film_id": "artificial",
@@ -1639,6 +1857,55 @@
       "release_date": "2027-01-14"
     },
     {
+      "film_id": "vcelar 2",
+      "title_cz": "Včelař 2",
+      "title_en": "The Beekeeper 2",
+      "original_title": "The Beekeeper 2",
+      "year": 2027,
+      "synopsis": "Pulled back into the fight when the Beekeeper organization goes rogue and sets its sights on controlling the government, Clay must take on the very group that made him.",
+      "synopsis_language": "en",
+      "runtime_min": null,
+      "genres": [
+        "Akční",
+        "Krimi",
+        "Thriller"
+      ],
+      "director": [
+        "Timo Tjahjanto"
+      ],
+      "screenwriter": [
+        "Kurt Wimmer",
+        "Zak Penn"
+      ],
+      "cast": [
+        "Jason Statham",
+        "Jeremy Irons",
+        "Yara Shahidi",
+        "Emmy Raver-Lampman",
+        "Bobby Naderi",
+        "Jemma Redgrave",
+        "Pom Klementieff",
+        "Adam Copeland"
+      ],
+      "production_company": [
+        "Miramax",
+        "Punch Palace Productions",
+        "Longshot Productions"
+      ],
+      "poster_path": "/kY4QnQsyjAKltT18raxf5YOGsH0.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/tKTCTuG63KFQD82M5fvQbfO4fra.jpg",
+      "trailer_youtube_key": "5HK3wimDxBI",
+      "age_rating": "R (US)",
+      "tmdb_id": 1440769,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=V%C4%8Dela%C5%99+2+2027",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:22+00:00",
+      "release_date": "2027-01-14"
+    },
+    {
       "film_id": "zitra se zamiluji",
       "title_cz": "Zítra se zamiluji",
       "title_en": "Love Lessons",
@@ -1678,6 +1945,86 @@
       "match_reason": "TMDb discover: upcoming CZ theatrical release",
       "match_score": 1.0,
       "resolved_at": "2026-11-02T13:05:08+00:00",
+      "release_date": "2027-01-14"
+    },
+    {
+      "film_id": "unos prezidenta",
+      "title_cz": "Únos prezidenta",
+      "title_en": "The Kidnapping of a President",
+      "original_title": "Presidentin kyyditys",
+      "year": 2026,
+      "synopsis": "In October 1930, a group of officers belonging to the Finnish army's top leadership decided, after a night of drinking, to kidnap Finland's retired first president, Ståhlberg. The Finnish people were divided in the aftermath of the civil war, and the political atmosphere was turbulent and tense. However, the kidnapping went wrong right from the start when the incompetent henchmen recruited for the job were forced to take the president's stubborn wife, Ester Ståhlberg, with them.",
+      "synopsis_language": "en",
+      "runtime_min": 87,
+      "genres": [
+        "Komedie",
+        "Drama",
+        "Historický"
+      ],
+      "director": [
+        "Samuli Valkama"
+      ],
+      "screenwriter": [
+        "Samuli Valkama",
+        "John Lundsten"
+      ],
+      "cast": [
+        "Jussi Vatanen",
+        "Aku Sipola",
+        "Pertti Sveholm",
+        "Riitta Havukainen",
+        "Elias Salonen",
+        "Alvari Stenbäck",
+        "Markus Misukka",
+        "Alex Paul Pukk"
+      ],
+      "production_company": [
+        "TACK Films",
+        "Bionaut",
+        "Labyrint Film",
+        "Münchhausen Films"
+      ],
+      "poster_path": "/mPDcWVVDZs3AlwOG6xVowJoFIIF.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/haQfpQpOdVxXgcfwjtdpTvnhskf.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1412214,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%C3%9Anos+prezidenta+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:15+00:00",
+      "release_date": "2027-01-14"
+    },
+    {
+      "film_id": "stastny novy rok 3",
+      "title_cz": "Šťastný Nový rok 3",
+      "title_en": "Šťastný Nový rok 3",
+      "original_title": "Šťastný Nový rok 3",
+      "year": 2027,
+      "synopsis": "Veronika, Hana, Barbi a Marcela se po letech vracejí na místo, kde před dvaceti lety společně oslavily nezapomenutelný Silvestr. Tentokrát je do luxusního hotelu v Bangkoku přivádí rozlučka se svobodou jejich kamarádky Katky. Z rozlučky se svobodou se však stává divoká noc plná absurdních situací, nečekaných odhalení a bláznivých dobrodružství.",
+      "synopsis_language": "cs",
+      "runtime_min": null,
+      "genres": [
+        "Romantický",
+        "Komedie"
+      ],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "U",
+      "tmdb_id": 1855118,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%A0%C5%A5astn%C3%BD+Nov%C3%BD+rok+3+2027",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:23+00:00",
       "release_date": "2027-01-14"
     },
     {
@@ -1778,6 +2125,102 @@
       "release_date": "2027-01-21"
     },
     {
+      "film_id": "laponska valka",
+      "title_cz": "Laponská válka",
+      "title_en": "Lapland War",
+      "original_title": "Lapin sota",
+      "year": 2026,
+      "synopsis": "Jak se druhá světová válka chýlí ke konci, mladí finští vojáci Heikki a Pauli dělají své první kroky k dospělosti. Uprostřed nemilosrdné rozlehlosti polárního kruhu a navzdory rostoucímu napětí na frontě se rodí přátelství a zakázaná láska mezi místními finskými ženami a německými vojáky umístěnými v této oblasti. Tlumočnice Saara Vainio opouští svého manžela kvůli německému důstojníkovi Duisbergovi, čímž se vzpírá konvencím i své zemi. Když se na frontu dostane zpráva o finském příměří se Sovětským svazem, všechno se změní: Heikki a Pauli jsou nuceni obrátit zbraně proti těm, s nimiž kdysi bojovali, a Saara a další ženy si musí vybrat mezi láskou a loajalitou – mezi muži, na kterých jim záleží, a národem, ke kterému patří. Jejich příběhy se proplétají, zatímco se každá z postav vydává na cestu k odpuštění.",
+      "synopsis_language": "cs",
+      "runtime_min": 158,
+      "genres": [
+        "Drama",
+        "Historický",
+        "Válečný"
+      ],
+      "director": [
+        "Aku Louhimies"
+      ],
+      "screenwriter": [
+        "Antti Tuuri",
+        "Aku Louhimies"
+      ],
+      "cast": [
+        "Peter Franzén",
+        "Luukas Niskanen",
+        "Sannah Nedergård",
+        "Volker Bruch",
+        "Pyry Kähkönen",
+        "Olli Rahkonen",
+        "Hilma Kotkaniemi",
+        "Ronja Orasta"
+      ],
+      "production_company": [
+        "Backmann & Hoderoff"
+      ],
+      "poster_path": "/bxUSBHaEDkk7FG4FXychnKdDRsZ.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/ofTSf5AdBoa1WrVi86R4IexVVM.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "12+",
+      "tmdb_id": 1450460,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Laponsk%C3%A1+v%C3%A1lka+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:18+00:00",
+      "release_date": "2027-01-21"
+    },
+    {
+      "film_id": "les miserables",
+      "title_cz": "Les Misérables",
+      "title_en": "Les Misérables",
+      "original_title": "Les Misérables",
+      "year": 2026,
+      "synopsis": "After enduring 19 years in prison for stealing a loaf of bread, Jean Valjean emerges a hardened man. He seeks redemption by reinventing himself as a respected dignitary under a new identity. He promises Fantine, a dying factory worker, to rescue and protect her daughter Cosette, who is being exploited and mistreated by the deceitful Thénardier family. As Valjean raises Cosette as his own, he is relentlessly pursued by Inspector Javert. Admist the social unrest shaking France, the fates of Valjean, Cosette, her lover Marius, and Javert become intertwined in a turbulent, revolutionary Paris. Through struggles, sacrifices, and a deep yearning for justice, Valjean strives to complete his journey of redemption and offer Cosette a future of love and freedom.",
+      "synopsis_language": "en",
+      "runtime_min": 178,
+      "genres": [
+        "Historický",
+        "Romantický",
+        "Drama"
+      ],
+      "director": [
+        "Fred Cavayé"
+      ],
+      "screenwriter": [
+        "Fred Cavayé"
+      ],
+      "cast": [
+        "Vincent Lindon",
+        "Tahar Rahim",
+        "Camille Cottin",
+        "Benjamin Lavernhe",
+        "Noémie Merlant",
+        "Vassili Schneider",
+        "Megan Northam",
+        "Marie Colomb"
+      ],
+      "production_company": [
+        "Curiosa Films",
+        "Eskwad",
+        "StudioCanal",
+        "TF1 Films Production"
+      ],
+      "poster_path": "/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
+      "trailer_youtube_key": "PyBTjrK43Hg",
+      "age_rating": "",
+      "tmdb_id": 1241803,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Les+Mis%C3%A9rables+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:17+00:00",
+      "release_date": "2027-01-21"
+    },
+    {
       "film_id": "milan baros srdcar",
       "title_cz": "Milan Baroš: Srdcař",
       "title_en": "Milan Baroš: Srdcař",
@@ -1806,6 +2249,39 @@
       "match_reason": "TMDb discover: upcoming CZ theatrical release",
       "match_score": 1.0,
       "resolved_at": "2026-10-09T11:39:39+00:00",
+      "release_date": "2027-01-21"
+    },
+    {
+      "film_id": "mama medvedice",
+      "title_cz": "Máma medvědice",
+      "title_en": "Frost Without Snow and Ice",
+      "original_title": "Frost uten Snø og Is",
+      "year": 2026,
+      "synopsis": "Over a decade on Svalbard, the fastest warming place on earth, Norwegian filmmaker Asgeir Helgestad witnesses the extraordinary life of a polar bear named Frost – a mother struggling to raise her cubs in a rapidly changing Arctic. This intimate journey transforms him from observer to storyteller, driven by his passion to connect with nature and to expose the devastating impacts of climate change on this fragile ecosystem.",
+      "synopsis_language": "en",
+      "runtime_min": 95,
+      "genres": [
+        "Dokumentární"
+      ],
+      "director": [
+        "Asgeir Helgestad"
+      ],
+      "screenwriter": [],
+      "cast": [
+        "Asgeir Helgestad"
+      ],
+      "production_company": [],
+      "poster_path": "/4UXoIhWxIKR13E76l47LJ0SFTnB.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/lxLexxV17ZgxRdq6ECr1TimSoZ6.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1648927,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=M%C3%A1ma+medv%C4%9Bdice+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:16+00:00",
       "release_date": "2027-01-21"
     },
     {
@@ -1866,6 +2342,151 @@
       "release_date": "2027-01-21"
     },
     {
+      "film_id": "river",
+      "title_cz": "River",
+      "title_en": "River",
+      "original_title": "River",
+      "year": 2027,
+      "synopsis": "After the death of their father, three siblings take a boat trip to spread their dad's ashes. However, they discover they have inadvertently stumbled onto the hunting grounds of a strange pair of masked killers, and must fight for their lives on a busted motorboat.",
+      "synopsis_language": "en",
+      "runtime_min": 92,
+      "genres": [
+        "Horor",
+        "Thriller"
+      ],
+      "director": [
+        "Joshua Giuliano"
+      ],
+      "screenwriter": [
+        "Joshua Giuliano"
+      ],
+      "cast": [
+        "Jane Levy",
+        "Jessica Rothe",
+        "Max Mattern",
+        "Dane DiLiegro",
+        "Mickey Dolan",
+        "Addison Smith",
+        "Aubree Liscotti",
+        "Westley Bator"
+      ],
+      "production_company": [
+        "Spooky Pictures",
+        "Eat the Cat",
+        "Upgrade",
+        "Shudder",
+        "Blumhouse Atomic"
+      ],
+      "poster_path": "/xe9V5utoUjyb92g5eBWbro1MSKd.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/gDpRamKdIUrlea0KyzaPnS9NM8K.jpg",
+      "trailer_youtube_key": "ox8lEnsxDag",
+      "age_rating": "15+",
+      "tmdb_id": 1520592,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=River+2027",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:23+00:00",
+      "release_date": "2027-01-21"
+    },
+    {
+      "film_id": "superthings ve filmu",
+      "title_cz": "Superthings ve filmu",
+      "title_en": "Superthings: La película",
+      "original_title": "Superthings: La película",
+      "year": 2026,
+      "synopsis": "When everyday objects suddenly come to life as superheroes and villains, an ordinary world is transformed into the extraordinary universe of SuperThings! Inspired by the internationally acclaimed Spanish toy brand.",
+      "synopsis_language": "en",
+      "runtime_min": 92,
+      "genres": [
+        "Animovaný",
+        "Akční",
+        "Rodinný"
+      ],
+      "director": [
+        "Víctor Monigote"
+      ],
+      "screenwriter": [
+        "Eva Pérez Misa",
+        "Beatriz Iso",
+        "Diego Lopez Alvarez",
+        "Carlos Bleycher"
+      ],
+      "cast": [],
+      "production_company": [
+        "Turanga Films",
+        "Tandem Films",
+        "Castelao Productions",
+        "Profesor Media",
+        "Filmax"
+      ],
+      "poster_path": "/ncJXMB0MbDiXIpqCdNSN4MYRe3k.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1744346,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Superthings+ve+filmu+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:18+00:00",
+      "release_date": "2027-01-21"
+    },
+    {
+      "film_id": "zivot zeny",
+      "title_cz": "Život ženy",
+      "title_en": "A Woman's Life",
+      "original_title": "La vie d'une femme",
+      "year": 2026,
+      "synopsis": "Gabrielle, a dedicated surgeon and head of a hospital department, is stretched thin by the weight of responsibility. There is little time left for her private life: a loving husband and a mother who depends on her care. Yet this is the life she wanted, the life she chose. When a novelist comes to observe her at work for a book, her balance begins to shift.",
+      "synopsis_language": "en",
+      "runtime_min": 98,
+      "genres": [
+        "Drama",
+        "Komedie"
+      ],
+      "director": [
+        "Charline Bourgeois-Tacquet"
+      ],
+      "screenwriter": [
+        "Charline Bourgeois-Tacquet"
+      ],
+      "cast": [
+        "Léa Drucker",
+        "Mélanie Thierry",
+        "Charles Berling",
+        "Laurent Capelluto",
+        "Marie-Christine Barrault",
+        "Yumi Narita",
+        "Suzanne de Baecque",
+        "Erri De Luca"
+      ],
+      "production_company": [
+        "ARTE France Cinéma",
+        "Les Films Pelléas",
+        "Versus Production",
+        "Auvergne-Rhône-Alpes Cinéma",
+        "La Femme qui aimait les films",
+        "Proximus",
+        "BeTV & Orange",
+        "RTBF"
+      ],
+      "poster_path": "/9xAYLvWZGASDKJZjt5XgvD7ugsn.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/rFST4zAaG20VSIxSvYO57nhkkV4.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1258181,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%BDivot+%C5%BEeny+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-02T13:05:06+00:00",
+      "release_date": "2027-01-21"
+    },
+    {
       "film_id": "confession",
       "title_cz": "Confession",
       "title_en": "Confession",
@@ -1911,6 +2532,108 @@
       "release_date": "2027-01-28"
     },
     {
+      "film_id": "everest the other side",
+      "title_cz": "Everest: The Other Side",
+      "title_en": "Everest: The Other Side",
+      "original_title": "Everest: The Other Side",
+      "year": 2026,
+      "synopsis": "An intimate portrait of two people bound by love, ambition, and the pursuit of the impossible. Elite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in love while reaching the pinnacle of their sport. Their drive sharpened into a shared dream: to climb and ski the direct North Face of Mount Everest—the most difficult and dangerous climb on the mountain and the most coveted ski line on Earth—something only a handful have ever achieved, and no one has successfully skied down.",
+      "synopsis_language": "en",
+      "runtime_min": 115,
+      "genres": [
+        "Dokumentární"
+      ],
+      "director": [
+        "Jimmy Chin",
+        "Elizabeth Chai Vasarhelyi"
+      ],
+      "screenwriter": [
+        "Jimmy Chin",
+        "Elizabeth Chai Vasarhelyi"
+      ],
+      "cast": [
+        "Hilaree Nelson",
+        "Jim Morrison",
+        "Jimmy Chin",
+        "Elizabeth Chai Vasarhelyi",
+        "Mikey Schaefer"
+      ],
+      "production_company": [
+        "National Geographic Documentary Films",
+        "Little Monster Films",
+        "Walt Disney Pictures"
+      ],
+      "poster_path": "/2m9ts8LfjG8d4xcUtx66aApngJL.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/ySbav9wRhnA1yGadMIpoQnLgTq6.jpg",
+      "trailer_youtube_key": "q6XUlPdTuto",
+      "age_rating": "PG-13 (US)",
+      "tmdb_id": 1603262,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Everest%3A+The+Other+Side+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:19+00:00",
+      "release_date": "2027-01-28"
+    },
+    {
+      "film_id": "les braves",
+      "title_cz": "Les Braves",
+      "title_en": "Coward",
+      "original_title": "Les Braves",
+      "year": 2026,
+      "synopsis": "Surrounded by brutality but bound by a tender intimacy, two World War I soldiers find a fragile sanctuary of love and art amid the shadows of the Belgian trenches.",
+      "synopsis_language": "en",
+      "runtime_min": 127,
+      "genres": [
+        "Drama",
+        "Romantický",
+        "Válečný"
+      ],
+      "director": [
+        "Lukas Dhont"
+      ],
+      "screenwriter": [
+        "Lukas Dhont",
+        "Angelo Tijssens"
+      ],
+      "cast": [
+        "Emmanuel Macchia",
+        "Valentin Campagne",
+        "Jef Jacobs",
+        "Willem De Schryver",
+        "Liam Jacqmin",
+        "Mistral Guidotti",
+        "Jonas Wertz",
+        "Boris Bouchat"
+      ],
+      "production_company": [
+        "The Reunion",
+        "Versus Production",
+        "Topkapi Films",
+        "France 2 Cinéma",
+        "Lumen",
+        "VTM",
+        "RTBF",
+        "Proximus",
+        "BeTV & Orange",
+        "Portobello Pictures",
+        "The Common Humanity Arts Trust"
+      ],
+      "poster_path": "/qy5ytiCeyR9uW5HsLDOFaOQ8yEr.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/zrgjYP1YEZUJshVzsIhT63GAoMJ.jpg",
+      "trailer_youtube_key": "T1SAZTIZnrQ",
+      "age_rating": "NR (US)",
+      "tmdb_id": 1437981,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Les+Braves+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:17+00:00",
+      "release_date": "2027-01-28"
+    },
+    {
       "film_id": "pod snezkou",
       "title_cz": "Pod Sněžkou",
       "title_en": "Pod Sněžkou",
@@ -1939,6 +2662,207 @@
       "match_reason": "TMDb discover: upcoming CZ theatrical release",
       "match_score": 1.0,
       "resolved_at": "2026-09-24T09:44:26+00:00",
+      "release_date": "2027-01-28"
+    },
+    {
+      "film_id": "pod dozorem",
+      "title_cz": "Pod dozorem",
+      "title_en": "Adult Supervision",
+      "original_title": "Arkipelag",
+      "year": 2026,
+      "synopsis": "Three fathers accompany their teenage daughters on a school trip to a remote island. What begins as a peaceful getaway soon turns into a series of unexpected problems. Each father has a different approach to parenting, influenced by his own past experiences, and their conflicting views create tension among them. As the situation becomes increasingly difficult to control, memories of their past return and force them to confront their mistakes and shortcomings. The trip ultimately leaves them questioning who is really in control.",
+      "synopsis_language": "en",
+      "runtime_min": 108,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "director": [
+        "Alex Schulman"
+      ],
+      "screenwriter": [
+        "Alex Schulman"
+      ],
+      "cast": [
+        "Gustaf Skarsgård",
+        "Fares Fares",
+        "Linus Wahlgren",
+        "Olof Olingdahl",
+        "Baxter Renman",
+        "Bruno Saurén",
+        "Svante Kippel Jarnhed",
+        "Elaine Green"
+      ],
+      "production_company": [
+        "Scanbox Production",
+        "Warner Bros. International Television Production Sweden"
+      ],
+      "poster_path": "/rBR8DmaMqRcxv6Ewgg6rwczV8EY.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/iAmfSMQNJG4UuTdTQdqgLO8GDlI.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1461432,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Pod+dozorem+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:17+00:00",
+      "release_date": "2027-01-28"
+    },
+    {
+      "film_id": "the rescue",
+      "title_cz": "The Rescue",
+      "title_en": "The Rescue",
+      "original_title": "The Rescue",
+      "year": 2027,
+      "synopsis": "A former rodeo cowboy takes matters into his own hands when his daughter is kidnapped for ransom. With her devoted dog by his side, he sets out to bring her home and will stop at nothing to find her.",
+      "synopsis_language": "en",
+      "runtime_min": null,
+      "genres": [
+        "Western",
+        "Thriller"
+      ],
+      "director": [
+        "Potsy Ponciroli"
+      ],
+      "screenwriter": [
+        "John Fusco"
+      ],
+      "cast": [
+        "Brandon Sklenar",
+        "Hassie Harrison",
+        "Josh Lucas",
+        "Tim Blake Nelson",
+        "Josh Duhamel",
+        "Jeremy Childs",
+        "Agung Bagus",
+        "Martin Chavez"
+      ],
+      "production_company": [
+        "Hideout Pictures",
+        "Domain Entertainment",
+        "Paramount Pictures",
+        "Spyglass Media Group"
+      ],
+      "poster_path": "/nb7NUk2fOqeA8FLlRqG2LqKezPW.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/jTcIjXXc7ZBYyvaojGYtKOsOl0H.jpg",
+      "trailer_youtube_key": "nzNYomSd5Ls",
+      "age_rating": "",
+      "tmdb_id": 1425472,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=The+Rescue+2027",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:24+00:00",
+      "release_date": "2027-01-28"
+    },
+    {
+      "film_id": "arru",
+      "title_cz": "Árru",
+      "title_en": "Árru",
+      "original_title": "Árru",
+      "year": 2027,
+      "synopsis": "Sámi reindeer herder Maia fights to protect her ancestral lands from a looming mining project. Amid the growing protests, she is also confronted with deeply buried family traumas. Maia is forced to make a decision.",
+      "synopsis_language": "en",
+      "runtime_min": 98,
+      "genres": [
+        "Drama",
+        "Hudební"
+      ],
+      "director": [
+        "Elle Sofe Sara"
+      ],
+      "screenwriter": [
+        "Johan Fasting",
+        "Elle Sofe Sara"
+      ],
+      "cast": [
+        "Sara Marielle Gaup Beaska",
+        "Simon Issát Marainen",
+        "Ayla Gáren Audhild P. Nutti",
+        "Mikkel Gaup"
+      ],
+      "production_company": [
+        "Mer Film",
+        "Stær",
+        "Garagefilm International",
+        "It's Alive Films",
+        "Bord Cadre Films",
+        "Sovereign Films",
+        "Arctic Film Norway",
+        "Elle Sofe Company"
+      ],
+      "poster_path": "/UFAIK0f9qvQYndcUF6i2hrSqSb.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/3Kx7oin2hisjrhP9aQ8vtizn9aO.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1431677,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%C3%81rru+2027",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:24+00:00",
+      "release_date": "2027-01-28"
+    },
+    {
+      "film_id": "",
+      "title_cz": "اللي باقي منك",
+      "title_en": "All That's Left of You",
+      "original_title": "اللي باقي منك",
+      "year": 2025,
+      "synopsis": "After a Palestinian teen gets swept up into a West Bank protest, his mother recounts the family story of hope, courage and relentless struggle that led to this fateful moment.",
+      "synopsis_language": "en",
+      "runtime_min": 146,
+      "genres": [
+        "Drama"
+      ],
+      "director": [
+        "Cherien Dabis"
+      ],
+      "screenwriter": [
+        "Cherien Dabis"
+      ],
+      "cast": [
+        "Saleh Bakri",
+        "Cherien Dabis",
+        "Adam Bakri",
+        "Maria Zreik",
+        "Mohammad Bakri",
+        "Muhammad Abed Elrahman",
+        "Sanad Alkabareti",
+        "Salah Al Din"
+      ],
+      "production_company": [
+        "Pallas Film",
+        "Twenty Twenty Vision Filmproduktion",
+        "Displaced Pictures",
+        "Nooraluna Productions",
+        "AMP Filmworks",
+        "ZDF/Arte",
+        "Media City",
+        "Medan Productions",
+        "Baird Films",
+        "Ten X Group",
+        "OSN+",
+        "DFI",
+        "Red Sea Fund",
+        "NCIG",
+        "The Royal Film Commission"
+      ],
+      "poster_path": "/nfEgEjPJWxcAjOQukOhFE0Mpsaz.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/gRMJQCyl6T2kFJlqRm3Gpo6HP0i.jpg",
+      "trailer_youtube_key": "obY98vk76Hs",
+      "age_rating": "NR (US)",
+      "tmdb_id": 1219620,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%D8%A7%D9%84%D9%84%D9%8A+%D8%A8%D8%A7%D9%82%D9%8A+%D9%85%D9%86%D9%83+2025",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:14+00:00",
       "release_date": "2027-01-28"
     },
     {
@@ -2034,6 +2958,54 @@
       "match_reason": "TMDb discover: upcoming CZ theatrical release",
       "match_score": 1.0,
       "resolved_at": "2026-09-14T10:21:24+00:00",
+      "release_date": "2027-02-11"
+    },
+    {
+      "film_id": "elsinore",
+      "title_cz": "Elsinore",
+      "title_en": "Elsinore",
+      "original_title": "Elsinore",
+      "year": 2026,
+      "synopsis": "The deeply emotional and inspirational true story of Ian Charleson, a gifted actor whose greatest challenge becomes his greatest triumph. Facing his own mortality with unflinching honesty, wit, and grace, Charleson delivers a courageous performance that becomes a source of healing and inspiration for those around him.",
+      "synopsis_language": "en",
+      "runtime_min": 111,
+      "genres": [
+        "Drama"
+      ],
+      "director": [
+        "Simon Stone"
+      ],
+      "screenwriter": [
+        "Stephen Beresford"
+      ],
+      "cast": [
+        "Andrew Scott",
+        "Olivia Colman",
+        "Billie Piper",
+        "Johnny Flynn",
+        "Luke Thompson",
+        "David Dawson",
+        "Matthew Beard",
+        "Joe Locke"
+      ],
+      "production_company": [
+        "Lucky Red",
+        "LD Entertainment",
+        "Magnolia Mae Films",
+        "StudioCanal UK",
+        "Both/And Productions"
+      ],
+      "poster_path": "/kohUtEueIVyDXC30MaOdi36aAwn.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/AlUUcnCiPbZUcAKoiS7GyXN7y6Z.jpg",
+      "trailer_youtube_key": "TpNEh5vvAns",
+      "age_rating": "R (US)",
+      "tmdb_id": 1599230,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Elsinore+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-11-30T16:33:20+00:00",
       "release_date": "2027-02-11"
     },
     {
