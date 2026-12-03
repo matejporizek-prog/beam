@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T23:27:37+00:00",
+  "generated_at": "2026-12-03T04:35:47+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "premieres": [
     {
@@ -2915,6 +2915,58 @@
       "release_date": "2027-02-04"
     },
     {
+      "film_id": "cerna koule",
+      "title_cz": "Černá koule",
+      "title_en": "LA BOLA NEGRA",
+      "original_title": "La bola negra",
+      "year": 2026,
+      "synopsis": "Co znamená být gayem v různých historických érách? Film vypráví příběh Sebastiana, Rafaela a Alberta, tří gayů, jejichž životy jsou napříč třemi epochami (1932, 1937 a 2017) propojeny neviditelnou nití sexuality, touhy i bolesti. Příběh je volně inspirován stejnojmenným nedokončeným dílem básníka Federica Garcíi Lorcy.",
+      "synopsis_language": "cs",
+      "runtime_min": 159,
+      "genres": [
+        "Drama",
+        "Válečný"
+      ],
+      "director": [
+        "Javier Ambrossi",
+        "Javier Calvo"
+      ],
+      "screenwriter": [
+        "Javier Ambrossi",
+        "Javier Calvo",
+        "Alberto Conejero"
+      ],
+      "cast": [
+        "Guitarricadelafuente",
+        "Miguel Bernardeau",
+        "Carlos González",
+        "Milo Quifes",
+        "Lola Dueñas",
+        "Penélope Cruz",
+        "Glenn Close",
+        "Julio Torres"
+      ],
+      "production_company": [
+        "Movistar Plus",
+        "Le Pacte",
+        "El Deseo",
+        "Telefónica Audiovisual Digital",
+        "Los Esquiadores"
+      ],
+      "poster_path": "/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+      "trailer_youtube_key": "lBVxKt0gKDY",
+      "age_rating": "R (US)",
+      "tmdb_id": 1422041,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%C4%8Cern%C3%A1+koule+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-03T04:35:47+00:00",
+      "release_date": "2027-02-04"
+    },
+    {
       "film_id": "bobule a bobulky",
       "title_cz": "Bobule a bobulky",
       "title_en": "Bobule a bobulky",
@@ -3415,6 +3467,62 @@
       "match_reason": "TMDb discover: upcoming CZ theatrical release",
       "match_score": 1.0,
       "resolved_at": "2026-10-19T10:30:01+00:00",
+      "release_date": "2027-03-18"
+    },
+    {
+      "film_id": "znenadani",
+      "title_cz": "Znenadání",
+      "title_en": "All of a Sudden",
+      "original_title": "急に具合が悪くなる",
+      "year": 2026,
+      "synopsis": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
+      "synopsis_language": "en",
+      "runtime_min": 197,
+      "genres": [
+        "Drama"
+      ],
+      "director": [
+        "Ryusuke Hamaguchi"
+      ],
+      "screenwriter": [
+        "Ryusuke Hamaguchi",
+        "Léa Le Dimna"
+      ],
+      "cast": [
+        "Virginie Efira",
+        "Tao Okamoto",
+        "Kyōzō Nagatsuka",
+        "Kodai Kurosaki",
+        "Jean-Charles Clichet",
+        "Marie Bunel",
+        "Romain Cottard",
+        "Marie Denarnaud"
+      ],
+      "production_company": [
+        "Cinéfrance Studios",
+        "Office Shirous",
+        "Bitters End",
+        "Tarantula",
+        "Heimatfilm",
+        "ARTE France Cinéma",
+        "GapBusters",
+        "Same Player",
+        "Marignan Films",
+        "Fictive",
+        "Dauphin Films",
+        "Saudade Film"
+      ],
+      "poster_path": "/gniQjGg0LaLaiWQOqxdVJkMH0Jx.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
+      "trailer_youtube_key": "2AxtdPvDojA",
+      "age_rating": "PG-13 (US)",
+      "tmdb_id": 1476614,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Znenad%C3%A1n%C3%AD+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-03T04:35:47+00:00",
       "release_date": "2027-03-18"
     },
     {
