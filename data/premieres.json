@@ -1,52 +1,7 @@
 {
-  "generated_at": "2026-12-04T05:44:05+00:00",
+  "generated_at": "2026-12-05T14:01:05+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "premieres": [
-    {
-      "film_id": "vlak",
-      "title_cz": "Vlak",
-      "title_en": "Train",
-      "original_title": "ட்ரெயின்",
-      "year": 2026,
-      "synopsis": "A routine train journey takes a terrifying turn when unexpected events plunge passengers into a dangerous situation.",
-      "synopsis_language": "en",
-      "runtime_min": 153,
-      "genres": [
-        "Thriller",
-        "Drama"
-      ],
-      "director": [
-        "Mysskin"
-      ],
-      "screenwriter": [
-        "Mysskin"
-      ],
-      "cast": [
-        "Vijay Sethupathi",
-        "Nassar",
-        "Shruti Haasan",
-        "Yugi Sethu",
-        "Narain",
-        "K. S. Ravikumar",
-        "Sampath Raj",
-        "Kalaiyarasan"
-      ],
-      "production_company": [
-        "V Creations"
-      ],
-      "poster_path": "/3u6yleXoPaqpzmje3dqnCktzt5C.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/fUoV7p1nzoajpGFsEMRfAPD4T8.jpg",
-      "trailer_youtube_key": "",
-      "age_rating": "NR (US)",
-      "tmdb_id": 1213227,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Vlak+2026",
-      "resolved": true,
-      "match_reason": "TMDb discover: upcoming CZ theatrical release",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-27T14:40:56+00:00",
-      "release_date": "2026-12-04"
-    },
     {
       "film_id": "tri tydny pod morem",
       "title_cz": "Tři týdny pod mořem",
@@ -2669,6 +2624,53 @@
       "match_reason": "TMDb discover: upcoming CZ theatrical release",
       "match_score": 1.0,
       "resolved_at": "2026-09-21T10:27:32+00:00",
+      "release_date": "2027-02-18"
+    },
+    {
+      "film_id": "fantomas le nouveau monde",
+      "title_cz": "Fantômas – Le nouveau monde",
+      "title_en": "Fantomas: The New World",
+      "original_title": "Fantômas – Le nouveau monde",
+      "year": 2027,
+      "synopsis": "Paris, 1914: Fantomas, a master of deception and chaos, is being chased by Lieutenant Juve as he investigates a series of violent crimes that have put the city on edge. In an era of violence and political tensions, Lieutenant Juve finds himself hunting for a man with no motive, no agenda, no pattern or identity.",
+      "synopsis_language": "en",
+      "runtime_min": null,
+      "genres": [
+        "Akční",
+        "Krimi",
+        "Thriller"
+      ],
+      "director": [
+        "Frédéric Tellier"
+      ],
+      "screenwriter": [],
+      "cast": [
+        "Guillaume Canet",
+        "Romain Duris",
+        "Ana Girardot",
+        "Louis Peres",
+        "Daphné Patakia",
+        "Jean-Louis Garçon",
+        "Jérémie Covillault",
+        "François Bureloup"
+      ],
+      "production_company": [
+        "WY Productions",
+        "SND",
+        "M6 Films",
+        "TF1 Films Production"
+      ],
+      "poster_path": "/cxSy2uW677LatSdk2u62QrKh9QZ.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/gTDoz26oFbHvY7fVoQxi6schX1U.jpg",
+      "trailer_youtube_key": "vp_qYXYyFgs",
+      "age_rating": "",
+      "tmdb_id": 1012137,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Fant%C3%B4mas+%E2%80%93+Le+nouveau+monde+2027",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-05T14:01:05+00:00",
       "release_date": "2027-02-18"
     },
     {
