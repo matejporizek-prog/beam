@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:01:05+00:00",
+  "generated_at": "2026-12-06T14:10:14+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "premieres": [
     {
@@ -2572,6 +2572,51 @@
       "match_reason": "TMDb discover: upcoming CZ theatrical release",
       "match_score": 1.0,
       "resolved_at": "2026-09-14T10:21:25+00:00",
+      "release_date": "2027-02-11"
+    },
+    {
+      "film_id": "wife dog",
+      "title_cz": "Wife & Dog",
+      "title_en": "Wife & Dog",
+      "original_title": "Wife & Dog",
+      "year": 2027,
+      "synopsis": "The relentless greed of the Fairbank family and their associates fuels betrayal and murder in the battle for succession.",
+      "synopsis_language": "en",
+      "runtime_min": null,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "director": [
+        "Guy Ritchie"
+      ],
+      "screenwriter": [
+        "Guy Ritchie"
+      ],
+      "cast": [
+        "Benedict Cumberbatch",
+        "Rosamund Pike",
+        "Cosmo Jarvis",
+        "James Norton",
+        "Paddy Considine",
+        "Anthony Hopkins",
+        "Pip Torrens"
+      ],
+      "production_company": [
+        "Black Bear Pictures",
+        "Toff Guy Films"
+      ],
+      "poster_path": "/aRgu6xEsq3T7LcX0t0NzV6O5eYZ.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/fOdKHbtVZm9t2mMPpIraWgc1kle.jpg",
+      "trailer_youtube_key": "qfoQF9k9HQQ",
+      "age_rating": "",
+      "tmdb_id": 1290000,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Wife+%26+Dog+2027",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-06T14:10:14+00:00",
       "release_date": "2027-02-11"
     },
     {

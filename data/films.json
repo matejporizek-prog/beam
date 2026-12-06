@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:01:04+00:00",
+  "generated_at": "2026-12-06T14:10:12+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -74,31 +74,6 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=6+let+Stezky+%C4%8Ceskem%3A+Nejhez%C4%8D%C3%AD+p%C5%99%C3%ADb%C4%9Bhy+a+nejstra%C5%A1n%C4%9Bj%C5%A1%C3%AD+z%C3%A1%C5%BEitky",
       "resolved": false,
       "match_reason": "TMDb returned no results for '6 let Stezky Českem: Nejhezčí příběhy a nejstrašnější zážitky'",
-      "match_score": 0.0
-    },
-    {
-      "film_id": "a tak prisla noc",
-      "title_cz": "A tak přišla noc",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=A+tak+p%C5%99i%C5%A1la+noc",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'A tak přišla noc'",
       "match_score": 0.0
     },
     {
@@ -812,31 +787,6 @@
       "resolved_at": "2026-11-16T13:20:36+00:00"
     },
     {
-      "film_id": "blazni do zbrani",
-      "title_cz": "Blázni do zbraní",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.kinolucerna.cz/uploads/images/movies/2026/10/23/522a40e0f6bdc26635ec2602095ea51e.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Bl%C3%A1zni+do+zbran%C3%AD",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Blázni do zbraní'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "bts world tour arirang in jakarta live viewing",
       "title_cz": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
       "title_en": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
@@ -1059,58 +1009,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "ceska soda",
-      "title_cz": "Česká soda",
-      "title_en": "Česká soda",
-      "original_title": "Česká soda",
-      "year": 1998,
-      "synopsis": "Tahle řízná česká sodovka se objevila na obrazovkách České televize poprvé 4. 6. 1993, čtyři roky měnila od základu pojetí české televizní satiry a posouvala hranice divácké tolerance do naprosto nebývalých, nekomfortních zón. Celovečerní film shrnul to nejživotnější z natočených dílů pořadu a dodnes působí jako nekompromisní, ucelená rána na solar.",
-      "synopsis_language": "cs",
-      "runtime_min": 90,
-      "genres": [
-        "Komedie"
-      ],
-      "director": [
-        "Ján Sebechlebský",
-        "Jan Hřebejk",
-        "Igor Chaun",
-        "Fero Fenič",
-        "Václav Křístek",
-        "Milan Šteindler",
-        "Petr Čtvrtníček"
-      ],
-      "screenwriter": [
-        "Milan Šteindler",
-        "Petr Čtvrtníček",
-        "David Vávra"
-      ],
-      "cast": [
-        "Petr Čtvrtníček",
-        "Milan Šteindler",
-        "David Vávra",
-        "Jaromír Dulava",
-        "Jitka Sedláčková",
-        "Pavel Bobek",
-        "Vlastimil Zavřel",
-        "Zdeněk Dolejší"
-      ],
-      "production_company": [
-        "Česká televize",
-        "Febio"
-      ],
-      "poster_path": "/hmS4X66df1hDhQCD4TavUTbquyV.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "12+",
-      "tmdb_id": 659354,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=%C4%8Cesk%C3%A1+soda+1998",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-12T13:31:37+00:00"
-    },
-    {
       "film_id": "chlapec a volavka",
       "title_cz": "Chlapec a volavka",
       "title_en": "The Boy and the Heron",
@@ -1271,31 +1169,6 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=CINEMINI",
       "resolved": false,
       "match_reason": "TMDb returned no results for 'CINEMINI'",
-      "match_score": 0.0
-    },
-    {
-      "film_id": "cinemini otevrena lekce pro verejnost",
-      "title_cz": "Cinemini - otevřená lekce pro veřejnost",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Cinemini+-+otev%C5%99en%C3%A1+lekce+pro+ve%C5%99ejnost",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Cinemini - otevřená lekce pro veřejnost'",
       "match_score": 0.0
     },
     {
@@ -1626,53 +1499,6 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Děvče ze Západu (Opera)'",
       "match_score": 0.0
-    },
-    {
-      "film_id": "die my love",
-      "title_cz": "Die My Love",
-      "title_en": "Die My Love",
-      "original_title": "Die My Love",
-      "year": 2025,
-      "synopsis": "Grace a Jackson jsou po uši zamilovaní. Po narození dítěte a přestěhování na venkov si malují společnou budoucnost plnou nadějí a snů. Jenže Grace, vyčerpaná mateřstvím a otrávená vlastním životem, v sobě cítí narůstat něco divokého – nespoutanou energii, kterou nedokáže zastavit. Nekompromisní, temně komický psychothriller Lynne Ramsay vás vtáhne do chaosu ženské duše jako málokterý film.",
-      "synopsis_language": "cs",
-      "runtime_min": 119,
-      "genres": [
-        "Drama"
-      ],
-      "director": [
-        "Lynne Ramsay"
-      ],
-      "screenwriter": [
-        "Lynne Ramsay",
-        "Enda Walsh",
-        "Alice Birch"
-      ],
-      "cast": [
-        "Jennifer Lawrence",
-        "Robert Pattinson",
-        "Sissy Spacek",
-        "LaKeith Stanfield",
-        "Nick Nolte",
-        "Gabrielle Rose",
-        "Clare Coulter",
-        "Sarah Lind"
-      ],
-      "production_company": [
-        "Excellent Cadaver",
-        "Sikelia Productions",
-        "Black Label Media"
-      ],
-      "poster_path": "/kajpShbFhOdpl6yCrLezMrr9tB4.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/dEkFlZzj2cb5F7SShvqkL54E4lr.jpg",
-      "trailer_youtube_key": "2jzXHW6Qe70",
-      "age_rating": "15+",
-      "tmdb_id": 1033148,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Die+My+Love+2025",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-26T14:43:24+00:00"
     },
     {
       "film_id": "divka",
@@ -2294,45 +2120,6 @@
       "resolved_at": "2026-11-14T11:56:17+00:00"
     },
     {
-      "film_id": "elon a pokusni kralici",
-      "title_cz": "Elon a pokusní králíci",
-      "title_en": "Elon Musk Unveiled: The Tesla Experiment",
-      "original_title": "Elon Musk Uncovered: Das Tesla-Experiment",
-      "year": 2026,
-      "synopsis": "Ten den se stal Dillonovi a Naibel osudným. Do zaparkovaného auta mladého páru v plné rychlosti narazila Tesla. Jak se ukázalo, auto jelo v režimu tzv. „autopilota“. I přes neustálé ujišťování ze strany Tesly ohledně bezpečnosti řada rizik přetrvává. Insideři v dokumentu hovoří o tom, že v samotné firmě panují toxické vztahy, sklony k bossingu a vydírání. To jde ruku v ruce s jejím šéfem. Film mapuje, jak se Elon Musk postupně proměnil z věrozvěsta ekologického automobilového pohonu v podivnou ultrapravicovou figuru s mesiášským komplexem, pro kterou je demokracie pouze překážkou.",
-      "synopsis_language": "cs",
-      "runtime_min": 90,
-      "genres": [
-        "Dokumentární"
-      ],
-      "director": [
-        "Andreas Pichler"
-      ],
-      "screenwriter": [
-        "Andreas Pichler",
-        "Anne von Petersdorff",
-        "Christian Beetz"
-      ],
-      "cast": [
-        "Elon Musk",
-        "Donald Trump"
-      ],
-      "production_company": [
-        "Beetz Brothers Film Production"
-      ],
-      "poster_path": "/6UngI29k8qfSf02r0BbReQQTNyG.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/8kiI7O8EHGBxRZy93XLjSYSaVXt.jpg",
-      "trailer_youtube_key": "",
-      "age_rating": "12+",
-      "tmdb_id": 1567688,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Elon+a+pokusn%C3%AD+kr%C3%A1l%C3%ADci+2026",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-13T12:51:54+00:00"
-    },
-    {
       "film_id": "expedice galejnik cz damska jizda",
       "title_cz": "Expedice Galejník CZ (Dámská jízda)",
       "title_en": "",
@@ -2600,79 +2387,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "grinch",
-      "title_cz": "Grinch",
-      "title_en": "How the Grinch Stole Christmas",
-      "original_title": "How the Grinch Stole Christmas",
-      "year": 2000,
-      "synopsis": "Grinch přišel na svět stejně, jako všichni Kdovíci z městečka Kdosice. Jedné chladné noci přistál ve svém parapleštníčku na prahu dvou dobromyslných sester, Růži a Kláry. Ujaly se ho s láskou, přestože už od první chvíle tušily, že se od ostatních kdosických mrňat liší. V osmi letech Grinchovi narostly vousy a chlupy, navíc nazelenalé, a jeho vrstevníci ho provázeli výsměchem snad na každém kroku. Tehdy, v předvánočním čase, opustil domov, zanevřel na všechny, odmítl slavit Vánoce, které jsou pro obyvatele Kdosic téměř posvátné, a usadil se v hluboké jeskyni, vysoko nad městem. Od té doby je už po léta pro všechny Kdovíky i Kdovinky hotovou noční můrou. Nahání jim hrůzu ,a co je ještě horší, i výčitky svědomí",
-      "synopsis_language": "cs",
-      "runtime_min": 105,
-      "genres": [
-        "Rodinný",
-        "Komedie",
-        "Fantasy"
-      ],
-      "director": [
-        "Ron Howard"
-      ],
-      "screenwriter": [
-        "Peter S. Seaman",
-        "Jeffrey Price"
-      ],
-      "cast": [
-        "Jim Carrey",
-        "Taylor Momsen",
-        "Jeffrey Tambor",
-        "Christine Baranski",
-        "Bill Irwin",
-        "Molly Shannon",
-        "Clint Howard",
-        "Josh Ryan Evans"
-      ],
-      "production_company": [
-        "Universal Pictures",
-        "Imagine Entertainment",
-        "LUNI Productions"
-      ],
-      "poster_path": "/yWfYuVjKkrXpMivdfOQFviBdmRR.jpg",
-      "poster_fallback_url": "https://www.kinopritomnost.cz/uploads/images/movies/2025/11/29/b78423cc8031a80f33f53a2f01504221.webp",
-      "backdrop_path": "/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "trailer_youtube_key": "UnyPPS1Z-Vs",
-      "age_rating": "U",
-      "tmdb_id": 8871,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Grinch+2000",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-11-29T13:57:47+00:00"
-    },
-    {
-      "film_id": "hail mary",
-      "title_cz": "Hail Mary",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7511O3SX1.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Hail+Mary",
-      "resolved": false,
-      "match_reason": "title matched 'Hail Mary' but runtime contradict it",
-      "match_score": 0.95
-    },
-    {
       "film_id": "hard boiled",
       "title_cz": "Hard Boiled",
       "title_en": "Hard Boiled",
@@ -2804,53 +2518,6 @@
       "match_reason": "verified against director/runtime (1.01, title 1.00)",
       "match_score": 1.015,
       "resolved_at": "2026-11-14T11:56:19+00:00"
-    },
-    {
-      "film_id": "hope",
-      "title_cz": "Hope",
-      "title_en": "Hope",
-      "original_title": "호프",
-      "year": 2026,
-      "synopsis": "V odlehlé jihokorejské vesnici Hope Harbor dojde k sérii záhadných a násilných incidentů, které místní připisují neznámému tvorovi. Policejní náčelník Bum-seok a policistka Sung-ae se vydávají zjistit, co se skutečně stalo. Mezitím se do nedalekého lesa vypraví skupina lovců v čele se Sung-kim, aby záhadnou bytost vypátrali. Brzy se však z lovců stává kořist. Nic není takové, jak se na první pohled zdá, a to, co lidé považují za skutečnost, může být pouhým klamem. Z neznalosti a strachu se rodí nedůvěra, která postupně přerůstá v konflikt mezi lidmi. Události se začnou vymykat kontrole a zdánlivě izolovaný incident nabývá rozměrů katastrofy, jejíž důsledky mohou být až kosmické.",
-      "synopsis_language": "cs",
-      "runtime_min": 165,
-      "genres": [
-        "Vědeckofantastický",
-        "Mysteriózní",
-        "Akční"
-      ],
-      "director": [
-        "Na Hong-jin"
-      ],
-      "screenwriter": [
-        "Na Hong-jin"
-      ],
-      "cast": [
-        "Hwang Jung-min",
-        "Zo In-sung",
-        "Hoyeon",
-        "Alicia Vikander",
-        "Michael Fassbender",
-        "Taylor Russell",
-        "Cameron Britton",
-        "Lee Sang-hee"
-      ],
-      "production_company": [
-        "Forged Films",
-        "Plus M Entertainment",
-        "Westworld Story"
-      ],
-      "poster_path": "/aPizhuUJFa20289H6pSrvi1p04g.jpg",
-      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2026/08/26/37fb759e26c449cfe84e26d42ab4e7fb.jpg",
-      "backdrop_path": "/qqHFLg90IUSoTmSMpKOOW5RyqN3.jpg",
-      "trailer_youtube_key": "OFaJzL83y0Q",
-      "age_rating": "15+",
-      "tmdb_id": 1058424,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Hope+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-11-28T13:52:09+00:00"
     },
     {
       "film_id": "houpacky",
@@ -3374,49 +3041,6 @@
       "resolved_at": "2026-12-05T14:00:53+00:00"
     },
     {
-      "film_id": "kazdy mlady muz",
-      "title_cz": "Každý mladý muž",
-      "title_en": "Every Young Man",
-      "original_title": "Každý mladý muž",
-      "year": 1966,
-      "synopsis": "Film Každý mladý muž se skládá ze dvou příběhů mladých mužů ve vojenských uniformách. Námětem povídky Achillovy paty, kde se poprvé výrazně představil Pavel Landovský a v malé roli si zde zahrál i Václav Havel, je překonání zdánlivě nepřeklenutelné propasti mezi bohorovným druhoročákem a „bažantem“, který za sebou nemá ještě ani přísahu. Druhá povídka Každý mladý muž je kaleidoskopem autentických vojenských zážitků, postřehů a pozorování. Mladí vojáci se musí vyrovnávat se spoustou problémů, mezi jinými i s problémy sexuálními. Žena se pro vojáky ve výcvikových prostorech stává neskutečnou, téměř vymyšlenou bytostí. Symbolem této neukojené a neukojitelné sexuální touhy je závěrečná scéna vojenské tancovačky.",
-      "synopsis_language": "cs",
-      "runtime_min": 83,
-      "genres": [
-        "Drama"
-      ],
-      "director": [
-        "Pavel Juráček"
-      ],
-      "screenwriter": [
-        "Pavel Juráček"
-      ],
-      "cast": [
-        "Pavel Landovský",
-        "Ivan Vyskočil",
-        "Hana Růžičková",
-        "Otto Šimánek",
-        "Helena Růžičková",
-        "Václav Havel",
-        "Vítězslav Černý",
-        "Jaromír Hanzlík"
-      ],
-      "production_company": [
-        "Filmové studio Barrandov"
-      ],
-      "poster_path": "/bso2IQukgxiNJuHo714aIoqiXHI.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/ysnRxCSVqUwlVK1r1yNyXkguMZb.jpg",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": 257685,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Ka%C5%BEd%C3%BD+mlad%C3%BD+mu%C5%BE+1966",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-28T13:52:10+00:00"
-    },
-    {
       "film_id": "kdyby se holubi promenili ve zlato",
       "title_cz": "Kdyby se holubi proměnili ve zlato",
       "title_en": "If Pigeons Turned to Gold",
@@ -3688,6 +3312,39 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-11-28T13:52:11+00:00"
+    },
+    {
+      "film_id": "kralovska opera",
+      "title_cz": "Královská opera | Abonmá 2026/27",
+      "title_en": "Royal Opera House: Il Trovatore",
+      "original_title": "Royal Opera House: Il Trovatore",
+      "year": 2023,
+      "synopsis": "Vášně rostou, když Manrico a hrabě Luna soupeří o náklonost Leonory. Netuší, že Manricova matka Azucena skrývá po celá desetiletí strašlivé tajemství. Brzy z popela povstane kletba z minulosti se strašlivými následky pro všechny. Energická nová inscenace Adele Thomas, v hlavních rolích s Ludovicem Tézierem a Jamie Barton, je zasazená do světa inspirovaného středověkem Hieronyma Bosche. Verdiho dramatickou operu diriguje Antonio Pappano.",
+      "synopsis_language": "cs",
+      "runtime_min": null,
+      "genres": [
+        "Drama"
+      ],
+      "director": [],
+      "screenwriter": [],
+      "cast": [
+        "Yusif Eyvazov",
+        "Ludovic Tézier",
+        "Jamie Barton",
+        "Roberto Tagliavini"
+      ],
+      "production_company": [],
+      "poster_path": "/hfxuoUoKiyeSxV7piTShHePOrxh.jpg",
+      "poster_fallback_url": "https://www.kinolucerna.cz/uploads/images/movies/2026/09/04/3fbab5d69f110a8af0443e35f5245b77.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1011415,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Kr%C3%A1lovsk%C3%A1+opera+%7C+Abonm%C3%A1+2026%2F27+2023",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (0.77, title 0.77)",
+      "match_score": 0.769,
+      "resolved_at": "2026-12-06T14:10:10+00:00"
     },
     {
       "film_id": "kralovska opera carmen",
@@ -4047,52 +3704,6 @@
       "resolved_at": "2026-12-04T05:44:00+00:00"
     },
     {
-      "film_id": "libanky",
-      "title_cz": "Líbánky",
-      "title_en": "Just Married",
-      "original_title": "Just Married",
-      "year": 2003,
-      "synopsis": "Romantická komedie režiséra Shawna Levyho vypráví o nevydařených líbánkách, i o tom, co jim předcházelo. Tom Leezak a Sarah McNerneyová se poznali na pláži a zamilovali se do sebe na první pohled. Tom pracuje jako rozhlasový noční reportér, dobře vypadá a zbožňuje sportování všeho druhu. Sarah je krásná spisovatelka a pochází z velmi bohaté a velmi snobské rodiny. K velkému překvapení Tomových kamarádů se zamilovaný mladík snaží začlenit do světa své milované. Na první pohled dokonalý pár se rychle rozhodne uzavřít sňatek, i když se to Sářiným rodičům vůbec nezamlouvá. Doufali, že si jejich dcera vezme bohatého obchodníka Petera, s nímž dříve chodila. Svatba se však přesto uskuteční a novomanželé odletí na líbánky do Itálie. Místo romantických chvil v Benátkách je však stíhá jeden malér za druhým a místo milování se neustále hádají. Když se v hotelu „náhodou“ objeví Sářin bývalý nápadník, spory se vyhrotí a zdá se, že s manželstvím i láskou je konec.",
-      "synopsis_language": "cs",
-      "runtime_min": 95,
-      "genres": [
-        "Romantický",
-        "Komedie"
-      ],
-      "director": [
-        "Shawn Levy"
-      ],
-      "screenwriter": [
-        "Sam Harper"
-      ],
-      "cast": [
-        "Ashton Kutcher",
-        "Brittany Murphy",
-        "Christian Kane",
-        "David Moscow",
-        "Monet Mazur",
-        "David Rasche",
-        "Thad Luckinbill",
-        "David Agranov"
-      ],
-      "production_company": [
-        "Robert Simonds Productions",
-        "20th Century Fox",
-        "Mediastream Dritte Film"
-      ],
-      "poster_path": "/FRqnYDjbstsCgLSJJ3SifOh2ca.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/4ZnoQNulHriHTqanH55OlldYYuX.jpg",
-      "trailer_youtube_key": "UhzaFn02IA0",
-      "age_rating": "12+",
-      "tmdb_id": 12090,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=L%C3%ADb%C3%A1nky+2003",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.00, title 1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-19T14:06:37+00:00"
-    },
-    {
       "film_id": "listovani cz blizci veronika gonzalez",
       "title_cz": "LiStOVáNí.cz: Blízcí (Veronika González)",
       "title_en": "",
@@ -4215,31 +3826,6 @@
       "match_score": 0.595
     },
     {
-      "film_id": "maraton duna cast prvni cast druha",
-      "title_cz": "Maraton: Duna: Část první & Část druhá",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/6377S2R3.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Maraton%3A+Duna%3A+%C4%8C%C3%A1st+prvn%C3%AD+%26+%C4%8C%C3%A1st+druh%C3%A1",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Maraton: Duna: Část první & Část druhá'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "marek ztraceny letenska plan 2026",
       "title_cz": "MAREK ZTRACENÝ LETENSKÁ PLÁŇ 2026",
       "title_en": "",
@@ -4316,31 +3902,6 @@
       "match_reason": "verified against director/runtime (1.05, title 1.00)",
       "match_score": 1.05,
       "resolved_at": "2026-10-20T09:50:18+00:00"
-    },
-    {
-      "film_id": "mikulas pred okem",
-      "title_cz": "Mikuláš před Okem",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2022/11/29/31a078f0f10d631e2f18bd2304405d14.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Mikul%C3%A1%C5%A1+p%C5%99ed+Okem",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Mikuláš před Okem'",
-      "match_score": 0.0
     },
     {
       "film_id": "milovany",
@@ -5037,6 +4598,31 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=New+York+double+feature",
       "resolved": false,
       "match_reason": "TMDb returned no results for 'New York double feature'",
+      "match_score": 0.0
+    },
+    {
+      "film_id": "nhl monday night hockey live in imax colorado avalanche vs new york islanders",
+      "title_cz": "NHL Monday Night Hockey Live in IMAX: Colorado Avalanche vs. New York Islanders",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/5368S2R1.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=NHL+Monday+Night+Hockey+Live+in+IMAX%3A+Colorado+Avalanche+vs.+New+York+Islanders",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'NHL Monday Night Hockey Live in IMAX: Colorado Avalanche vs. New York Islanders'",
       "match_score": 0.0
     },
     {
@@ -6195,31 +5781,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "princezna se zlatou hvezdou digitalizovana verze",
-      "title_cz": "Princezna se zlatou hvězdou /digitalizovaná verze/",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Princezna+se+zlatou+hv%C4%9Bzdou+%2Fdigitalizovan%C3%A1+verze%2F",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Princezna se zlatou hvězdou /digitalizovaná verze/'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "prisaham ze za to nemuzu",
       "title_cz": "Přísahám, že za to nemůžu",
       "title_en": "I Swear",
@@ -6309,57 +5870,6 @@
       "match_reason": "verified against director/runtime (0.76, title 0.76)",
       "match_score": 0.762,
       "resolved_at": "2026-11-28T13:52:14+00:00"
-    },
-    {
-      "film_id": "pronasledovany",
-      "title_cz": "Pronásledovaný",
-      "title_en": "Haunted",
-      "original_title": "Haunted",
-      "year": 1995,
-      "synopsis": "David a jeho sestra vyrůstali na anglickém venkově. Jednoho dne však dívka tragicky zahynula v jezeře. Po letech se David vrací na místa svého dětství. Potkává lidi, kteří tvrdí, že u jezera viděli přízrak. Je to duch jeho dávno zemřelé sestry? Děsivé záhady čekají na své rozřešení!",
-      "synopsis_language": "cs",
-      "runtime_min": 108,
-      "genres": [
-        "Mysteriózní",
-        "Horor",
-        "Fantasy",
-        "Romantický"
-      ],
-      "director": [
-        "Lewis Gilbert"
-      ],
-      "screenwriter": [
-        "Lewis Gilbert",
-        "Bob Kellett",
-        "Timothy Prager"
-      ],
-      "cast": [
-        "Aidan Quinn",
-        "Kate Beckinsale",
-        "Anthony Andrews",
-        "John Gielgud",
-        "Anna Massey",
-        "Alex Lowe",
-        "Geraldine Somerville",
-        "Victoria Shalet"
-      ],
-      "production_company": [
-        "Double \"A\" Pictures",
-        "October Films",
-        "American Zoetrope",
-        "Lumière Pictures"
-      ],
-      "poster_path": "/5sJyBJafGtBuvHv6zkXsTFtA3vu.jpg",
-      "poster_fallback_url": "https://www.kinolucerna.cz/uploads/images/movies/2026/10/23/6db2a9797ef6e638f145751cb0735359.jpg",
-      "backdrop_path": "/7MyaGCabKNgJvg5Cpe5NInND7h9.jpg",
-      "trailer_youtube_key": "KB_aYW3ig-k",
-      "age_rating": "R (US)",
-      "tmdb_id": 18801,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Pron%C3%A1sledovan%C3%BD+1995",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.00, title 1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-28T13:52:15+00:00"
     },
     {
       "film_id": "pyramida snu pribeh oceanu",
@@ -6694,50 +6204,48 @@
       "resolved_at": "2026-12-05T14:00:59+00:00"
     },
     {
-      "film_id": "rondallas",
-      "title_cz": "Rondallas",
-      "title_en": "Band Together",
-      "original_title": "Rondallas",
-      "year": 2025,
-      "synopsis": "Two years after the tragic sinking of a fishing boat that shook a small seaside town, members of the rondalla, a traditional Galician music band, decide to get back together in the endeavour to recover their enthusiasm and leave the grieving behind.",
+      "film_id": "rodinne svatky",
+      "title_cz": "Rodinné svátky",
+      "title_en": "Family Xmas",
+      "original_title": "Родинне свято",
+      "year": 2026,
+      "synopsis": "Taras Hrynchenko, a lonely elderly war veteran, decides to cut all contacts with his family for reasons unbeknownst to anyone but himself. His eight-year-old son Mirchyk accidentally comes across a pile of unopened letters that the family has been trying to send to Taras for years, yet, as they were never able to trace him, the letters never reached their intended destination. However, after a surprising mishap, the family ultimately ends up together at the Christmas table. However, things aren't as idyllic as it seems, with the many unresolved conflicts and grievances threatening to undermine an idyllic reunion.",
       "synopsis_language": "en",
-      "runtime_min": 113,
+      "runtime_min": 120,
       "genres": [
-        "Drama",
-        "Hudební"
+        "Komedie",
+        "Drama"
       ],
       "director": [
-        "Daniel Sánchez Arévalo"
+        "Denis Tarasov"
       ],
       "screenwriter": [
-        "Daniel Sánchez Arévalo"
+        "Anna Halytzka"
       ],
       "cast": [
-        "Javier Gutiérrez",
-        "María Vázquez",
-        "Judith Fernández",
-        "Tamar Novas",
-        "Carlos Blanco",
-        "Fer Fraga",
-        "Xosé A. Touriñán",
-        "Marta Larralde"
+        "Anna Birzul",
+        "Angelina Tekucheva",
+        "Lesia Samaieva",
+        "Nina Naboka",
+        "Andrii Ponomarenko",
+        "Viktor Zhdanov",
+        "Іоланта Богдюн",
+        "Olha Sumska"
       ],
       "production_company": [
-        "Bambú Producciones",
-        "Mr. Fields and Friends",
-        "StudioCanal"
+        "MO Films"
       ],
-      "poster_path": "/b7ANRV59Lvyw5pBeOBpsq3kS39n.jpg",
+      "poster_path": "/56PXif3ZPvhngEEWEjp8DIJ7GTH.jpg",
       "poster_fallback_url": "",
-      "backdrop_path": "/uGnlhs7kcSBInWuTfIezpkzYEQ9.jpg",
-      "trailer_youtube_key": "VzlK015UUOk",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
       "age_rating": "",
-      "tmdb_id": 1437873,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Rondallas+2025",
+      "tmdb_id": 1741037,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Rodinn%C3%A9+sv%C3%A1tky+2026",
       "resolved": true,
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
-      "resolved_at": "2026-11-19T14:06:40+00:00"
+      "resolved_at": "2026-12-06T14:10:11+00:00"
     },
     {
       "film_id": "rovnovaha",
@@ -7006,31 +6514,6 @@
       "match_score": 0.9
     },
     {
-      "film_id": "samson a dalila opera",
-      "title_cz": "Samson a Dalila (Opera)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Samson+a+Dalila+%28Opera%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Samson a Dalila (Opera)'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "santova kouzelna dilna",
       "title_cz": "Santova kouzelná dílna",
       "title_en": "Santa's Workshop",
@@ -7120,31 +6603,6 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-12-05T14:01:00+00:00"
-    },
-    {
-      "film_id": "scenicke cteni esperpenta ramona del valle inclana",
-      "title_cz": "Scénické čtení: „Esperpenta Ramóna del Valle-Inclána“",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Sc%C3%A9nick%C3%A9+%C4%8Dten%C3%AD%3A+%E2%80%9EEsperpenta+Ram%C3%B3na+del+Valle-Incl%C3%A1na%E2%80%9C",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Scénické čtení: „Esperpenta Ramóna del Valle-Inclána“'",
-      "match_score": 0.0
     },
     {
       "film_id": "sestry z kourove sauny",
@@ -7484,6 +6942,49 @@
       "resolved_at": "2026-11-27T14:40:53+00:00"
     },
     {
+      "film_id": "stastni spolu",
+      "title_cz": "Šťastni spolu",
+      "title_en": "Happy Together",
+      "original_title": "春光乍洩",
+      "year": 1997,
+      "synopsis": "Byli dva a kromě nich nebylo nic důležité. Vydali se na dlouhou cestu a najednou není, co bylo, a naopak je, co nikdo nechtěl. A na druhém konci světa, v pronajatém pokoji uprostřed Buenos Aires přemýšlí Lai Yiu-Fai, co tu vlastně chtěl? Film Šťastni spolu znamenal pro Kar-Wai Wonga první skutečný vstup na mezinárodní filmové scény, když za něj na MFF v Cannes 1997 získal Cenu za režii. Příběh homosexuální dvojice, jejíž láskyplný a zdánlivě pevný vztah se rozpadne, aniž by jeden nebo druhý věděli proč, částečně šokoval svou otevřeností a zároveň fascinoval originálním způsobem filmového vyprávění, okázale ignorujícím jakákoliv známá pravidla.",
+      "synopsis_language": "cs",
+      "runtime_min": 96,
+      "genres": [
+        "Drama",
+        "Romantický"
+      ],
+      "director": [
+        "Wong Kar-wai"
+      ],
+      "screenwriter": [
+        "Wong Kar-wai"
+      ],
+      "cast": [
+        "Leslie Cheung Kwok-wing",
+        "Tony Leung Chiu-wai",
+        "Chang Chen",
+        "Gregory Dayton"
+      ],
+      "production_company": [
+        "Block 2 Pictures",
+        "Seowoo Film Company",
+        "Prénom H Co. Ltd.",
+        "Jet Tone Production"
+      ],
+      "poster_path": "/tvoiZP6jtdSd5K8yOkZOtOmsdKA.jpg",
+      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2025/11/25/f95259ea5bac69cc50cfc78593c8afce.jpg",
+      "backdrop_path": "/2Xkd3WeAx11cHxb4Lr3wnSNDWcd.jpg",
+      "trailer_youtube_key": "cU_u8xQspQg",
+      "age_rating": "12+",
+      "tmdb_id": 18329,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%A0%C5%A5astni+spolu+1997",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.15, title 1.00)",
+      "match_score": 1.15,
+      "resolved_at": "2026-12-06T14:10:11+00:00"
+    },
+    {
       "film_id": "strihoruky edward",
       "title_cz": "Střihoruký Edward",
       "title_en": "Edward Scissorhands",
@@ -7578,6 +7079,53 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Studio DVA divadlo: Beckham (živě)'",
       "match_score": 0.0
+    },
+    {
+      "film_id": "stvoreni pro lasku",
+      "title_cz": "Stvořeni pro lásku",
+      "title_en": "In the Mood for Love",
+      "original_title": "花樣年華",
+      "year": 2000,
+      "synopsis": "Paní Chan a pan Chow se ve stejný den stěhují do sousedních bytů. Záhy zjišťují, že jim jsou jejich partneři nevěrní. Dva osamělí lidé, kteří nechtějí být jako ti druzí, se setkávají v drobných gestech, opakujících se situacích a nevyřčených slovech. Mezi nimi se rodí skutečná láska, kterou však nelze naplnit ani vyslovit.",
+      "synopsis_language": "cs",
+      "runtime_min": 98,
+      "genres": [
+        "Drama",
+        "Romantický"
+      ],
+      "director": [
+        "Wong Kar-wai"
+      ],
+      "screenwriter": [
+        "Wong Kar-wai",
+        "Liu Yichang"
+      ],
+      "cast": [
+        "Maggie Cheung Man-Yuk",
+        "Tony Leung Chiu-wai",
+        "Siu Ping-lam",
+        "Rebecca Pan Tik-hua",
+        "Kelly Lai Chen",
+        "Joe Cheung Tung-cho",
+        "Chan Man-Lei",
+        "Koo Kam-Wah"
+      ],
+      "production_company": [
+        "Block 2 Pictures",
+        "Paradis Films",
+        "Jet Tone Production"
+      ],
+      "poster_path": "/b3XRY5LumAndMxVvIw1Cv2fQHZq.jpg",
+      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2022/11/14/3704954d174af821606e37b1bce6f178.jpg",
+      "backdrop_path": "/ffQFnAUm2Uu4RU0nijpjPRf9TBT.jpg",
+      "trailer_youtube_key": "rc3QleuaQMw",
+      "age_rating": "12+",
+      "tmdb_id": 843,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Stvo%C5%99eni+pro+l%C3%A1sku+2000",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.15, title 1.00)",
+      "match_score": 1.15,
+      "resolved_at": "2026-12-06T14:10:12+00:00"
     },
     {
       "film_id": "sv mikulas a ztraceny dopis",
@@ -7795,54 +7343,53 @@
       "match_score": 0.0
     },
     {
-      "film_id": "tlapkova patrola dinosauri film",
-      "title_cz": "Tlapková patrola: Dinosauří film",
-      "title_en": "PAW Patrol: The Dino Movie",
-      "original_title": "PAW Patrol: The Dino Movie",
+      "film_id": "ticha pritelkyne",
+      "title_cz": "Tichá přítelkyně",
+      "title_en": "Silent Friend",
+      "original_title": "Silent Friend",
       "year": 2026,
-      "synopsis": "Nejroztomilejší psí záchranáři z Tlapkové patroly se vracejí s dalším velkým dobrodružstvím. Čeká je výprava na zapomenutý exotický ostrov, na kterém dosud žijí dinosauři. A ti nemají návštěvy moc rádi.",
+      "synopsis": "V srdci botanické zahrady univerzitního města v Německu stojí majestátný jinan – prastará matka zahrady a tichá svědkyně tří epoch a tří lidských osudů hledajících svobodu a spojení s živým srdcem zahrady. V roce 2020 pod její korunou neurovědec z Hongkongu zahajuje nečekaný experiment. O půl století dříve prochází mladý muž proměnou díky prostému poutu s rostlinou. A v roce 1908 skrze nenápadné fotografie odkrývá první studentka tamní univerzity neuvěřitelné vzorce vesmíru. Ildikó Enyedi, jedna z nejoriginálnějších osobností současného filmu, se vrací s fascinující filmovou meditací. Skrze uhrančivé svědectví jinanu nás přivádí k té nejprostší otázce: co znamená být člověkem a skutečně někam patřit?",
       "synopsis_language": "cs",
-      "runtime_min": 88,
+      "runtime_min": 147,
       "genres": [
-        "Animovaný",
-        "Dobrodružný",
-        "Rodinný",
-        "Fantasy",
-        "Komedie"
+        "Drama"
       ],
       "director": [
-        "Cal Brunker"
+        "Ildikó Enyedi"
       ],
       "screenwriter": [
-        "Cal Brunker",
-        "Bob Barlen"
+        "Ildikó Enyedi"
       ],
       "cast": [
-        "Carter Young",
-        "Mckenna Grace",
-        "Terry Crews",
-        "Meredith MacNeill",
-        "Ron Pardo",
-        "Jennifer Hudson",
-        "Hayden Chemberlen",
-        "Fortune Feimster"
+        "Tony Leung Chiu-wai",
+        "Luna Wedler",
+        "Enzo Brumm",
+        "Sylvester Groth",
+        "Martin Wuttke",
+        "Johannes Hegemann",
+        "Rainer Bock",
+        "Léa Seydoux"
       ],
       "production_company": [
-        "Spin Master",
-        "Nickelodeon Movies",
-        "Paramount Animation"
+        "Pandora Film",
+        "Galatée Films",
+        "Inforg-M&M Film",
+        "Rediance",
+        "ZDF/Arte",
+        "ARTE France Cinéma",
+        "Allons Voir"
       ],
-      "poster_path": "/oIKOZuF94JsTRNUyZZgsFi183b1.jpg",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7760D2SS1.jpg",
-      "backdrop_path": "/dY4LyVSvjk9dN20YsxuouaMIMox.jpg",
-      "trailer_youtube_key": "xgI5iYmOf5Q",
+      "poster_path": "/7lub1FqcCpcnEmTy8Ohhp6pqxQI.jpg",
+      "poster_fallback_url": "https://www.kinosvetozor.cz/uploads/images/movies/2026/05/29/158b7a24807c297d6715bb753cb2feec.jpg",
+      "backdrop_path": "/iOIc1rD53iF5D5y5pVGEs8uUTVc.jpg",
+      "trailer_youtube_key": "TaRZnpAmtJk",
       "age_rating": "U",
-      "tmdb_id": 1185806,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Tlapkov%C3%A1+patrola%3A+Dinosau%C5%99%C3%AD+film+2026",
+      "tmdb_id": 1168719,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Tich%C3%A1+p%C5%99%C3%ADtelkyn%C4%9B+2026",
       "resolved": true,
-      "match_reason": "verified against director/runtime (1.05, title 1.00)",
-      "match_score": 1.05,
-      "resolved_at": "2026-12-01T23:27:34+00:00"
+      "match_reason": "verified against director/runtime (1.15, title 1.00)",
+      "match_score": 1.15,
+      "resolved_at": "2026-12-06T14:10:12+00:00"
     },
     {
       "film_id": "tri musketyri d artagnan",
@@ -7896,54 +7443,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-01T23:27:35+00:00"
-    },
-    {
-      "film_id": "tri prani pro popelku",
-      "title_cz": "Tři přání pro Popelku",
-      "title_en": "Three Wishes for Cinderella",
-      "original_title": "Tre nøtter til Askepott",
-      "year": 2021,
-      "synopsis": "Tři přání pro Popelku je nové zpracování legendární pohádky scenáristy Františka Pavlíčka a režiséra Václava Vorlíčka Tři oříšky pro Popelku. Severská pocta české filmové klasice přináší její moderní velkolepou verzi, nové kostýmy, scenérie nefalšované norské zimy a divokých zasněžených hvozdů a samozřejmě i zdravou dávku kouzel. Stejně jako u nás nebo v Německu se právě Vorlíčkova Popelka stala nesmrtelnou vánoční pohádkou i v Norsku, diváci ji tam milují a právě místní tvůrci si proto troufli ji po téměř padesáti letech znovu převyprávět. V příběhu odvahy, lásky, dobrého srdce a magie bude Popelka po smrti svého otce znovu bojovat s tyranskou macechou a nevlastní sestrou, překazí lov třem mladíkům a díky kouzelným oříškům se zúčastní úchvatného plesu, kde získá princovo srdce a na útěku ztratí svůj střevíček.",
-      "synopsis_language": "cs",
-      "runtime_min": 89,
-      "genres": [
-        "Fantasy",
-        "Rodinný"
-      ],
-      "director": [
-        "Cecilie A. Mosli"
-      ],
-      "screenwriter": [
-        "Siv Rajendram Eliassen",
-        "Anna Bache-Wiig",
-        "Kamilla Krogsveen",
-        "Karsten Fullu"
-      ],
-      "cast": [
-        "Astrid S",
-        "Cengiz Al",
-        "Ellen Dorrit Petersen",
-        "Ingrid Unnur Giæver",
-        "Thorbjørn Harr",
-        "Nasrin Khusrawi",
-        "Nils Jørgen Kaalstad",
-        "Bjørn Sundquist"
-      ],
-      "production_company": [
-        "Storm Films",
-        "Friland Produksjon AS"
-      ],
-      "poster_path": "/8FjhnhaQGsLmwHJ88c9frOjVDqC.jpg",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/4823O2X1.jpg",
-      "backdrop_path": "/cVRI4BHo4egESBdWkIfdDJGZ2Hb.jpg",
-      "trailer_youtube_key": "eDerY4O2Yzw",
-      "age_rating": "U",
-      "tmdb_id": 660262,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=T%C5%99i+p%C5%99%C3%A1n%C3%AD+pro+Popelku+2021",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.05, title 1.00)",
-      "match_score": 1.05,
-      "resolved_at": "2026-11-17T14:06:10+00:00"
     },
     {
       "film_id": "tri tydny pod morem",
@@ -8246,56 +7745,6 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-11-24T15:30:43+00:00"
-    },
-    {
-      "film_id": "vlak do pusanu",
-      "title_cz": "Vlak do Pusanu",
-      "title_en": "Train to Busan",
-      "original_title": "부산행",
-      "year": 2016,
-      "synopsis": "Rozvedený Seok Woo je workoholikem tělem i duší. Své malé dcery Soo-an si tak příliš neužije. Nyní má Soo-an narozeniny a za každou cenu si přeje navštívit maminku. Seok Woo souhlasí a společně se tak vydávají rychlovlakem ze Soulu do Busanu. Vlak je téměř připraven k odjezdu, jenže na poslední chvíli do něho naskočí nezdravě vypadající dívka. Stačí jedno kousnutí a následkem domino efektu během pár minut většina pasažérů zmutuje v krvežíznivé zombies. Pro ty zbývající právě začíná holý boj o přežití.",
-      "synopsis_language": "cs",
-      "runtime_min": 118,
-      "genres": [
-        "Akční",
-        "Horor",
-        "Thriller",
-        "Dobrodružný"
-      ],
-      "director": [
-        "Yeon Sang-ho"
-      ],
-      "screenwriter": [
-        "Park Joo-suk"
-      ],
-      "cast": [
-        "Gong Yoo",
-        "Kim Su-an",
-        "Jung Yu-mi",
-        "Don Lee",
-        "Choi Woo-shik",
-        "An So-hee",
-        "Kim Eui-sung",
-        "Ye Su-jeong"
-      ],
-      "production_company": [
-        "Next Entertainment World",
-        "RedPeter Films",
-        "Contents Panda",
-        "Union Investment Partners",
-        "KTB Network"
-      ],
-      "poster_path": "/6XvEZVBFFjybvb1yQd1qfOC6F2S.jpg",
-      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2026/11/09/37c5917901dc9ccd5deb9dda073b0f05.jpg",
-      "backdrop_path": "/brnfCYyz8EMbBrHgmh8sCwBi5i1.jpg",
-      "trailer_youtube_key": "4qm59Rcq1Fw",
-      "age_rating": "NR (US)",
-      "tmdb_id": 396535,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Vlak+do+Pusanu+2016",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.08, title 0.93)",
-      "match_score": 1.079,
-      "resolved_at": "2026-11-28T13:52:17+00:00"
     },
     {
       "film_id": "vsichni fotri jsou lotri",
