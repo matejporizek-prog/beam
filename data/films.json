@@ -1,7 +1,57 @@
 {
-  "generated_at": "2026-12-07T16:38:49+00:00",
+  "generated_at": "2026-12-08T16:13:03+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
+    {
+      "film_id": "1 1 1",
+      "title_cz": "1+1+1",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=1%2B1%2B1",
+      "resolved": false,
+      "match_reason": "no candidate scored above 0.75",
+      "match_score": 0.571
+    },
+    {
+      "film_id": "2v1 fascinujici japonsko amp na kole pres afriku ii",
+      "title_cz": "2v1: Fascinující Japonsko &amp; Na kole přes Afriku II",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2026/10/12/39d97e9f3133ae0a468ecc11cf3d5ace.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=2v1%3A+Fascinuj%C3%ADc%C3%AD+Japonsko+%26amp%3B+Na+kole+p%C5%99es+Afriku+II",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for '2v1: Fascinující Japonsko &amp; Na kole přes Afriku II'",
+      "match_score": 0.0
+    },
     {
       "film_id": "33 kroku",
       "title_cz": "33 kroků",
@@ -201,6 +251,44 @@
       "resolved_at": "2026-12-04T05:43:53+00:00"
     },
     {
+      "film_id": "architektura cssr 58 89",
+      "title_cz": "Architektura ČSSR 58–89",
+      "title_en": "Czechoslovak Architecture 58–89",
+      "original_title": "Architektura ČSSR 58–89",
+      "year": 2024,
+      "synopsis": "Brutálně krásná, ale brutálně opomíjená. Vedle šedé záplavy prefabrikovaných paneláků vznikaly ve druhé polovině dvacátého století také výjimečné, spirituální a nadčasové stavby, které budily pozornost i na Západě. Jan Zajíček natočil podle námětu Vladimira 518 unikátní celovečerní výpravu do předrevoluční architektonické scény. Na pozadí impozantních záběrů nejzajímavějších českých i slovenských poválečných budov, doplněných o svědectví předních architektů a teoretiků, vyvstává plastický portrét doby, kde vedle oficiálního a řízeně strukturovaného bujelo mnoho organického, moderního a inspirativního.",
+      "synopsis_language": "cs",
+      "runtime_min": 126,
+      "genres": [
+        "Dokumentární"
+      ],
+      "director": [
+        "Jan Zajíček"
+      ],
+      "screenwriter": [
+        "Jan Zajíček",
+        "Henrieta Moravčíková"
+      ],
+      "cast": [],
+      "production_company": [
+        "Film Kolektiv",
+        "Azyl Production",
+        "Česká televize",
+        "RTVS"
+      ],
+      "poster_path": "/7onVRqPdy9J9GqRM3XcRlwhCaDF.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/wOxyfgdMQN47pAp7WN5eZ8W1Y9f.jpg",
+      "trailer_youtube_key": "5eQknD4W_dw",
+      "age_rating": "U",
+      "tmdb_id": 1301895,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Architektura+%C4%8CSSR+58%E2%80%9389+2024",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:42+00:00"
+    },
+    {
       "film_id": "arco",
       "title_cz": "Arco",
       "title_en": "Arco",
@@ -250,6 +338,54 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-12-04T05:43:54+00:00"
+    },
+    {
+      "film_id": "arru",
+      "title_cz": "Árru",
+      "title_en": "Árru",
+      "original_title": "Árru",
+      "year": 2027,
+      "synopsis": "Sámi reindeer herder Maia fights to protect her ancestral lands from a looming mining project. Amid the growing protests, she is also confronted with deeply buried family traumas. Maia is forced to make a decision.",
+      "synopsis_language": "en",
+      "runtime_min": 98,
+      "genres": [
+        "Drama",
+        "Hudební"
+      ],
+      "director": [
+        "Elle Sofe Sara"
+      ],
+      "screenwriter": [
+        "Johan Fasting",
+        "Elle Sofe Sara"
+      ],
+      "cast": [
+        "Sara Marielle Gaup Beaska",
+        "Simon Issát Marainen",
+        "Ayla Gáren Audhild P. Nutti",
+        "Mikkel Gaup"
+      ],
+      "production_company": [
+        "Mer Film",
+        "Stær",
+        "Garagefilm International",
+        "It's Alive Films",
+        "Bord Cadre Films",
+        "Sovereign Films",
+        "Arctic Film Norway",
+        "Elle Sofe Company"
+      ],
+      "poster_path": "/UFAIK0f9qvQYndcUF6i2hrSqSb.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/3Kx7oin2hisjrhP9aQ8vtizn9aO.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1431677,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%C3%81rru+2027",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:43+00:00"
     },
     {
       "film_id": "asterix a obelix kralovstvi nubie",
@@ -375,31 +511,6 @@
       "resolved_at": "2026-10-03T10:12:42+00:00"
     },
     {
-      "film_id": "avengers doomsday dabing atmos iv",
-      "title_cz": "Avengers: Doomsday DABING ATMOS IV",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Avengers%3A+Doomsday+DABING+ATMOS+IV",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Avengers: Doomsday DABING ATMOS IV'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "avengers doomsday dabing iv",
       "title_cz": "Avengers: Doomsday DABING IV",
       "title_en": "",
@@ -422,6 +533,31 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=Avengers%3A+Doomsday+DABING+IV",
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Avengers: Doomsday DABING IV'",
+      "match_score": 0.0
+    },
+    {
+      "film_id": "avengers doomsday dabing tdl iv",
+      "title_cz": "Avengers: Doomsday DABING TDL IV",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Avengers%3A+Doomsday+DABING+TDL+IV",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Avengers: Doomsday DABING TDL IV'",
       "match_score": 0.0
     },
     {
@@ -788,6 +924,31 @@
       "resolved_at": "2026-11-16T13:20:36+00:00"
     },
     {
+      "film_id": "boj za gronsko",
+      "title_cz": "Boj za Grónsko",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Boj+za+Gr%C3%B3nsko",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Boj za Grónsko'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "bts world tour arirang in jakarta live viewing",
       "title_cz": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
       "title_en": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
@@ -1107,6 +1268,49 @@
       "resolved_at": "2026-12-05T14:00:50+00:00"
     },
     {
+      "film_id": "christiania",
+      "title_cz": "Christiania",
+      "title_en": "Christiania",
+      "original_title": "Christiania",
+      "year": 1977,
+      "synopsis": "Freetown Christiania, also known as Christiania, is an intentional community and commune of about 850 to 1,000 residents, covering 7.7 hectares (19 acres) in the borough of Christianshavn in the Danish capital city of Copenhagen. Christiania has been a source of controversy since its creation in a squatted military area in 1971. Its cannabis trade was tolerated by authorities until 2004. Since then, relations between Christiania and Danish authorities have been strained.",
+      "synopsis_language": "en",
+      "runtime_min": 87,
+      "genres": [
+        "Dokumentární"
+      ],
+      "director": [
+        "Flemming Colstrup",
+        "Ove Nyholm"
+      ],
+      "screenwriter": [
+        "Flemming Colstrup",
+        "Ove Nyholm"
+      ],
+      "cast": [
+        "Kim Larsen",
+        "Egon Aagard",
+        "Arne Würgler",
+        "Franz Beckerlee",
+        "Wili Jønsson",
+        "Søren Berlev",
+        "Kjeld Olesen",
+        "Elisabeth Gramu"
+      ],
+      "production_company": [],
+      "poster_path": "/wR5TZ8xAac2HaKUxzCz5lfN6ovi.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/fbd4UrsC9br7VxJa8cnKBJP7yq0.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 693847,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Christiania+1977",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.00, title 1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:45+00:00"
+    },
+    {
       "film_id": "chungking express",
       "title_cz": "Chungking Express",
       "title_en": "Chungking Express",
@@ -1370,6 +1574,50 @@
       "resolved_at": "2026-11-13T12:51:52+00:00"
     },
     {
+      "film_id": "dance club",
+      "title_cz": "Dance Club",
+      "title_en": "The Dance Club",
+      "original_title": "The Dance Club",
+      "year": 2025,
+      "synopsis": "Johannes, an eccentric psychology student, takes us on a twisted journey. Together with performance artist Rakel, he forms an unconventional club with his patients to help them fight back against those who have caused them pain. As the club grows, Johannes struggles to keep it together, while inconveniently falling head over heels for Rakel.",
+      "synopsis_language": "en",
+      "runtime_min": 99,
+      "genres": [
+        "Komedie",
+        "Romantický"
+      ],
+      "director": [
+        "Lisa Langseth"
+      ],
+      "screenwriter": [
+        "Lisa Langseth"
+      ],
+      "cast": [
+        "Nils Wetterholm",
+        "Alva Bratt",
+        "Matias Varela",
+        "Julia Franzén",
+        "Evelyn Mok",
+        "Pernilla August",
+        "Kristina Törnqvist",
+        "Karin Bertling"
+      ],
+      "production_company": [
+        "Meta Film Stockholm"
+      ],
+      "poster_path": "/df3PtFXJvcGwHdYGYxEf6MxeV5z.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/xs3352glv8kRtxsE1kV0l7ChZMn.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1505914,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Dance+Club+2025",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (0.83, title 0.83)",
+      "match_score": 0.833,
+      "resolved_at": "2026-12-08T16:12:46+00:00"
+    },
+    {
       "film_id": "de gaulle 1 odboj",
       "title_cz": "De Gaulle 1: Odboj",
       "title_en": "De Gaulle: Résistance",
@@ -1506,6 +1754,54 @@
       "match_score": 0.0
     },
     {
+      "film_id": "divka v oblacich",
+      "title_cz": "Dívka v oblacích",
+      "title_en": "Cloud Girl",
+      "original_title": "La Fille dans les nuages",
+      "year": 2026,
+      "synopsis": "Providence je desetiletá dívka, která žije v Paříži se svým strýcem Jasonem a morčetem Airbagem. Miluje knižní ságu Strážci Země. Její autor Octavius bydlí shodou okolností hned vedle – a Providence brzy zjistí, že jeho příběhy nejsou jen fikcí. Octavius totiž píše kouzelným perem, které dokáže proměnit fantazii ve skutečnost. Když se z knih nešťastnou náhodou osvobodí temná bytost Necato, původní tvůrce kouzelného pera, ocitá se v ohrožení svět fantazie i ten reálný. Spisovatle Octavius proto svěří pero Providence a vyšle ji na nebezpečnou cestu za tajemným bratrstvem, které ho může ochránit. Providence se svým mluvícím morčetem Aribagem prochází fantastickými světy a musí se rozhodnout, zda dá přednost vlastním snům, nebo zachrání skutečný svět.",
+      "synopsis_language": "cs",
+      "runtime_min": 88,
+      "genres": [
+        "Animovaný",
+        "Dobrodružný",
+        "Fantasy"
+      ],
+      "director": [
+        "Philippe Riche"
+      ],
+      "screenwriter": [
+        "Luc Bossi",
+        "Philippe Riche"
+      ],
+      "cast": [
+        "Louane",
+        "Jamel Debbouze",
+        "Grégoire Ludig",
+        "Patrick Brûll",
+        "Clémentine Domptail",
+        "Pauline Moulène",
+        "Érik Stouvenaker",
+        "Kaycie Chase"
+      ],
+      "production_company": [
+        "Brio Films",
+        "SCOPE Pictures",
+        "Panama Productions"
+      ],
+      "poster_path": "/nBb5O0qPHrI2rRqrCtHcxIy4qgI.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/389wYUs5IbMRubAPbrJpj21Ftgb.jpg",
+      "trailer_youtube_key": "UdLKENyhjKM",
+      "age_rating": "U",
+      "tmdb_id": 1151265,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=D%C3%ADvka+v+oblac%C3%ADch+2026",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:46+00:00"
+    },
+    {
       "film_id": "divoky kun devitka",
       "title_cz": "Divoký kůň Devítka",
       "title_en": "",
@@ -1553,31 +1849,6 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=Divok%C3%BD+k%C5%AF%C5%88+Dev%C3%ADtka+%28English+friendly%29",
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Divoký kůň Devítka (English friendly)'",
-      "match_score": 0.0
-    },
-    {
-      "film_id": "dlouha ruka zakona",
-      "title_cz": "Dlouhá ruka zákona",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2026/11/11/13cef87175b2e9b84bf21345c606bd84.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Dlouh%C3%A1+ruka+z%C3%A1kona",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Dlouhá ruka zákona'",
       "match_score": 0.0
     },
     {
@@ -1629,6 +1900,36 @@
       "resolved_at": "2026-11-14T11:56:16+00:00"
     },
     {
+      "film_id": "doktor na tripu",
+      "title_cz": "Doktor na tripu",
+      "title_en": "Doktor na tripu",
+      "original_title": "Doktor na tripu",
+      "year": 2025,
+      "synopsis": "Každý čtvrtý člověk si během života projde nějakou formou duševního onemocnění. Deprese, úzkosti a další psychické potíže nejsou pouze individuálními problémy – jsou odrazem stresujícího a rychle se měnícího tempa moderní společnosti. Tibor, Richard a Lucie se dlouhé roky potýkají s depresí. Jejich cesta byla plná frustrace a beznaděje. Podobně jako tisícům dalších pacientů jim tradiční antidepresiva nepřinesla žádnou úlevu. Když už se zdálo, že možnost změny není, objevila se nová naděje: přelomový výzkum pod vedením MUDr. Tomáše Páleníčka a mezinárodního vědeckého týmu. Jejich cíl je ambiciózní: zjistit, zda psychedelické látky mohou přinést skutečnou změnu v životech lidí s depresí a otevřít dveře novým alternativním metodám léčby. Výsledky z laboratoří se vydávají ověřit do srdce amazonského pralesa. Zkušenosti tamějších původních obyvatel mohou v jejich bádání představovat zásadní průlom.",
+      "synopsis_language": "cs",
+      "runtime_min": 84,
+      "genres": [
+        "Dokumentární"
+      ],
+      "director": [
+        "David Čálek"
+      ],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "/bg5FpwOk960iAOR4GieAnJ7wk1I.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "12+",
+      "tmdb_id": 1481648,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Doktor+na+tripu+2025",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:47+00:00"
+    },
+    {
       "film_id": "donnie darko",
       "title_cz": "Donnie Darko",
       "title_en": "Donnie Darko",
@@ -1674,31 +1975,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-07T16:38:40+00:00"
-    },
-    {
-      "film_id": "dopis pro davida",
-      "title_cz": "Dopis pro Davida",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.kinosvetozor.cz/uploads/images/movies/2026/11/23/2682f47dd209c860f211c292d7f53040.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Dopis+pro+Davida",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Dopis pro Davida'",
-      "match_score": 0.0
     },
     {
       "film_id": "dovzenko prvni pohled",
@@ -2094,31 +2370,6 @@
       "resolved_at": "2026-10-29T11:17:53+00:00"
     },
     {
-      "film_id": "ebenezer vanocni koleda english friendly",
-      "title_cz": "Ebenezer: Vánoční koleda (English friendly)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Ebenezer%3A+V%C3%A1no%C4%8Dn%C3%AD+koleda+%28English+friendly%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Ebenezer: Vánoční koleda (English friendly)'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "electric kiss",
       "title_cz": "Electric Kiss",
       "title_en": "La Vénus électrique",
@@ -2395,6 +2646,31 @@
       "match_reason": "verified against director/runtime (1.00, title 1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-10-06T11:48:10+00:00"
+    },
+    {
+      "film_id": "fascinujici japonsko ondrej tomsovsky",
+      "title_cz": "Fascinující Japonsko – Ondřej Tomšovský",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2026/10/08/35ac4414278801a5e6edda16e5b00983.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Fascinuj%C3%ADc%C3%AD+Japonsko+%E2%80%93+Ond%C5%99ej+Tom%C5%A1ovsk%C3%BD",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Fascinující Japonsko – Ondřej Tomšovský'",
+      "match_score": 0.0
     },
     {
       "film_id": "filmovy klub mama uz me nema rada",
@@ -2750,31 +3026,6 @@
       "resolved_at": "2026-10-29T11:17:56+00:00"
     },
     {
-      "film_id": "hovory pod platnem vaclav zmolik hovori s tatjanou medveckou",
-      "title_cz": "Hovory pod plátnem - Václav Žmolík hovoří s Taťjanou Medveckou",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Hovory+pod+pl%C3%A1tnem+-+V%C3%A1clav+%C5%BDmol%C3%ADk+hovo%C5%99%C3%AD+s+Ta%C5%A5janou+Medveckou",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Hovory pod plátnem - Václav Žmolík hovoří s Taťjanou Medveckou'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "hunger games usvit sklizne",
       "title_cz": "Hunger Games: Úsvit sklizně",
       "title_en": "The Hunger Games: Sunrise on the Reaping",
@@ -2884,6 +3135,76 @@
       "resolved_at": "2026-12-05T14:00:52+00:00"
     },
     {
+      "film_id": "ivetka a hora",
+      "title_cz": "Ivetka a hora",
+      "title_en": "Ivetka a hora",
+      "original_title": "Ivetka a hora",
+      "year": 2008,
+      "synopsis": "Příběh dívky a ženy, která se pět let setkávala a rozmlouvala s Pannou Marií.",
+      "synopsis_language": "cs",
+      "runtime_min": 83,
+      "genres": [
+        "Dokumentární"
+      ],
+      "director": [
+        "Vít Janeček",
+        "Jan Gogola ml."
+      ],
+      "screenwriter": [
+        "Vít Janeček"
+      ],
+      "cast": [],
+      "production_company": [
+        "Negativ",
+        "Česká televize"
+      ],
+      "poster_path": "/1piDtifkuKSBmgBkj3cjQg4zRYM.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/hh5fryU8UV5AqHCcj9vgjbIkVw7.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 456406,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Ivetka+a+hora+2008",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:48+00:00"
+    },
+    {
+      "film_id": "ja herec",
+      "title_cz": "Já, herec",
+      "title_en": "I, Actor",
+      "original_title": "Já, herec",
+      "year": 2024,
+      "synopsis": "Detailní sonda do zkušebního procesu divadelní inscenace Já, Feuerbach podle hry úspěšného německého dramatika Tankreda Dorsta představuje Ivana Řezáče v hlavní roli stárnoucího hereckého mistra. Dokumentární snímek o přípravě inscenace založené na principu divadla na divadle pomocí filmových prostředků zkoumá smysl divadelního umění a v civilních rozhovorech ansámblu mimo role odhaluje, že i herečky a herci samotní často tápou po smyslu své profese. Někdy vtipné a jindy kritické momenty v průběhu přípravy divadelního díla přitom odhalují mnohá úskalí, která přináší kolektivní práce v současné společnosti.",
+      "synopsis_language": "cs",
+      "runtime_min": 110,
+      "genres": [
+        "Dokumentární"
+      ],
+      "director": [
+        "Martin Ryšavý"
+      ],
+      "screenwriter": [],
+      "cast": [
+        "Ivan Řezáč"
+      ],
+      "production_company": [
+        "Cinepoint"
+      ],
+      "poster_path": "/gKIvRCieMKDjInP9xmVlsOmKsHv.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/9tVzjHUKZXDtjC2ur2s4aVlcKqz.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1378596,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=J%C3%A1%2C+herec+2024",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:48+00:00"
+    },
+    {
       "film_id": "ja rocky",
       "title_cz": "Já, Rocky",
       "title_en": "I Play Rocky",
@@ -2982,54 +3303,97 @@
       "match_score": 0.0
     },
     {
-      "film_id": "jam sessh prague vol 75",
-      "title_cz": "Jam Sessh Prague vol. 75",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.kinopritomnost.cz/uploads/images/movies/2023/04/20/cdc15001d63454ae2a52faa328285e02.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Jam+Sessh+Prague+vol.+75",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Jam Sessh Prague vol. 75'",
-      "match_score": 0.0
+      "film_id": "jeji soukrome peklo",
+      "title_cz": "Její soukromé peklo",
+      "title_en": "Her Private Hell",
+      "original_title": "Her Private Hell",
+      "year": 2026,
+      "synopsis": "Když tajemná mlha zahalí futuristickou metropoli a vypustí smrtící a nepolapitelnou bytost, mladá žena sužovaná problémy se vydává hledat svého otce. Její pátrání se protne s osudem amerického vojáka, který se vydal na strastiplnou odyseu, aby zachránil svou dceru z pekla.",
+      "synopsis_language": "cs",
+      "runtime_min": 109,
+      "genres": [
+        "Horor",
+        "Thriller",
+        "Vědeckofantastický"
+      ],
+      "director": [
+        "Nicolas Winding Refn"
+      ],
+      "screenwriter": [
+        "Nicolas Winding Refn",
+        "Esti Giordani"
+      ],
+      "cast": [
+        "Sophie Thatcher",
+        "Charles Melton",
+        "Havana Rose Liu",
+        "Kristine Froseth",
+        "Shioli Kutsuna",
+        "Aoi Yamada",
+        "Dougray Scott",
+        "Diego Calva"
+      ],
+      "production_company": [
+        "NEON",
+        "byNWR",
+        "Pillow"
+      ],
+      "poster_path": "/kiFacg75KVjy0AM3S4QmbPas8zL.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/hS4FcOM5y71FurkBQgDLTBxmWZh.jpg",
+      "trailer_youtube_key": "C7E-0t1TfzM",
+      "age_rating": "15+",
+      "tmdb_id": 1469342,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Jej%C3%AD+soukrom%C3%A9+peklo+2026",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:49+00:00"
     },
     {
-      "film_id": "jan svankmajer hmyz",
-      "title_cz": "Jan Švankmajer: Hmyz",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
+      "film_id": "jeste nejsem kym chci byt",
+      "title_cz": "Ještě nejsem, kým chci být",
+      "title_en": "I'm Not Everything I Want to Be",
+      "original_title": "Ještě nejsem, kým chci být",
+      "year": 2024,
+      "synopsis": "Po sovětské invazi do Československa v roce 1968 se mladá fotografka Libuše Jarcovjáková snaží vymanit z pout československé normalizace, vydává se na divokou cestu za svobodou a své zážitky zachycuje na tisících subjektivních fotografií.",
+      "synopsis_language": "cs",
+      "runtime_min": 91,
+      "genres": [
+        "Dokumentární"
+      ],
+      "director": [
+        "Klára Tasovská"
+      ],
+      "screenwriter": [
+        "Alexander Kashcheev",
+        "Klára Tasovská",
+        "Eva Dvořáková",
+        "Irina Minaříková"
+      ],
+      "cast": [
+        "Libuše Jarcovjáková",
+        "Rei Kawakubo",
+        "Ester Krumbachová"
+      ],
+      "production_company": [
+        "Mischief Films",
+        "Nutprodukcia",
+        "Somatic Films",
+        "Česká televize",
+        "ARTE GEIE"
+      ],
+      "poster_path": "/savWCVxONT7Xa0KWIcGXdtkE77w.jpg",
       "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Jan+%C5%A0vankmajer%3A+Hmyz",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Jan Švankmajer: Hmyz'",
-      "match_score": 0.0
+      "backdrop_path": "/2XswGPg27ZXhF6cOGJtDX2XDu2V.jpg",
+      "trailer_youtube_key": "_LOyyGtTGj0",
+      "age_rating": "12+",
+      "tmdb_id": 883126,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Je%C5%A1t%C4%9B+nejsem%2C+k%C3%BDm+chci+b%C3%BDt+2024",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:50+00:00"
     },
     {
       "film_id": "jmeno ruze",
@@ -3160,6 +3524,51 @@
       "resolved_at": "2026-11-30T16:33:10+00:00"
     },
     {
+      "film_id": "kamenakovi",
+      "title_cz": "Kameňákovi",
+      "title_en": "Rock Bottom",
+      "original_title": "Gungo y Los Juegos Cavernícolas",
+      "year": 2026,
+      "synopsis": "Gungo is a scrawny, spoiled young caveman who has lived a life of luxury as the son of the tribal chief. In an age where only the strongest survive, he’d rather perform his “Tik-Rocks” dances than hunt or fight. But when he’s falsely accused and exiled after a plot to overthrow his father, Gungo is forced to prove himself in the brutal Caveman Games—an ancient competition where strength and bravery determine who leads. Banished to a dangerous and wild land, Gungo must now train with a group of misfits he once mocked. Together, they’ll face prehistoric perils, uncover the truth behind the conspiracy, and learn that real strength comes not from muscles, but from unity, acceptance, and the courage to lead with heart.",
+      "synopsis_language": "en",
+      "runtime_min": 88,
+      "genres": [
+        "Animovaný",
+        "Komedie",
+        "Dobrodružný"
+      ],
+      "director": [
+        "Gabriel Riva Palacio Alatriste",
+        "Rodolfo Riva Palacio Alatriste"
+      ],
+      "screenwriter": [],
+      "cast": [
+        "Ricky Limón",
+        "Karen Torres",
+        "Joaquín Cosío",
+        "Daniel Sosa",
+        "Gabriel Riva Palacio Alatriste",
+        "Claudio Herrera",
+        "Humberto Vélez",
+        "Silvia Navarro"
+      ],
+      "production_company": [
+        "3 Doubles Producciones",
+        "Huevocartoon Producciones"
+      ],
+      "poster_path": "/mQNBZITnRDwhRGRqWzM7dPEFoXn.jpg",
+      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/0979O2SX1.jpg",
+      "backdrop_path": "/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "U",
+      "tmdb_id": 1548369,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Kame%C5%88%C3%A1kovi+2026",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.01, title 1.00)",
+      "match_score": 1.015,
+      "resolved_at": "2026-12-08T16:12:50+00:00"
+    },
+    {
       "film_id": "karaoke blues",
       "title_cz": "Karaoke blues",
       "title_en": "Fallen Leaves",
@@ -3205,6 +3614,53 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-05T14:00:53+00:00"
+    },
+    {
+      "film_id": "karneval dusi",
+      "title_cz": "Karneval duší",
+      "title_en": "Carnival of Souls",
+      "original_title": "Carnival of Souls",
+      "year": 1962,
+      "synopsis": "Do dušičkové nálady není dobré zhurta vpadnout jako oběšenec do propadla, spíš je třeba do ní rozvážně a ladně vklouznout jako skalpel do nebožtíka nebo rakev do pece. Právě takové vklouznutí nabízí divákům úvodní film dušičkového speciálu Otrlce, dnes již klasický horor Karneval duší. Snímek o mladé Mary, kterou po automobilové nehodě pronásleduje tajuplný cizinec s mrtvolnou tváří, se do dějin žánru zapsal jako neobvyklé dílo založené na pozvolném budování ponuré fantaskní atmosféry.",
+      "synopsis_language": "cs",
+      "runtime_min": 78,
+      "genres": [
+        "Horor",
+        "Mysteriózní",
+        "Fantasy"
+      ],
+      "director": [
+        "Herk Harvey"
+      ],
+      "screenwriter": [
+        "Herk Harvey",
+        "John Clifford"
+      ],
+      "cast": [
+        "Candace Hilligoss",
+        "Herk Harvey",
+        "Sidney Berger",
+        "Frances Feist",
+        "Art Ellison",
+        "Stan Levitt",
+        "Tom McGinnis",
+        "Forbes Caldwell"
+      ],
+      "production_company": [
+        "Harcourt Productions",
+        "Centron Corporation"
+      ],
+      "poster_path": "/9ddPGH7kMe81xznwIKCt17VFUPi.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/esIoQw7VaykfHsw6fx2VltZ1R7U.jpg",
+      "trailer_youtube_key": "uDMkgcKas3U",
+      "age_rating": "NR (US)",
+      "tmdb_id": 16093,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Karneval+du%C5%A1%C3%AD+1962",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.00, title 1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:51+00:00"
     },
     {
       "film_id": "kdyby se holubi promenili ve zlato",
@@ -3946,6 +4402,31 @@
       "resolved_at": "2026-12-07T16:38:45+00:00"
     },
     {
+      "film_id": "malupien olsovy spas",
+      "title_cz": "Malupien, Olšový Spas",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Malupien%2C+Ol%C5%A1ov%C3%BD+Spas",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Malupien, Olšový Spas'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "mama a tata jsou bozi",
       "title_cz": "Máma a táta jsou boží",
       "title_en": "Mom and Dad are Gods",
@@ -3991,6 +4472,38 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-11-10T13:14:46+00:00"
+    },
+    {
+      "film_id": "mama medvedice",
+      "title_cz": "Máma medvědice",
+      "title_en": "Frost Without Snow and Ice",
+      "original_title": "Frost uten Snø og Is",
+      "year": 2026,
+      "synopsis": "Over a decade on Svalbard, the fastest warming place on earth, Norwegian filmmaker Asgeir Helgestad witnesses the extraordinary life of a polar bear named Frost – a mother struggling to raise her cubs in a rapidly changing Arctic. This intimate journey transforms him from observer to storyteller, driven by his passion to connect with nature and to expose the devastating impacts of climate change on this fragile ecosystem.",
+      "synopsis_language": "en",
+      "runtime_min": 95,
+      "genres": [
+        "Dokumentární"
+      ],
+      "director": [
+        "Asgeir Helgestad"
+      ],
+      "screenwriter": [],
+      "cast": [
+        "Asgeir Helgestad"
+      ],
+      "production_company": [],
+      "poster_path": "/4UXoIhWxIKR13E76l47LJ0SFTnB.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/lxLexxV17ZgxRdq6ECr1TimSoZ6.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1648927,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=M%C3%A1ma+medv%C4%9Bdice+2026",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:52+00:00"
     },
     {
       "film_id": "manon opera",
@@ -4462,6 +4975,31 @@
       "resolved_at": "2026-11-19T14:06:39+00:00"
     },
     {
+      "film_id": "na kole pres afriku ii tadeas sima",
+      "title_cz": "Na kole přes Afriku II – Tadeáš Šíma",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2026/10/12/d30a93dba46c547f4fd30d744703553a.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Na+kole+p%C5%99es+Afriku+II+%E2%80%93+Tade%C3%A1%C5%A1+%C5%A0%C3%ADma",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Na kole přes Afriku II – Tadeáš Šíma'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "na nove zacatky",
       "title_cz": "Na nové začátky!",
       "title_en": "To New Beginnings",
@@ -4507,6 +5045,42 @@
       "resolved_at": "2026-11-14T11:56:26+00:00"
     },
     {
+      "film_id": "na vode",
+      "title_cz": "Na vodě",
+      "title_en": "On the Water",
+      "original_title": "Na vodě",
+      "year": 2015,
+      "synopsis": "Ironická vodní road-movie vyprávějící příběh několika postav pohybujících se na vodách a cestách podkrušnohorské krajiny a současně příběh krajiny,",
+      "synopsis_language": "cs",
+      "runtime_min": 91,
+      "genres": [
+        "Dokumentární"
+      ],
+      "director": [
+        "Martin Ryšavý"
+      ],
+      "screenwriter": [
+        "Jan Procházka",
+        "Pavel Kopecký",
+        "Martin Ryšavý"
+      ],
+      "cast": [],
+      "production_company": [
+        "Bionaut"
+      ],
+      "poster_path": "/oICfgmyBInvrytQrgT571tgsi54.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "qFvDd9p3cl4",
+      "age_rating": "",
+      "tmdb_id": 615207,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Na+vod%C4%9B+2015",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:53+00:00"
+    },
+    {
       "film_id": "napric kyrgyzstanem na nejextremnejsim bikepacking zavode sveta",
       "title_cz": "Napříč Kyrgyzstánem na nejextrémnějším bikepacking závodě světa",
       "title_en": "",
@@ -4530,6 +5104,53 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Napříč Kyrgyzstánem na nejextrémnějším bikepacking závodě světa'",
       "match_score": 0.0
+    },
+    {
+      "film_id": "national theatre live",
+      "title_cz": "National Theatre LIVE | Zlatý kluk",
+      "title_en": "National Theatre Live: Nye",
+      "original_title": "National Theatre Live: Nye",
+      "year": 2024,
+      "synopsis": "Confronted with death, National Health Service founder Aneurin 'Nye' Bevan's deepest memories lead him on a mind-bending journey back through his life; from childhood to mining underground, Parliament and fights with Winston Churchill.",
+      "synopsis_language": "en",
+      "runtime_min": 146,
+      "genres": [
+        "Historický",
+        "Komedie",
+        "Drama"
+      ],
+      "director": [
+        "Rufus Norris"
+      ],
+      "screenwriter": [
+        "Tim Price"
+      ],
+      "cast": [
+        "Michael Sheen",
+        "Sharon Small",
+        "Remy Beasley",
+        "Jon Furlong",
+        "Roger Evans",
+        "Oliver Llewellyn Jenkins",
+        "Rhodri Meilir",
+        "Tony Jayawardena"
+      ],
+      "production_company": [
+        "National Theatre",
+        "Neal Street Productions",
+        "Wales Millennium Centre"
+      ],
+      "poster_path": "/zeDW3r8uUquW24xnNgDjaZNDjzk.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/laMLFWzRABQGhO8WS9aOp8n6VvN.jpg",
+      "trailer_youtube_key": "VEWGqDqgt6Q",
+      "age_rating": "",
+      "tmdb_id": 1237566,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=National+Theatre+LIVE+%7C+Zlat%C3%BD+kluk+2024",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (0.91, title 0.91)",
+      "match_score": 0.913,
+      "resolved_at": "2026-12-08T16:12:54+00:00"
     },
     {
       "film_id": "navrat do nezname zeme",
@@ -4570,44 +5191,6 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-11-02T13:04:53+00:00"
-    },
-    {
-      "film_id": "naza",
-      "title_cz": "NAZA",
-      "title_en": "NAZA",
-      "original_title": "NAZA",
-      "year": 2026,
-      "synopsis": "In secret conversations on the rooftops of Tel Aviv at night, the systems behind Israel's calculated mass killing of Palestinian civilians in Gaza are revealed by the people who designed and operated them.",
-      "synopsis_language": "en",
-      "runtime_min": 80,
-      "genres": [
-        "Dokumentární"
-      ],
-      "director": [
-        "Yuval Abraham",
-        "Rachel Szor"
-      ],
-      "screenwriter": [],
-      "cast": [
-        "Yuval Abraham"
-      ],
-      "production_company": [
-        "The Guardian",
-        "JW Films",
-        "Placeholder Films",
-        "Unseen Hand"
-      ],
-      "poster_path": "/b4Gyj8VRoJAeU13jfKPuOTMr5GL.jpg",
-      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2026/09/29/0cbda48482b429e0c18930e7d306cac4.jpg",
-      "backdrop_path": "/7EzH0dlEN9OZWWBXBWwT5PbMNUz.jpg",
-      "trailer_youtube_key": "40KW6knYMo4",
-      "age_rating": "NR (US)",
-      "tmdb_id": 1755291,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=NAZA+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-10-02T10:53:20+00:00"
     },
     {
       "film_id": "neco jako rodina",
@@ -4838,8 +5421,8 @@
       "match_score": 0.0
     },
     {
-      "film_id": "nhl monday night hockey live in imax colorado avalanche vs new york islanders",
-      "title_cz": "NHL Monday Night Hockey Live in IMAX: Colorado Avalanche vs. New York Islanders",
+      "film_id": "neznama zena",
+      "title_cz": "Neznámá žena",
       "title_en": "",
       "original_title": "",
       "year": null,
@@ -4852,14 +5435,14 @@
       "cast": [],
       "production_company": [],
       "poster_path": "",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/5368S2R1.jpg",
+      "poster_fallback_url": "",
       "backdrop_path": "",
       "trailer_youtube_key": "",
       "age_rating": "",
       "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=NHL+Monday+Night+Hockey+Live+in+IMAX%3A+Colorado+Avalanche+vs.+New+York+Islanders",
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Nezn%C3%A1m%C3%A1+%C5%BEena",
       "resolved": false,
-      "match_reason": "TMDb returned no results for 'NHL Monday Night Hockey Live in IMAX: Colorado Avalanche vs. New York Islanders'",
+      "match_reason": "TMDb returned no results for 'Neznámá žena'",
       "match_score": 0.0
     },
     {
@@ -5104,6 +5687,48 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-10-11T11:11:58+00:00"
+    },
+    {
+      "film_id": "padle ovoce",
+      "title_cz": "Padlé ovoce",
+      "title_en": "Fruit Gathering",
+      "original_title": "သစ်သီးခူး",
+      "year": 2026,
+      "synopsis": "Realita současného Myanmaru může v očích dvou mladých žen vypadat tíživě. Uprostřed textilní továrny průmyslového Rangúnu čelí pracovnímu vyčerpání, sociálnímu útlaku i ekonomické nejistotě. Drsný rytmus všedních dní ubíjí možnosti mezilidského spojení, i tak ale obě ženy nepřestávají snít o nalezení intimity a úniku. Když se sobě navzájem přiblíží, rozvibrují dosud umlčované předivo vlastních emocí. Dlouho očekávaný debut režiséra Aung Phyoe se rozvíjí v odstínech ticha, drobných gest a nevyřčených přání. V podmanivém rytmu mezi něhou a surovostí pak přemýšlí o tom, jak přežívají ženské touhy v zemi, kde blízkost i láska mezi ženami zůstávají společensky nepřijatelné. (MFF Karlovy Vary)",
+      "synopsis_language": "cs",
+      "runtime_min": 97,
+      "genres": [
+        "Drama"
+      ],
+      "director": [
+        "Aung Phyoe"
+      ],
+      "screenwriter": [
+        "Aung Phyoe"
+      ],
+      "cast": [
+        "Nandar Myat Aung",
+        "Nandar Myint Lwin",
+        "Thida Soe Khant",
+        "Tin Tin Ei",
+        "Min Nyo"
+      ],
+      "production_company": [
+        "D1 Film",
+        "Third Floor Film Production",
+        "R.U.R."
+      ],
+      "poster_path": "/wzi7OnmRCWZMbxnNxTRjCBzwFOu.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/v3uroMjHfNDZk68LEkqCIe4avk7.jpg",
+      "trailer_youtube_key": "tdUO3gZ8-IQ",
+      "age_rating": "12+",
+      "tmdb_id": 1615283,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Padl%C3%A9+ovoce+2026",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:55+00:00"
     },
     {
       "film_id": "padli andele",
@@ -5611,29 +6236,79 @@
       "resolved_at": "2026-10-26T10:47:36+00:00"
     },
     {
-      "film_id": "po zivote",
-      "title_cz": "Po životě",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://kinoaero.cz/uploads/images/movies/2026/10/06/a87e94fe63f160d6c3e933700465f6ec.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
+      "film_id": "podoby milostneho vztahu ke svetu",
+      "title_cz": "Podoby milostného vztahu ke světu",
+      "title_en": "Because I Have To",
+      "original_title": "Podoby milostného vztahu ke světu",
+      "year": 2026,
+      "synopsis": "Miloš Šejn ležící, bdící. A hlavně tvořící. Dokumentární esej sleduje umělce, jehož tvorba je „zrozena z úžasu“ a který dokáže nenuceně navigovat vytouženou cestou z města. Namísto nekonečného přísunu vjemů nabízí film prostor pro soustředění a vnímavost – prostor, který dost možná přesáhne sedmdesát minut v kině. Debutující režisér Jakub Kučera si do svého tvůrčího týmu přizval střihače Alexandera Kascheeva či hudebníka Olivera Torra, kteří pomáhají rozvíjet dopad netradičního portrétu unikavé osobnosti. Když observace ústí v kontemplaci.",
+      "synopsis_language": "cs",
+      "runtime_min": 71,
+      "genres": [
+        "Dokumentární"
+      ],
+      "director": [
+        "Jakub Kučera"
+      ],
+      "screenwriter": [
+        "Jakub Kučera"
+      ],
+      "cast": [
+        "Miloš Šejn"
+      ],
+      "production_company": [
+        "Perfilm",
+        "Artyčok TV"
+      ],
+      "poster_path": "/4TvusRMJQkRH8fl0RdnrCqLemiD.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/mKrHYax9nU8KXzDXAhZvHpLVsBv.jpg",
+      "trailer_youtube_key": "cZcXkVWqu0E",
       "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Po+%C5%BEivot%C4%9B",
-      "resolved": false,
-      "match_reason": "title matched 'Po životě' but director contradict it",
-      "match_score": 0.9
+      "tmdb_id": 1726607,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Podoby+milostn%C3%A9ho+vztahu+ke+sv%C4%9Btu+2026",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:56+00:00"
+    },
+    {
+      "film_id": "pohadky tisice a jedne noci",
+      "title_cz": "Pohádky tisíce a jedné noci",
+      "title_en": "Tales of 1,001 Nights",
+      "original_title": "Pohádky tisíce a jedné noci",
+      "year": 1974,
+      "synopsis": "Klasik domácího trikového filmu Karel Zeman se na od 70. let začal vracet k čistě animované tvorbě. Jako inspirace mu posloužily arabské pohádky o námořníku Sindbádovi. Původně samostatné krátké snímky (celkem jich bylo sedm) později sestavil do celovečerního tvaru, aniž by potlačil epizodický charakter: líčí, jak se hlavní hrdina ocitl v zemi obrů, jak zmáhal nástrahy magnetové hory či mořského sultána, nechybí ani létající koberec. Výtvarně se Zeman pokusil napodobit styl perských a arabských miniatur.",
+      "synopsis_language": "cs",
+      "runtime_min": 93,
+      "genres": [
+        "Animovaný",
+        "Dobrodružný",
+        "Fantasy"
+      ],
+      "director": [
+        "Karel Zeman"
+      ],
+      "screenwriter": [
+        "Karel Zeman"
+      ],
+      "cast": [
+        "Jan Tříska"
+      ],
+      "production_company": [
+        "Krátký film Praha – Filmové studio Gottwaldov"
+      ],
+      "poster_path": "/9kwA0mlVi47VaKKREHS5I58emI6.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/gIwBBoCTvuFmbfjDTCHGCQPSmDJ.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "U",
+      "tmdb_id": 46657,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Poh%C3%A1dky+tis%C3%ADce+a+jedn%C3%A9+noci+1974",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:56+00:00"
     },
     {
       "film_id": "pomoc neviditelnych",
@@ -5737,6 +6412,51 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-12-05T14:00:57+00:00"
+    },
+    {
+      "film_id": "posledni sezona",
+      "title_cz": "Poslední sezóna",
+      "title_en": "The Last Season",
+      "original_title": "Posledná sezóna",
+      "year": 2026,
+      "synopsis": "Alan, chlapec vyrůstající u kolotočů, se snaží najít svou vlastní cestu a odlišit se od rodinných očekávání.",
+      "synopsis_language": "cs",
+      "runtime_min": 83,
+      "genres": [
+        "Drama",
+        "Romantický"
+      ],
+      "director": [
+        "Pavol Hirjak"
+      ],
+      "screenwriter": [
+        "Pavol Hirjak"
+      ],
+      "cast": [
+        "Tadeáš Moravec",
+        "Mária Miklošková",
+        "Tomáš Havlínek",
+        "Broňa Kováčiková",
+        "Marko Igonda",
+        "Michal Soltész",
+        "František Beleš",
+        "Katka Krajčovičová"
+      ],
+      "production_company": [
+        "inframe pictures",
+        "FAMU"
+      ],
+      "poster_path": "/jxwZyhwkq7wpFxAfCxKgBOOOLo7.jpg",
+      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/0226O2SX1.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "9puFrnjDd98",
+      "age_rating": "15+",
+      "tmdb_id": 1448030,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Posledn%C3%AD+sez%C3%B3na+2026",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.05, title 1.00)",
+      "match_score": 1.05,
+      "resolved_at": "2026-12-08T16:12:57+00:00"
     },
     {
       "film_id": "prazske prazeni o karlove moste",
@@ -6004,6 +6724,31 @@
       "match_score": 0.0
     },
     {
+      "film_id": "priprav sve srdce",
+      "title_cz": "Připrav své srdce",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99iprav+sv%C3%A9+srdce",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Připrav své srdce'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "prisaham ze za to nemuzu",
       "title_cz": "Přísahám, že za to nemůžu",
       "title_en": "I Swear",
@@ -6093,31 +6838,6 @@
       "match_reason": "verified against director/runtime (0.76, title 0.76)",
       "match_score": 0.762,
       "resolved_at": "2026-11-28T13:52:14+00:00"
-    },
-    {
-      "film_id": "pyramida snu pribeh oceanu",
-      "title_cz": "Pyramida Snů: Příběh Oceánu",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.kinosvetozor.cz/uploads/images/movies/2026/11/19/6bbbc5b1b2cb981043ab5a41b9f0a28b.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Pyramida+Sn%C5%AF%3A+P%C5%99%C3%ADb%C4%9Bh+Oce%C3%A1nu",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Pyramida Snů: Příběh Oceánu'",
-      "match_score": 0.0
     },
     {
       "film_id": "radeji zesilet v divocine",
@@ -6446,169 +7166,6 @@
       "resolved_at": "2026-12-06T14:10:11+00:00"
     },
     {
-      "film_id": "rovnovaha",
-      "title_cz": "Rovnováha",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.kinosvetozor.cz/uploads/images/movies/2026/11/26/2a2b18c7aaaa73e8956e1c27a3a0120f.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Rovnov%C3%A1ha",
-      "resolved": false,
-      "match_reason": "title matched 'Rovnováha' but director contradict it",
-      "match_score": 0.9
-    },
-    {
-      "film_id": "rozum a cit",
-      "title_cz": "Rozum a cit",
-      "title_en": "Sense and Sensibility",
-      "original_title": "Sense and Sensibility",
-      "year": 1995,
-      "synopsis": "Anglie počátku 19. století: krajina podobná parku, domácká sídla a v nich šťastní a laskaví lidé. Ale všechno není tak idylické, jak to vypadá. paní Dashwoodová se svými třemi dcerami - Elinor, Marianne a Margaret - se po manželově smrti musí vystěhovat právě z takového útulného sídla. Nový domov najde u vzdáleného příbuzného, starosti se dvěma dcerami na vdávání jí však zůstanou. Naštěstí najde v rozumné Elinor zalíbení bohatý a laskavý Edward Ferras, zatímco o vznětlivou Marianne projeví zájem ušlechtilý plukovník Brandon. Elinor však zjistí, že Edward je tajně zasnouben s jinou a Marianne před uzavřeným nápadníkem popřeje sluchu raději romantickému dvoření povětrného Willoughbyho. Vypadá to, že zlomená srdce už nikdo nenapraví - kdyby ovšem nešlo o ironickou komedii s dvojitým šťastným koncem.",
-      "synopsis_language": "cs",
-      "runtime_min": 136,
-      "genres": [
-        "Drama",
-        "Romantický"
-      ],
-      "director": [
-        "Ang Lee"
-      ],
-      "screenwriter": [
-        "Emma Thompson"
-      ],
-      "cast": [
-        "Emma Thompson",
-        "Kate Winslet",
-        "Alan Rickman",
-        "Hugh Grant",
-        "Gemma Jones",
-        "Greg Wise",
-        "Elizabeth Spriggs",
-        "Imogen Stubbs"
-      ],
-      "production_company": [
-        "Columbia Pictures",
-        "Mirage Enterprises"
-      ],
-      "poster_path": "/d44m3KFQZTO6PIAl5Uwg6GNrUh1.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/cFnyfWHL6HjOOVal6lp8e5gqibK.jpg",
-      "trailer_youtube_key": "5unqnd-CGz4",
-      "age_rating": "PG (US)",
-      "tmdb_id": 4584,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Rozum+a+cit+1995",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.00, title 1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-10-06T11:48:23+00:00"
-    },
-    {
-      "film_id": "rozvod za casu valky",
-      "title_cz": "Rozvod za časů války",
-      "title_en": "How to Divorce During the War",
-      "original_title": "Skyrybos karo metu",
-      "year": 2026,
-      "synopsis": "On the eve of Russia's invasion of Ukraine, a high-flying executive tells her husband she wants a divorce, forcing the couple to navigate their bitter separation amid an escalating mid-life crisis and an unfolding regional refugee emergency.",
-      "synopsis_language": "en",
-      "runtime_min": 108,
-      "genres": [
-        "Drama"
-      ],
-      "director": [
-        "Andrius Blaževičius"
-      ],
-      "screenwriter": [
-        "Andrius Blaževičius"
-      ],
-      "cast": [
-        "Marius Repšys",
-        "Žygimantė Elena Jakštaitė",
-        "Indrė Patkauskaitė",
-        "Gintarė Parulytė",
-        "Amelija Adomaitytė",
-        "Ramūnas Cicėnas",
-        "Rimantas Bagdzevičius",
-        "Larisa Kalpokaitė"
-      ],
-      "production_company": [
-        "M-Films",
-        "Red Lion",
-        "Feline Films",
-        "Bionaut"
-      ],
-      "poster_path": "/tgVO1XgBtct2idR0ryXYlQoPCqT.jpg",
-      "poster_fallback_url": "https://kinoaero.cz/uploads/images/movies/2026/10/14/2103bbdecb4d8f8ee263b927ba19454c.jpg",
-      "backdrop_path": "/lSkwzoCKgVmxh34RZrUQsO5ZWQd.jpg",
-      "trailer_youtube_key": "36eO2GEf0Qs",
-      "age_rating": "",
-      "tmdb_id": 1529024,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Rozvod+za+%C4%8Das%C5%AF+v%C3%A1lky+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-12-01T23:27:32+00:00"
-    },
-    {
-      "film_id": "ruzovy mesic",
-      "title_cz": "Růžový měsíc",
-      "title_en": "Pink Moon",
-      "original_title": "Pink Moon",
-      "year": 2022,
-      "synopsis": "Když otec nečekaně oznámí, že už má života dost, musí dcera Iris čelit absurditě situace a řešit jeho poslední přání.",
-      "synopsis_language": "cs",
-      "runtime_min": 95,
-      "genres": [
-        "Drama",
-        "Komedie"
-      ],
-      "director": [
-        "Floor van der Meulen"
-      ],
-      "screenwriter": [
-        "Bastiaan Kroeger"
-      ],
-      "cast": [
-        "Julia Akkermans",
-        "Johan Leysen",
-        "Eelco Smits",
-        "Anniek Pheifer",
-        "Sinem Kavus",
-        "Mariana Torres",
-        "Glenn Coenen",
-        "Ruben de Goede"
-      ],
-      "production_company": [
-        "Keplerfilm",
-        "Staragara",
-        "Tramal Films",
-        "NTR"
-      ],
-      "poster_path": "/8JtbFxfQ4ro5VDRu1SVPwoGVk3M.jpg",
-      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2026/11/09/45d01ab93aff60f31269180038a9db86.jpg",
-      "backdrop_path": "/ggR6o3ACzpGlzqJAbOKqOCfF7gp.jpg",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": 965022,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=R%C5%AF%C5%BEov%C3%BD+m%C4%9Bs%C3%ADc+2022",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.00, title 1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-30T16:33:11+00:00"
-    },
-    {
       "film_id": "s herdynem do kina",
       "title_cz": "S Herdynem do kina",
       "title_en": "",
@@ -6801,6 +7358,36 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-12-05T14:01:00+00:00"
+    },
+    {
+      "film_id": "sepot lesa",
+      "title_cz": "Šepot lesa",
+      "title_en": "Whispering Forest",
+      "original_title": "Bialowieza, la forêt qui murmure…",
+      "year": 2025,
+      "synopsis": "In the heart of the extraordinary Bialowieza primeval forest in Poland, the last in Europe, artists Katarzyna Kot and Stéphane Guiran meet scientists, women healers and inspiring local people. They discover the wounds of its inhabitants, the heeling dimension of the forest, converse with its whispers, and question our way of being among the living. In resonance with the forest, with the help of local residents and other artist-musicians, they compose a vibrant tribute to this Great Living Being.",
+      "synopsis_language": "en",
+      "runtime_min": 63,
+      "genres": [],
+      "director": [
+        "Katarzyna Kot"
+      ],
+      "screenwriter": [
+        "Stéphane Guiran"
+      ],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1509635,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%A0epot+lesa+2025",
+      "resolved": true,
+      "match_reason": "manual override",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:12:58+00:00"
     },
     {
       "film_id": "sestry z kourove sauny",
@@ -7060,6 +7647,52 @@
       "match_reason": "verified against director/runtime (1.10, title 1.00)",
       "match_score": 1.1,
       "resolved_at": "2026-12-07T16:38:48+00:00"
+    },
+    {
+      "film_id": "snidanovy klub",
+      "title_cz": "Snídaňový klub",
+      "title_en": "The Breakfast Club",
+      "original_title": "The Breakfast Club",
+      "year": 1985,
+      "synopsis": "Pět studentů musí podstoupit trest. Kvůli prohřešku musí v sobotu přijít do školy a tam strávit devět hodin. Sejde se tu školní královna krásy, sportovec, rebel, šprt a jedna podivná dívka. Dohled nad nimi drží přísný profesor Vernon. Ten jim dá úkol napsat esej o více než 1000 slovech na téma \"Kdo jste?\". Pět různých lidí zjišťuje že mají více společného než se na první pohled zdá.",
+      "synopsis_language": "cs",
+      "runtime_min": 98,
+      "genres": [
+        "Komedie",
+        "Drama"
+      ],
+      "director": [
+        "John Hughes"
+      ],
+      "screenwriter": [
+        "John Hughes"
+      ],
+      "cast": [
+        "Emilio Estevez",
+        "Judd Nelson",
+        "Molly Ringwald",
+        "Anthony Michael Hall",
+        "Ally Sheedy",
+        "Paul Gleason",
+        "John Kapelos",
+        "Perry Crawford"
+      ],
+      "production_company": [
+        "Universal Pictures",
+        "A&M Films",
+        "Channel Productions"
+      ],
+      "poster_path": "/gp4zlj7wgbiofLMNsTPndMuO3PN.jpg",
+      "poster_fallback_url": "https://kinoaero.cz/uploads/images/movies/2026/10/06/c31716e2240039235adc83bab4b8048f.jpg",
+      "backdrop_path": "/s5HDOmFZaPVQFjk9BxxDrLu1T0g.jpg",
+      "trailer_youtube_key": "c7VUZ29Ezcc",
+      "age_rating": "R (US)",
+      "tmdb_id": 2108,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Sn%C3%ADda%C5%88ov%C3%BD+klub+1985",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.15, title 1.00)",
+      "match_score": 1.15,
+      "resolved_at": "2026-12-08T16:12:58+00:00"
     },
     {
       "film_id": "snow film fest 2026",
@@ -7586,6 +8219,56 @@
       "resolved_at": "2026-12-06T14:10:12+00:00"
     },
     {
+      "film_id": "tlapkova patrola dinosauri film",
+      "title_cz": "Tlapková patrola: Dinosauří film",
+      "title_en": "PAW Patrol: The Dino Movie",
+      "original_title": "PAW Patrol: The Dino Movie",
+      "year": 2026,
+      "synopsis": "Nejroztomilejší psí záchranáři z Tlapkové patroly se vracejí s dalším velkým dobrodružstvím. Čeká je výprava na zapomenutý exotický ostrov, na kterém dosud žijí dinosauři. A ti nemají návštěvy moc rádi.",
+      "synopsis_language": "cs",
+      "runtime_min": 88,
+      "genres": [
+        "Animovaný",
+        "Dobrodružný",
+        "Rodinný",
+        "Fantasy",
+        "Komedie"
+      ],
+      "director": [
+        "Cal Brunker"
+      ],
+      "screenwriter": [
+        "Cal Brunker",
+        "Bob Barlen"
+      ],
+      "cast": [
+        "Carter Young",
+        "Mckenna Grace",
+        "Terry Crews",
+        "Meredith MacNeill",
+        "Ron Pardo",
+        "Jennifer Hudson",
+        "Hayden Chemberlen",
+        "Fortune Feimster"
+      ],
+      "production_company": [
+        "Spin Master",
+        "Nickelodeon Movies",
+        "Paramount Animation"
+      ],
+      "poster_path": "/oIKOZuF94JsTRNUyZZgsFi183b1.jpg",
+      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7760D2SS1.jpg",
+      "backdrop_path": "/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
+      "trailer_youtube_key": "xgI5iYmOf5Q",
+      "age_rating": "U",
+      "tmdb_id": 1185806,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Tlapkov%C3%A1+patrola%3A+Dinosau%C5%99%C3%AD+film+2026",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.05, title 1.00)",
+      "match_score": 1.05,
+      "resolved_at": "2026-12-08T16:12:59+00:00"
+    },
+    {
       "film_id": "tri musketyri d artagnan",
       "title_cz": "Tři mušketýři: D'Artagnan",
       "title_en": "The Three Musketeers: D'Artagnan",
@@ -7639,6 +8322,54 @@
       "resolved_at": "2026-12-01T23:27:35+00:00"
     },
     {
+      "film_id": "tri prani pro popelku",
+      "title_cz": "Tři přání pro Popelku",
+      "title_en": "Three Wishes for Cinderella",
+      "original_title": "Tre nøtter til Askepott",
+      "year": 2021,
+      "synopsis": "Tři přání pro Popelku je nové zpracování legendární pohádky scenáristy Františka Pavlíčka a režiséra Václava Vorlíčka Tři oříšky pro Popelku. Severská pocta české filmové klasice přináší její moderní velkolepou verzi, nové kostýmy, scenérie nefalšované norské zimy a divokých zasněžených hvozdů a samozřejmě i zdravou dávku kouzel. Stejně jako u nás nebo v Německu se právě Vorlíčkova Popelka stala nesmrtelnou vánoční pohádkou i v Norsku, diváci ji tam milují a právě místní tvůrci si proto troufli ji po téměř padesáti letech znovu převyprávět. V příběhu odvahy, lásky, dobrého srdce a magie bude Popelka po smrti svého otce znovu bojovat s tyranskou macechou a nevlastní sestrou, překazí lov třem mladíkům a díky kouzelným oříškům se zúčastní úchvatného plesu, kde získá princovo srdce a na útěku ztratí svůj střevíček.",
+      "synopsis_language": "cs",
+      "runtime_min": 89,
+      "genres": [
+        "Fantasy",
+        "Rodinný"
+      ],
+      "director": [
+        "Cecilie A. Mosli"
+      ],
+      "screenwriter": [
+        "Siv Rajendram Eliassen",
+        "Anna Bache-Wiig",
+        "Kamilla Krogsveen",
+        "Karsten Fullu"
+      ],
+      "cast": [
+        "Astrid S",
+        "Cengiz Al",
+        "Ellen Dorrit Petersen",
+        "Ingrid Unnur Giæver",
+        "Thorbjørn Harr",
+        "Nasrin Khusrawi",
+        "Nils Jørgen Kaalstad",
+        "Bjørn Sundquist"
+      ],
+      "production_company": [
+        "Storm Films",
+        "Friland Produksjon AS"
+      ],
+      "poster_path": "/8FjhnhaQGsLmwHJ88c9frOjVDqC.jpg",
+      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/4823O2X1.jpg",
+      "backdrop_path": "/cVRI4BHo4egESBdWkIfdDJGZ2Hb.jpg",
+      "trailer_youtube_key": "eDerY4O2Yzw",
+      "age_rating": "U",
+      "tmdb_id": 660262,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=T%C5%99i+p%C5%99%C3%A1n%C3%AD+pro+Popelku+2021",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.05, title 1.00)",
+      "match_score": 1.05,
+      "resolved_at": "2026-12-08T16:13:00+00:00"
+    },
+    {
       "film_id": "tri tydny pod morem",
       "title_cz": "Tři týdny pod mořem",
       "title_en": "Three Weeks Under the Sea",
@@ -7683,29 +8414,51 @@
       "resolved_at": "2026-11-18T13:40:07+00:00"
     },
     {
-      "film_id": "underz neber si to osudne divadlo v kine",
-      "title_cz": "UnderZ: Neber si to osudně (divadlo v kině)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
+      "film_id": "ukradena vzducholod",
+      "title_cz": "Ukradená vzducholoď",
+      "title_en": "The Stolen Airship",
+      "original_title": "Ukradená vzducholoď",
+      "year": 1967,
+      "synopsis": "Pět pražských kluků se na Jubilejní výstavě roku 1891 schází na pražském Výstavišti, kde vidí fantastický zázrak řiditelnou vzducholoď podnikatele Findejse. Kvůli reklamě nabízí chlapcům let zdarma, ale když se hlásí platící zájemci, chce je vyhnat. Kluci se nedají ze vzducholodi vypudit a najednou se ocitají nad městem. Ovšem vzducholoď řiditelná není!",
+      "synopsis_language": "cs",
+      "runtime_min": 88,
+      "genres": [
+        "Dobrodružný",
+        "Vědeckofantastický",
+        "Animovaný"
+      ],
+      "director": [
+        "Karel Zeman"
+      ],
+      "screenwriter": [
+        "Radovan Krátký",
+        "Karel Zeman"
+      ],
+      "cast": [
+        "Michal Pospíšil",
+        "Hanuš Bor",
+        "Jan Čížek",
+        "Josef Stráník",
+        "Jan Malát",
+        "Jitka Zelenohorská",
+        "Čestmír Řanda",
+        "Stanislav Šimek"
+      ],
+      "production_company": [
+        "Filmové studio Barrandov",
+        "Filmové studio Gottwaldov"
+      ],
+      "poster_path": "/wXdUdZmIG4j903O4Q94GaaD0Ss.jpg",
       "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
+      "backdrop_path": "/1ZImvLT963I33DiXepfrGectO2C.jpg",
+      "trailer_youtube_key": "CL88C96qNuY",
       "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=UnderZ%3A+Neber+si+to+osudn%C4%9B+%28divadlo+v+kin%C4%9B%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'UnderZ: Neber si to osudně (divadlo v kině)'",
-      "match_score": 0.0
+      "tmdb_id": 71504,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Ukraden%C3%A1+vzducholo%C4%8F+1967",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:13:00+00:00"
     },
     {
       "film_id": "uvidis vsechno",
@@ -7822,6 +8575,93 @@
       "resolved_at": "2026-09-12T09:02:31+00:00"
     },
     {
+      "film_id": "velrybi pisen",
+      "title_cz": "Velrybí píseň",
+      "title_en": "The Last Whale Singer",
+      "original_title": "The Last Whale Singer",
+      "year": 2026,
+      "synopsis": "Vincent, dospívající keporkak, je synem slavného posledního velrybího pěvce, který až do poslední chvíle chránil oceán a jeho obyvatele. Když Vincent o něj i svou mámu tragicky přijde, musí zaujmout jeho místo a svou vlastní kouzelnou písní pokračovat jako ochránce podmořského života. Je však příliš vystrašený, osamělý a nejistý. Když z tajícího ledovce unikne obludný Leviatan a začne ohrožovat svým smrtícím inkoustem veškerý mořský život, musí Vincent najít svou vlastní píseň, aby tuto hrozbu zastavil.",
+      "synopsis_language": "cs",
+      "runtime_min": 91,
+      "genres": [
+        "Animovaný",
+        "Dobrodružný",
+        "Rodinný"
+      ],
+      "director": [
+        "Reza Memari"
+      ],
+      "screenwriter": [
+        "Reza Memari"
+      ],
+      "cast": [
+        "Vincent Tong",
+        "Bruce Dinsmore",
+        "Jenna Wheeler-Hughes",
+        "Priyanka",
+        "Chimwemwe Miller",
+        "Jen Viens",
+        "Lisa Ortiz",
+        "Elizabeth Neale"
+      ],
+      "production_company": [
+        "Telescope Animation",
+        "PFX",
+        "La Boîte à Fanny",
+        "ZDF",
+        "KiKA"
+      ],
+      "poster_path": "/aceXf2z5lR2t4gUD6XpahvpSs7s.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/l57zMmISH0SCWsXR7iorceZTm8y.jpg",
+      "trailer_youtube_key": "JFhohUwnE5k",
+      "age_rating": "U",
+      "tmdb_id": 677558,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Velryb%C3%AD+p%C3%ADse%C5%88+2026",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.00, title 1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:13:01+00:00"
+    },
+    {
+      "film_id": "verejny prostor frantiska skaly",
+      "title_cz": "Veřejný prostor Františka Skály",
+      "title_en": "Public Space of František Skála",
+      "original_title": "Veřejný prostor Františka Skály",
+      "year": 2026,
+      "synopsis": "Na hravé cestě veřejným prostorem s jedním z nejvšestrannějších českých umělců Františkem Skálou je možné vidět svět jinak. S humorem, vážností i sebeironií nechává výtvarník, performer a hudebník výjimečně nahlédnout do mnoha pomyslných dveří, za nimiž se nacházejí krása v nedokonalosti, poezie v obyčejnosti, otisky rukou v plynutí času a radost z tvorby jako způsob života. Tvůrčí energie Skály je cítit i z procesu vzniku monumentální sochy psa Vulpes Gott od tvorby modelu po cestu lodí po Labi na vernisáž v Drážďanech. Dějem se prolínají umělcovy deníky a objekty ve veřejném prostoru, včetně jeho první sochy v zámeckém parku Veltrusy, Prastánku nebo Rajské zahrady na Sluňákově. Ve filmu vystupují přátelé Františka Skály, kapela Třaskavá směs či dechová hudba Provodovjané a filozof Miroslav Petříček. Renesanční osobnost Skály je známá i z Divadla Sklep, skupiny Tvrdohlaví, uskupení Tros Sketos nebo M.T.O. Universal.",
+      "synopsis_language": "cs",
+      "runtime_min": 90,
+      "genres": [
+        "Dokumentární"
+      ],
+      "director": [
+        "Petr Slavík"
+      ],
+      "screenwriter": [
+        "Petr Slavík"
+      ],
+      "cast": [
+        "František Skála",
+        "Miroslav Petříček"
+      ],
+      "production_company": [
+        "Phoenix Production",
+        "Česká televize"
+      ],
+      "poster_path": "/knkbrAdbUXgpmnKh1QtLSatzqjh.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/2PUgju92O2kCd8md16VBI7bM0Xi.jpg",
+      "trailer_youtube_key": "yU5YVvyKq8I",
+      "age_rating": "U",
+      "tmdb_id": 1733999,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Ve%C5%99ejn%C3%BD+prostor+Franti%C5%A1ka+Sk%C3%A1ly+2026",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:13:02+00:00"
+    },
+    {
       "film_id": "verime vam",
       "title_cz": "Věříme vám",
       "title_en": "We Believe You",
@@ -7865,6 +8705,37 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-05T14:01:03+00:00"
+    },
+    {
+      "film_id": "veverka",
+      "title_cz": "Veverka",
+      "title_en": "Squirrel",
+      "original_title": "Eichhörnchen",
+      "year": 2023,
+      "synopsis": "Máma veverka se snaží vytvořit co největší zásobu žaludů na zimu. Její děti – veverčí dvojčata – by si ale raději hrály s míčem. Vyhraje zábava, nebo povinnost?",
+      "synopsis_language": "cs",
+      "runtime_min": 4,
+      "genres": [
+        "Animovaný",
+        "Komedie"
+      ],
+      "director": [
+        "Julia Ocker"
+      ],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "/hv2x25AkbvfyDJXOkNDGnkl4ndp.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1121597,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Veverka+2023",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:13:02+00:00"
     },
     {
       "film_id": "vi festival kolumbijskeho filmu v praze poeta",
@@ -8037,6 +8908,44 @@
       "resolved_at": "2026-11-20T13:49:43+00:00"
     },
     {
+      "film_id": "websterovi pribehy na pavoucim vlakne",
+      "title_cz": "Websterovi: Příběhy na pavoučím vlákně",
+      "title_en": "The Websters: Stories on a Spider's Thread",
+      "original_title": "Websterovci : Príbehy na pavúčom vlákne",
+      "year": 2025,
+      "synopsis": "Chystá se Babí léto - takové pavoučí Vánoce - je kolem toho plno těšení ale i shonu a povinností. Tatínek Webster z toho stresu a návalu úkolů onemocní a ztratí se mu schopnost tvořit pavoučí vlákno. Bez něj by se ale rodina nemohla zúčastnit nejkrásnější části Babího léta - a zdobit strom na dvoře. Tatínek se musí vyléčit, rychle odpočívat! Ostatní si rozdají jeho úkoly a pustí se do práce. Pak Babička upeče mravence a Websterovi si zatím znovu prožijí ta neskvělejší dobrodružství, která za uplynulý rok zažili. Tatínkovi je sice mnohem lépe, ale vlákno stále nikde. Websterovi letos zdobit nebudou. A co se aspoň jít podívat, jak zdobí ostatní? To se otrávené Lili rozhodně nechce, zůstane doma s tatínkem. Když spolu osamí, vznikne magická chvíle, která je možná jen o Babím létě, a plní se v ní ta nejtajnější přání. Splní se i to Lilino, tatínkovi se vrátí vlákno a všichni Websterovi na něm letí kolem stromu a slavnostně ho zdobí.",
+      "synopsis_language": "cs",
+      "runtime_min": 65,
+      "genres": [
+        "Animovaný",
+        "Rodinný"
+      ],
+      "director": [
+        "Katarína Kerekesová"
+      ],
+      "screenwriter": [],
+      "cast": [
+        "Zuzana Porubjaková",
+        "Kamil Kollárik",
+        "Boris Farkaš",
+        "Oľga Belešová"
+      ],
+      "production_company": [
+        "Fool Moon"
+      ],
+      "poster_path": "/9B5YkQCMT26JzUQNdV6SWRaEHRB.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/aSMAr9oKI0gJ05mMmILx2HFnBjA.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "U",
+      "tmdb_id": 1571268,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Websterovi%3A+P%C5%99%C3%ADb%C4%9Bhy+na+pavou%C4%8D%C3%ADm+vl%C3%A1kn%C4%9B+2025",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:13:03+00:00"
+    },
+    {
       "film_id": "wildwood tajemstvi zakazaneho lesa",
       "title_cz": "Wildwood: Tajemství zakázaného lesa",
       "title_en": "Wildwood",
@@ -8177,6 +9086,31 @@
       "match_score": 0.0
     },
     {
+      "film_id": "wohnout tricet svicek na dortu",
+      "title_cz": "WOHNOUT - Třicet svíček na dortu",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "https://www.kinolucerna.cz/uploads/images/movies/2026/12/03/20621b3510e8c1f48a013062a965d5ab.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=WOHNOUT+-+T%C5%99icet+sv%C3%AD%C4%8Dek+na+dortu",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'WOHNOUT - Třicet svíček na dortu'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "wtf off navrat mezi chaosem a zavrati",
       "title_cz": "WTF OFF: Návrat – mezi chaosem a závratí",
       "title_en": "",
@@ -8270,56 +9204,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-05T14:01:04+00:00"
-    },
-    {
-      "film_id": "zapas stoleti",
-      "title_cz": "Zápas století",
-      "title_en": "The Match",
-      "original_title": "El Partido",
-      "year": 2026,
-      "synopsis": "22. června 1986, Aztécký stadion v Mexico City. Kapitán Anglie Peter Shilton a jeho argentinský protějšek Diego Armando Maradona si před čtvrtfinále mistrovství světa podávají ruce. Začíná zápas, který vstoupí do dějin sportu. Jenže na hřišti se tehdy hrálo o mnohem víc než o postup do semifinále. Zatímco gól století a nechvalně proslulou „boží ruku“ znají téměř všichni, skutečný příběh „zápasu století“ je ještě dramatičtější. Válka o Falklandy, národní hrdost, politické napětí i osobní osudy hráčů vytvořily kulisu utkání, které dodnes vyvolává vášnivé debaty. Dokument Juana Cabrala a Santiaga Franca se po čtyřiceti letech vrací k legendárnímu střetnutí očima těch, kteří byli přímo na trávníku. Z bývalých soupeřů se stávají přátelé a z ikonického fotbalového zápasu fascinující příběh o rivalitě, paměti a smíření. Strhující kombinace archivních materiálů a osobních vzpomínek připomíná, proč se někdy celý svět dokáže na devadesát minut zastavit.",
-      "synopsis_language": "cs",
-      "runtime_min": 91,
-      "genres": [
-        "Dokumentární"
-      ],
-      "director": [
-        "Juan Cabral",
-        "Santiago Franco"
-      ],
-      "screenwriter": [
-        "Juan Cabral",
-        "Santiago Franco"
-      ],
-      "cast": [
-        "Gary Lineker",
-        "Jorge Valdano",
-        "John Barnes",
-        "Jorge Burruchaga",
-        "Ricardo Giusti",
-        "Julio Olarticoechea",
-        "Oscar Ruggeri  ",
-        "Peter Shilton"
-      ],
-      "production_company": [
-        "Industria del Milagro",
-        "Blurr Stories",
-        "Labhouse",
-        "Buena Vista International",
-        "Cine Argentino",
-        "INCAA"
-      ],
-      "poster_path": "/uJErmSiyvr0HENwUvp3ZVbd458a.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/kvGDXseMAZ6GYExkjP9h5L6hrWi.jpg",
-      "trailer_youtube_key": "6DVYh-Wg9a8",
-      "age_rating": "U",
-      "tmdb_id": 1666712,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Z%C3%A1pas+stolet%C3%AD+2026",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-13T12:52:07+00:00"
     },
     {
       "film_id": "zasej obojky a sklidis psy",

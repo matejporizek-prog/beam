@@ -1,7 +1,43 @@
 {
-  "generated_at": "2026-12-07T16:38:50+00:00",
+  "generated_at": "2026-12-08T16:13:05+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "premieres": [
+    {
+      "film_id": "taxi je rodina",
+      "title_cz": "Taxi je rodina",
+      "title_en": "Taxi je rodina",
+      "original_title": "Taxi je rodina",
+      "year": 2026,
+      "synopsis": "Dokumentární film „Taxi je rodina“ nahlíží do mikrosvěta jedné taxislužby v okresním městě Písek, za jehož volantem se střídají otec a syn Černí. Film je koncipován jako jedna souvislá noční a ranní jízda. Skrze poetickou observaci a paralelní vyprávění zkoumá jejich odlišné světy a vztah k pasažérům a jejich příběhům. Jádrem filmu však zůstává společný zápal pro rodinné řemeslo, které není pro každého…",
+      "synopsis_language": "cs",
+      "runtime_min": 11,
+      "genres": [
+        "Dokumentární"
+      ],
+      "director": [
+        "Jan Tománek"
+      ],
+      "screenwriter": [
+        "Jan Tománek"
+      ],
+      "cast": [
+        "Milan Černý",
+        "Samuel Černý"
+      ],
+      "production_company": [],
+      "poster_path": "/hzd6hhC9gK6UbSR662EiA81nGZU.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/rkh5JF5BtYKKpVrheVkuBwFRL6I.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1866014,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Taxi+je+rodina+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-08T16:13:05+00:00",
+      "release_date": "2026-12-09"
+    },
     {
       "film_id": "tri tydny pod morem",
       "title_cz": "Tři týdny pod mořem",
