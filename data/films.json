@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:13:03+00:00",
+  "generated_at": "2026-12-09T18:41:32+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -1930,6 +1930,31 @@
       "resolved_at": "2026-12-08T16:12:47+00:00"
     },
     {
+      "film_id": "dolarova manzelstvi",
+      "title_cz": "Dolarová manželství",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2026/11/26/537ef19c57bea1ee78f74e07acf615e7.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Dolarov%C3%A1+man%C5%BEelstv%C3%AD",
+      "resolved": false,
+      "match_reason": "title matched 'Dolarová manželství' but director contradict it",
+      "match_score": 0.915
+    },
+    {
       "film_id": "donnie darko",
       "title_cz": "Donnie Darko",
       "title_en": "Donnie Darko",
@@ -2098,97 +2123,6 @@
       "match_reason": "verified against director/runtime (1.10, title 1.00)",
       "match_score": 1.1,
       "resolved_at": "2026-10-27T10:13:53+00:00"
-    },
-    {
-      "film_id": "duel",
-      "title_cz": "Duel",
-      "title_en": "Duel",
-      "original_title": "Duel",
-      "year": 1971,
-      "synopsis": "Strhující příběh nabitý nepřetržitou akcí a neustále rostoucí napětí si získalo i kritiky, kteří film oslavovali jako dílo, jemuž “…právem náleží čestné místo mezi nejlepšími napínavými filmy všech dob” (Daily Variety). Dennis Weaver si zahrál hlavní roli obchodního cestujícího, který vede zoufalý boj o přežití, když se bez zjevné příčiny stane terčem určeným k likvidaci. V Duelu se také objevila jedna z nejoriginálnějších záporných “postav” ve filmové historii: obrovský burácející čtyřicetitunový kamion, jenž má v sobě více čistého zla než většina ostatních záporných postav z masa a kostí.",
-      "synopsis_language": "cs",
-      "runtime_min": 74,
-      "genres": [
-        "Akční",
-        "Thriller",
-        "Televizní film"
-      ],
-      "director": [
-        "Steven Spielberg"
-      ],
-      "screenwriter": [
-        "Richard Matheson"
-      ],
-      "cast": [
-        "Dennis Weaver",
-        "Jacqueline Scott",
-        "Eddie Firestone",
-        "Gene Dynarski",
-        "Lucille Benson",
-        "Tim Herbert",
-        "Alexander Lockwood",
-        "Shirley O'Hara"
-      ],
-      "production_company": [
-        "Universal Television"
-      ],
-      "poster_path": "/w9Vk1Txx14vWvACELFYFlixrsfr.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/AoGLKkPvBcZP27jwSA85fY8emvJ.jpg",
-      "trailer_youtube_key": "Gdk1Igqu05Y",
-      "age_rating": "PG (US)",
-      "tmdb_id": 839,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Duel+1971",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.00, title 1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-27T14:40:49+00:00"
-    },
-    {
-      "film_id": "duna",
-      "title_cz": "Duna",
-      "title_en": "Dune",
-      "original_title": "Dune",
-      "year": 2021,
-      "synopsis": "Kultovní sci-fi dílo vypráví o mocenských bojích uvnitř galaktického Impéria, v nichž jde o ovládnutí planety Arrakis: zdroje vzácného koření - melanže, jež poskytuje zvláštní psychické schopnosti, které umožňují cestování vesmírem. Padišáh imperátor svěří správu nad Arrakisem a s ní i komplikovanou těžbu neobyčejné látky vévodovi rodu Atreidů. Celá anabáze je ale součástí spiknutí, z něhož se podaří vyváznout jen vévodovu synovi Paulovi a jeho matce, kteří uprchnou do pouště. Jejich jedinou nadějí jsou nedůvěřiví domorodí obyvatelé fremeni, schopní trvale přežít ve vyprahlé pustině. Mohl by Paul Atreides být spasitelem, na kterého tak dlouho čekají?",
-      "synopsis_language": "cs",
-      "runtime_min": 155,
-      "genres": [
-        "Vědeckofantastický",
-        "Dobrodružný"
-      ],
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "screenwriter": [
-        "Eric Roth",
-        "Denis Villeneuve",
-        "Jon Spaihts"
-      ],
-      "cast": [
-        "Timothée Chalamet",
-        "Rebecca Ferguson",
-        "Oscar Isaac",
-        "Jason Momoa",
-        "Stellan Skarsgård",
-        "Stephen McKinley Henderson",
-        "Josh Brolin",
-        "Javier Bardem"
-      ],
-      "production_company": [
-        "Legendary Pictures"
-      ],
-      "poster_path": "/pA0WScOE2xauRNxzfLDqedB0Yr7.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/qVgZu5BTx6pu4owCvVOm4zjTfOi.jpg",
-      "trailer_youtube_key": "7eV7nmHu7Ns",
-      "age_rating": "12+",
-      "tmdb_id": 438631,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Duna+2021",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.01, title 1.00)",
-      "match_score": 1.015,
-      "resolved_at": "2026-11-10T13:14:41+00:00"
     },
     {
       "film_id": "duna cast druha",
@@ -2797,6 +2731,58 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'GARAND 20 LET NA SCÉNĚ - Forum Karlín (live)'",
       "match_score": 0.0
+    },
+    {
+      "film_id": "general golian",
+      "title_cz": "Generál Golian",
+      "title_en": "The General",
+      "original_title": "Generál Golian",
+      "year": 2026,
+      "synopsis": "Píše se rok 1944. Po deseti letech marných pokusů se manželům Golianovým konečně narodí vytoužené dítě. Má to jen jeden háček. Stane se tak uprostřed zuřící 2. světové války, jen 3 týdny před tím, než vypukne velké ozbrojené povstání, kterému má velit právě Jan Golian. Manželé stojí před velkým dilematem: hrdinství nebo rodina? V sázce je nejen budoucnost Slovenska, ale i budoucnost jejich syna. V zemi, která je stále spojencem nacistického Německa, padá na ramena jednoho muže hlavní zodpovědnost za průběh událostí, které se později zapíší do dějin jako Slovenské národní povstání.",
+      "synopsis_language": "cs",
+      "runtime_min": 136,
+      "genres": [
+        "Historický",
+        "Drama"
+      ],
+      "director": [
+        "Juraj Štepka"
+      ],
+      "screenwriter": [
+        "Jan Gardner",
+        "Juraj Štepka",
+        "Peter Rajčák"
+      ],
+      "cast": [
+        "Ondrej Hraška",
+        "Anna Prášilová Fialová",
+        "Milan Mikulčík",
+        "Rainer Wöss",
+        "Robert Ritter",
+        "Matúš Kvietik",
+        "Leona Skleničková",
+        "Juraj Bača"
+      ],
+      "production_company": [
+        "Bright Sight Pictures",
+        "Bona Idea",
+        "Inicio Films",
+        "STVR",
+        "CINETECH",
+        "Česká televize",
+        "Studio 727"
+      ],
+      "poster_path": "/A4PuRauX4hwYeTtq5MF2DFIBw41.jpg",
+      "poster_fallback_url": "https://www.kinolucerna.cz/uploads/images/movies/2026/10/22/36481a8a27fdb2b40c8904c5e427b3c1.jpg",
+      "backdrop_path": "/g5VfdK41IOtrFRsA6ePeAmszN4V.jpg",
+      "trailer_youtube_key": "2arlQRan_9E",
+      "age_rating": "12+",
+      "tmdb_id": 1545360,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Gener%C3%A1l+Golian+2026",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.15, title 1.00)",
+      "match_score": 1.15,
+      "resolved_at": "2026-12-09T18:41:27+00:00"
     },
     {
       "film_id": "hard boiled",
@@ -3701,31 +3687,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-08-13T06:14:43+00:00"
-    },
-    {
-      "film_id": "kdyby se holubi promenili ve zlato english friendly",
-      "title_cz": "Kdyby se holubi proměnili ve zlato (English friendly)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Kdyby+se+holubi+prom%C4%9Bnili+ve+zlato+%28English+friendly%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Kdyby se holubi proměnili ve zlato (English friendly)'",
-      "match_score": 0.0
     },
     {
       "film_id": "kinospunti a kapybary",
@@ -4807,31 +4768,6 @@
       "resolved_at": "2026-09-05T08:50:56+00:00"
     },
     {
-      "film_id": "montaze moderniho materstvi",
-      "title_cz": "Montáže moderního mateřství",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2026/11/09/0c2a185708ac2c7c32c90e7e9774655c.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Mont%C3%A1%C5%BEe+modern%C3%ADho+mate%C5%99stv%C3%AD",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Montáže moderního mateřství'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "muj pes barry",
       "title_cz": "Můj pes Barry",
       "title_en": "Barry & Me",
@@ -5193,6 +5129,45 @@
       "resolved_at": "2026-11-02T13:04:53+00:00"
     },
     {
+      "film_id": "naza",
+      "title_cz": "NAZA",
+      "title_en": "NAZA",
+      "original_title": "NAZA",
+      "year": 2026,
+      "synopsis": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+      "synopsis_language": "en",
+      "runtime_min": 77,
+      "genres": [
+        "Dokumentární"
+      ],
+      "director": [
+        "Yuval Abraham",
+        "Rachel Szor"
+      ],
+      "screenwriter": [],
+      "cast": [
+        "Yuval Abraham",
+        "Benjamin Netanyahu"
+      ],
+      "production_company": [
+        "The Guardian",
+        "JW Films",
+        "Placeholder Films",
+        "Unseen Hand"
+      ],
+      "poster_path": "/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
+      "poster_fallback_url": "https://www.kinosvetozor.cz/uploads/images/movies/2026/09/29/0cbda48482b429e0c18930e7d306cac4.jpg",
+      "backdrop_path": "/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
+      "trailer_youtube_key": "40KW6knYMo4",
+      "age_rating": "NR (US)",
+      "tmdb_id": 1755291,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=NAZA+2026",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.15, title 1.00)",
+      "match_score": 1.15,
+      "resolved_at": "2026-12-09T18:41:28+00:00"
+    },
+    {
       "film_id": "neco jako rodina",
       "title_cz": "Něco jako rodina",
       "title_en": "Něco jako rodina",
@@ -5325,31 +5300,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-11-16T13:20:38+00:00"
-    },
-    {
-      "film_id": "nerdopolis uvadi cislo 5 zije",
-      "title_cz": "Nerdopolis uvádí: Číslo 5 žije",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Nerdopolis+uv%C3%A1d%C3%AD%3A+%C4%8C%C3%ADslo+5+%C5%BEije",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Nerdopolis uvádí: Číslo 5 žije'",
-      "match_score": 0.0
     },
     {
       "film_id": "neskutecna mama",
@@ -5563,6 +5513,79 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-08-05T22:28:25+02:00"
+    },
+    {
+      "film_id": "oko naslepo",
+      "title_cz": "Oko naslepo",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2021/10/14/f96164bb6d0fd921d281feaa33b128b7.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Oko+naslepo",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Oko naslepo'",
+      "match_score": 0.0
+    },
+    {
+      "film_id": "opusteny",
+      "title_cz": "Opuštěný",
+      "title_en": "Forsaken",
+      "original_title": "Forsaken",
+      "year": 2015,
+      "synopsis": "John Henry Clayton se vrací po letech z války domů. Tam zjišťuje, že mu zemřela matka a na světě už má pouze otce, místního reverenda. S tím má ale velmi komplikovaný vztah kvůli jeho pistolnické minulosti. Zbraň pověsí na hřebík a chce začít žít jako obyčejný člověk. Problémy na sebe ale nenechají dlouho čekat, když se jeho otec postaví na stranu farmářů, jejichž pozemky se snaží pod nátlakem získat místní šéf McCurdy. John odolává posměškům i ponížení až do okamžiku, kdy najatí bandité skoro zabijí jeho otce. V ten okamžik se karta obrací a vše spěje k nevyhnutelnému konci.",
+      "synopsis_language": "cs",
+      "runtime_min": 90,
+      "genres": [
+        "Western"
+      ],
+      "director": [
+        "Jon Cassar"
+      ],
+      "screenwriter": [
+        "Brad Mirman"
+      ],
+      "cast": [
+        "Kiefer Sutherland",
+        "Donald Sutherland",
+        "Demi Moore",
+        "Brian Cox",
+        "Siobhan Williams",
+        "Michael Wincott",
+        "Landon Liboiron",
+        "Greg Ellis"
+      ],
+      "production_company": [
+        "Moving Pictures Media",
+        "Minds Eye Entertainment",
+        "Panacea Entertainment",
+        "FilmWest Productions",
+        "Rollercoaster Films",
+        "Vortex Words + Pictures"
+      ],
+      "poster_path": "/fbTpSiqGn6ImqSAyawHlLf7goat.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/eiHNVxEXJIY7nBlcL9zXmtP7qtz.jpg",
+      "trailer_youtube_key": "zO8xbYx6tco",
+      "age_rating": "R (US)",
+      "tmdb_id": 354110,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Opu%C5%A1t%C4%9Bn%C3%BD+2015",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.00, title 1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-09T18:41:30+00:00"
     },
     {
       "film_id": "othello opera",
@@ -6148,31 +6171,6 @@
       "resolved_at": "2026-12-04T05:44:02+00:00"
     },
     {
-      "film_id": "petr jan juracka honza trava travnicek manaslu trikrat a dost",
-      "title_cz": "Petr Jan Juračka, Honza Tráva Trávníček: Manáslu: Třikrát a dost?",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.kinolucerna.cz/uploads/images/movies/2026/06/04/7a2e6182c9bfd41c7f372465a49649f4.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Petr+Jan+Jura%C4%8Dka%2C+Honza+Tr%C3%A1va+Tr%C3%A1vn%C3%AD%C4%8Dek%3A+Man%C3%A1slu%3A+T%C5%99ikr%C3%A1t+a+dost%3F",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Petr Jan Juračka, Honza Tráva Trávníček: Manáslu: Třikrát a dost?'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "piemule a staroverci",
       "title_cz": "Piemule a Starověrci",
       "title_en": "",
@@ -6459,31 +6457,6 @@
       "resolved_at": "2026-12-08T16:12:57+00:00"
     },
     {
-      "film_id": "prazske prazeni o karlove moste",
-      "title_cz": "Pražské pražení: O Karlově mostě",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Pra%C5%BEsk%C3%A9+pra%C5%BEen%C3%AD%3A+O+Karlov%C4%9B+most%C4%9B",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Pražské pražení: O Karlově mostě'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "pred usvitem",
       "title_cz": "Před úsvitem",
       "title_en": "Before Sunrise",
@@ -6749,51 +6722,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "prisaham ze za to nemuzu",
-      "title_cz": "Přísahám, že za to nemůžu",
-      "title_en": "I Swear",
-      "original_title": "I Swear",
-      "year": 2025,
-      "synopsis": "Příběh Johna Davidsona (Robert Aramayo), kterému se v patnácti letech nezvratně změní život po náhlém propuknutí Tourettova syndromu. V roce 1983, kdy bylo toto onemocnění ještě málo známé, se u něho objeví nekontrolovatelné hlasové a tělesné tiky. Cítí se jako vyvrženec a postupně se uchyluje do studu a osamění. Po mnoha letech se to ale začne měnit, když se seznámí s Dottie (Maxine Peake), energickou matkou bývalého spolužáka, která právě zjistila, že má rakovinu v konečném stádiu. Vznikne mezi nimi nečekaný vztah, díky kterému John nachází vnitřní sílu a smysl života. Film byl natočen podle skutečného příběhu.",
-      "synopsis_language": "cs",
-      "runtime_min": 121,
-      "genres": [
-        "Drama",
-        "Historický"
-      ],
-      "director": [
-        "Kirk Jones"
-      ],
-      "screenwriter": [
-        "Kirk Jones"
-      ],
-      "cast": [
-        "Robert Aramayo",
-        "Maxine Peake",
-        "Peter Mullan",
-        "Shirley Henderson",
-        "Scott Ellis Watson",
-        "David Carlyle",
-        "Francesco Piacentini-Smith",
-        "Somerled Campbell"
-      ],
-      "production_company": [
-        "One Story High",
-        "Tempo Productions"
-      ],
-      "poster_path": "/9zqwWz7ngPcQ0TkxRgzQ9ibOun3.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/4mKczHAW4XPDXGk7V5k7Ui3dgUk.jpg",
-      "trailer_youtube_key": "10ynpduiRpM",
-      "age_rating": "12+",
-      "tmdb_id": 1317149,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99%C3%ADsah%C3%A1m%2C+%C5%BEe+za+to+nem%C5%AF%C5%BEu+2025",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-11-28T13:52:14+00:00"
-    },
-    {
       "film_id": "pro deti",
       "title_cz": "PRO DĚTI | Wildwood: Tajemství zakázaného lesa",
       "title_en": "The Children's Train",
@@ -6976,56 +6904,6 @@
       "match_reason": "verified against director/runtime (1.00, title 1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-08-06T07:39:56+00:00"
-    },
-    {
-      "film_id": "rise zvirat",
-      "title_cz": "Říše zvířat",
-      "title_en": "The Animal Kingdom",
-      "original_title": "Le Règne animal",
-      "year": 2023,
-      "synopsis": "Blízká budoucnost, v níž se odehrává příběh filmu, se od naší reality na první pohled neliší. Pokud však přehlédnete mysteriózní fenomén, který část populace podrobuje mutaci v hybridy lidí a zvířat. Stvoření považovaná za hrozbu jsou držena v izolaci od rodinných příslušníků a ostatních tzv. normálních lidí. Těmi jsou i sympaticky potrhlý François a jeho šestnáctiletý syn Émile, kteří náhle opouštějí Paříž a stěhují se do městečka, kde stojí centrum pro „odlišné“…",
-      "synopsis_language": "cs",
-      "runtime_min": 127,
-      "genres": [
-        "Dobrodružný",
-        "Drama",
-        "Vědeckofantastický"
-      ],
-      "director": [
-        "Thomas Cailley"
-      ],
-      "screenwriter": [
-        "Pauline Munier",
-        "Thomas Cailley"
-      ],
-      "cast": [
-        "Romain Duris",
-        "Paul Kircher",
-        "Adèle Exarchopoulos",
-        "Tom Mercier",
-        "Billie Blain",
-        "Xavier Aubert",
-        "Saadia Bentaïeb",
-        "Gabriel Caballero"
-      ],
-      "production_company": [
-        "StudioCanal",
-        "Nord-Ouest Films",
-        "France 2 Cinéma",
-        "Artémis Productions",
-        "Shelter Prod"
-      ],
-      "poster_path": "/1gO4SWCdMW0ptIRLQ455Ia5emC.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/H41DJiw7Q8xn6bWC75eyaavp9L.jpg",
-      "trailer_youtube_key": "nWAJXTcEEOU",
-      "age_rating": "",
-      "tmdb_id": 943134,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%98%C3%AD%C5%A1e+zv%C3%AD%C5%99at+2023",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-20T13:49:41+00:00"
     },
     {
       "film_id": "robert richardson bily dabel",
@@ -7315,51 +7193,6 @@
       "resolved_at": "2026-11-03T12:36:55+00:00"
     },
     {
-      "film_id": "sbormistr",
-      "title_cz": "Sbormistr",
-      "title_en": "Broken Voices",
-      "original_title": "Sbormistr",
-      "year": 2025,
-      "synopsis": "Svět dospívajících zpěvaček, prestižní koncerty a turné po vysněné Americe, to je proslulý dívčí sbor, do nějž se na začátku 90. let touží dostat i třináctiletá Valerie. Během přelomové sezóny se musí vyrovnat s nadanými konkurentkami včetně své starší sestry Lucie a získat si přízeň obdivovaného sbormistra. Křehké našlapování okolo tvůrčího vztahu s autoritou, jejíž metody není schopna Valerie dohlédnout, se může ale snadno vymknout…",
-      "synopsis_language": "cs",
-      "runtime_min": 106,
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "director": [
-        "Ondřej Provazník"
-      ],
-      "screenwriter": [
-        "Ondřej Provazník"
-      ],
-      "cast": [
-        "Kateřina Falbrová",
-        "Juraj Loj",
-        "Maya Kintera",
-        "Zuzana Šulajová",
-        "Marek Cisovský",
-        "Anna Michalcová",
-        "Anežka Novotná",
-        "Laura Šťastná"
-      ],
-      "production_company": [
-        "CinemArt",
-        "Sumerian Pictures"
-      ],
-      "poster_path": "/fWEpJzsjmUoNDJ2jUhQHIvrdIOQ.jpg",
-      "poster_fallback_url": "https://www.kinosvetozor.cz/uploads/images/movies/2025/06/25/2883172110c3c732f3861736caa122b4.jpg",
-      "backdrop_path": "/ryet6I5rQHwfxyoSuV97FBWnq0H.jpg",
-      "trailer_youtube_key": "DVevdG7tjlg",
-      "age_rating": "12+",
-      "tmdb_id": 1483477,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Sbormistr+2025",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-12-05T14:01:00+00:00"
-    },
-    {
       "film_id": "sepot lesa",
       "title_cz": "Šepot lesa",
       "title_en": "Whispering Forest",
@@ -7388,6 +7221,31 @@
       "match_reason": "manual override",
       "match_score": 1.0,
       "resolved_at": "2026-12-08T16:12:58+00:00"
+    },
+    {
+      "film_id": "seriovy manzel",
+      "title_cz": "Sériový manžel",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/0801S3SX1.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=S%C3%A9riov%C3%BD+man%C5%BEel",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Sériový manžel'",
+      "match_score": 0.0
     },
     {
       "film_id": "sestry z kourove sauny",
@@ -7504,31 +7362,6 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Šíleně smutná princezna /digitalizovaná verze/'",
       "match_score": 0.0
-    },
-    {
-      "film_id": "skoro doma",
-      "title_cz": "Skoro doma",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2026/11/09/676cae4ac9a7aa18634a73385d6fbe36.png",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Skoro+doma",
-      "resolved": false,
-      "match_reason": "title matched 'Skoro doma' but director and runtime contradict it",
-      "match_score": 0.85
     },
     {
       "film_id": "skryty ctvrtton",
@@ -7693,31 +7526,6 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-12-08T16:12:58+00:00"
-    },
-    {
-      "film_id": "snow film fest 2026",
-      "title_cz": "Snow Film Fest 2026",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://kinoaero.cz/uploads/images/movies/2026/08/26/de521318d5cd0c5192aed14673ec6cc9.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Snow+Film+Fest+2026",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Snow Film Fest 2026'",
-      "match_score": 0.0
     },
     {
       "film_id": "spider man zbrusu zbrusu novy den",
@@ -8051,53 +7859,29 @@
       "resolved_at": "2026-11-25T15:17:20+00:00"
     },
     {
-      "film_id": "terminator 2 den zuctovani",
-      "title_cz": "Terminator 2: Den zúčtování",
-      "title_en": "Terminator 2: Judgment Day",
-      "original_title": "Terminator 2: Judgment Day",
-      "year": 1991,
-      "synopsis": "Deset let po neúspěšném pokusu zabít Sarah Connorovou, matku budoucího vůdce lidstva ve válce proti strojům, se do Los Angeles vrací z budoucnosti nový Terminátor, typ T-1000, aby zlikvidoval už narozeného Johna Connora. Dospělý Connor v roce 2029 na svoji ochranu posílá do minulosti druhého terminátora T-800. Oba stroje nezávisle na sobě pátrají po malém Johnovi. Chlapec zjišťuje, že T-800 je naprogramován na jeho ochranu a s jeho pomocí osvobodí svou matku z psychiatrického ústavu, kde je léčena z údajné schizofrenie. T-800 oběma vysvětluje, co přinese budoucnost. Tu je však možné změnit...a při tom všem hrdiny stíhá nemilosrdný a zřejmě nezničitelný T-1000.",
-      "synopsis_language": "cs",
-      "runtime_min": 137,
-      "genres": [
-        "Akční",
-        "Thriller",
-        "Vědeckofantastický"
-      ],
-      "director": [
-        "James Cameron"
-      ],
-      "screenwriter": [
-        "James Cameron",
-        "William Wisher"
-      ],
-      "cast": [
-        "Arnold Schwarzenegger",
-        "Linda Hamilton",
-        "Edward Furlong",
-        "Robert Patrick",
-        "Earl Boen",
-        "Joe Morton",
-        "S. Epatha Merkerson",
-        "Castulo Guerra"
-      ],
-      "production_company": [
-        "Carolco Pictures",
-        "Pacific Western",
-        "Lightstorm Entertainment",
-        "Le Studio Canal+"
-      ],
-      "poster_path": "/k6hLkz7721IluWLO9wFaJo5EK2D.jpg",
+      "film_id": "terminator 2 den zuctovani 35 vyroci",
+      "title_cz": "Terminátor 2: Den zúčtování (35. výročí)",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
       "poster_fallback_url": "",
-      "backdrop_path": "/izkMjmhauFx9DjoBQqM5sM5WAwE.jpg",
-      "trailer_youtube_key": "BuBD2s2NmEM",
-      "age_rating": "12+",
-      "tmdb_id": 280,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Terminator+2%3A+Den+z%C3%BA%C4%8Dtov%C3%A1n%C3%AD+1991",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-05T14:01:02+00:00"
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Termin%C3%A1tor+2%3A+Den+z%C3%BA%C4%8Dtov%C3%A1n%C3%AD+%2835.+v%C3%BDro%C4%8D%C3%AD%29",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Terminátor 2: Den zúčtování (35. výročí)'",
+      "match_score": 0.0
     },
     {
       "film_id": "thankskilling day",
@@ -8991,31 +8775,6 @@
       "resolved_at": "2026-10-16T09:31:13+00:00"
     },
     {
-      "film_id": "wildwood tajemstvi zakazaneho lesa english friendly",
-      "title_cz": "Wildwood: Tajemství zakázaného lesa (English friendly)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Wildwood%3A+Tajemstv%C3%AD+zak%C3%A1zan%C3%A9ho+lesa+%28English+friendly%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Wildwood: Tajemství zakázaného lesa (English friendly)'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "wirbel",
       "title_cz": "Wirbel",
       "title_en": "Wirbel",
@@ -9392,8 +9151,8 @@
       "resolved_at": "2026-12-01T23:27:36+00:00"
     },
     {
-      "film_id": "znovu vstan tomas verner",
-      "title_cz": "Znovu vstaň & Tomáš Verner",
+      "film_id": "znovu vstan hoste",
+      "title_cz": "Znovu vstaň & hosté",
       "title_en": "",
       "original_title": "",
       "year": null,
@@ -9411,9 +9170,9 @@
       "trailer_youtube_key": "",
       "age_rating": "",
       "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Znovu+vsta%C5%88+%26+Tom%C3%A1%C5%A1+Verner",
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Znovu+vsta%C5%88+%26+host%C3%A9",
       "resolved": false,
-      "match_reason": "TMDb returned no results for 'Znovu vstaň & Tomáš Verner'",
+      "match_reason": "TMDb returned no results for 'Znovu vstaň & hosté'",
       "match_score": 0.0
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T16:13:05+00:00",
+  "generated_at": "2026-12-09T18:41:34+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "premieres": [
     {
@@ -3092,6 +3092,52 @@
       "match_score": 1.0,
       "resolved_at": "2026-12-03T04:35:47+00:00",
       "release_date": "2027-03-18"
+    },
+    {
+      "film_id": "godzilla x kong supernova",
+      "title_cz": "Godzilla x Kong: Supernova",
+      "title_en": "Godzilla x Kong: Supernova",
+      "original_title": "Godzilla x Kong: Supernova",
+      "year": 2027,
+      "synopsis": "When crystalline meteors crash to Earth, rookie Monarch employee Jesse discovers they are the first sign of a far more dangerous cosmic threat. Alliances both human and Titan are tested as she convinces her superiors, including Titan veterinarian Trapper, to join forces with Godzilla and Kong against an impending global cataclysm. But when Kong is infected by an enemy hellbent on destroying Godzilla, Earth stands on the brink of annihilation.",
+      "synopsis_language": "en",
+      "runtime_min": null,
+      "genres": [
+        "Vědeckofantastický",
+        "Akční",
+        "Dobrodružný"
+      ],
+      "director": [
+        "Grant Sputore"
+      ],
+      "screenwriter": [
+        "David Callaham"
+      ],
+      "cast": [
+        "Kaitlyn Dever",
+        "Jack O'Connell",
+        "Dan Stevens",
+        "Sam Neill",
+        "Matthew Modine",
+        "Delroy Lindo",
+        "Alycia Debnam-Carey",
+        "Ryan Panizza"
+      ],
+      "production_company": [
+        "Legendary Pictures"
+      ],
+      "poster_path": "/7joh6rMXkO3R1JylkOKBw263d5y.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/tX8Gsxo27CenSqrbFiIBp9UyI64.jpg",
+      "trailer_youtube_key": "7-H5jiGZeTM",
+      "age_rating": "",
+      "tmdb_id": 1288438,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Godzilla+x+Kong%3A+Supernova+2027",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-09T18:41:34+00:00",
+      "release_date": "2027-03-25"
     },
     {
       "film_id": "not alone",
