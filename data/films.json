@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T18:41:32+00:00",
+  "generated_at": "2026-12-10T20:34:13+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -1175,51 +1175,6 @@
       "resolved_at": "2026-12-07T16:38:39+00:00"
     },
     {
-      "film_id": "chlapec a volavka",
-      "title_cz": "Chlapec a volavka",
-      "title_en": "The Boy and the Heron",
-      "original_title": "君たちはどう生きるか",
-      "year": 2023,
-      "synopsis": "Dospívající chlapec Mahito se s tatínkem přestěhuje na venkovské sídlo daleko od hektického Tokia. V novém domově se seznámí se svéráznou mluvící volavkou, která ho láká k prozkoumání záhadné opuštěné věže. V ní Mahito objeví magický svět, jemuž vládne tajemný stařec. Na cestě za poznáním se potká se statečnou dívkou Himi, armádou papoušků i roztomilými stvořeními Warawara.",
-      "synopsis_language": "cs",
-      "runtime_min": 124,
-      "genres": [
-        "Animovaný",
-        "Fantasy",
-        "Drama"
-      ],
-      "director": [
-        "Hayao Miyazaki"
-      ],
-      "screenwriter": [
-        "Hayao Miyazaki"
-      ],
-      "cast": [
-        "Soma Santoki",
-        "Masaki Suda",
-        "Ko Shibasaki",
-        "Aimyon",
-        "Yoshino Kimura",
-        "Takuya Kimura",
-        "Keiko Takeshita",
-        "Jun Fubuki"
-      ],
-      "production_company": [
-        "Studio Ghibli"
-      ],
-      "poster_path": "/4QmyPCQa5uSYjRsxPJvu4XA1ZWJ.jpg",
-      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2023/10/30/5bdf452b0c89765a69bbff294156b58c.jpg",
-      "backdrop_path": "/75nSb1fbWooipwcSU5bUttiOriI.jpg",
-      "trailer_youtube_key": "PwOLS5yqvnE",
-      "age_rating": "U",
-      "tmdb_id": 508883,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Chlapec+a+volavka+2023",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-12-03T04:35:40+00:00"
-    },
-    {
       "film_id": "chlast",
       "title_cz": "Chlast",
       "title_en": "Another Round",
@@ -2123,51 +2078,6 @@
       "match_reason": "verified against director/runtime (1.10, title 1.00)",
       "match_score": 1.1,
       "resolved_at": "2026-10-27T10:13:53+00:00"
-    },
-    {
-      "film_id": "duna cast druha",
-      "title_cz": "Duna: Část druhá",
-      "title_en": "Dune: Part Two",
-      "original_title": "Dune: Part Two",
-      "year": 2024,
-      "synopsis": "V druhé části se Paul Atreides spojí s Chani a Fremeny a zároveň se vydá na válečnou stezku pomsty proti spiklencům, kteří zničili jeho rodinu. Čelí volbě mezi svou životní láskou a osudem známého vesmíru a snaží se zabránit strašlivé budoucnosti, kterou může předvídat jen on.",
-      "synopsis_language": "cs",
-      "runtime_min": 167,
-      "genres": [
-        "Vědeckofantastický",
-        "Dobrodružný"
-      ],
-      "director": [
-        "Denis Villeneuve"
-      ],
-      "screenwriter": [
-        "Denis Villeneuve",
-        "Jon Spaihts"
-      ],
-      "cast": [
-        "Timothée Chalamet",
-        "Zendaya",
-        "Rebecca Ferguson",
-        "Javier Bardem",
-        "Josh Brolin",
-        "Austin Butler",
-        "Florence Pugh",
-        "Dave Bautista"
-      ],
-      "production_company": [
-        "Legendary Pictures"
-      ],
-      "poster_path": "/ulEV4YMWKsd6plUZAiNBOiSoB9E.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/eZ239CUp1d6OryZEBPnO2n87gMG.jpg",
-      "trailer_youtube_key": "a37vCJTAdJI",
-      "age_rating": "12+",
-      "tmdb_id": 693134,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Duna%3A+%C4%8C%C3%A1st+druh%C3%A1+2024",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-04T12:46:36+00:00"
     },
     {
       "film_id": "duna cast treti",
@@ -3689,6 +3599,31 @@
       "resolved_at": "2026-08-13T06:14:43+00:00"
     },
     {
+      "film_id": "kdyby se holubi promenili ve zlato english friendly",
+      "title_cz": "Kdyby se holubi proměnili ve zlato (English friendly)",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Kdyby+se+holubi+prom%C4%9Bnili+ve+zlato+%28English+friendly%29",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Kdyby se holubi proměnili ve zlato (English friendly)'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "kinospunti a kapybary",
       "title_cz": "Kinošpunti a kapybary",
       "title_en": "",
@@ -3911,31 +3846,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "kralovska opera carmen 2026 27",
-      "title_cz": "Královská opera: CARMEN (2026/27)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Kr%C3%A1lovsk%C3%A1+opera%3A+CARMEN+%282026%2F27%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Královská opera: CARMEN (2026/27)'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "kralovska opera cosi fan tutte 2026 27",
       "title_cz": "Královská opera: COSÌ FAN TUTTE (2026/27)",
       "title_en": "",
@@ -3986,6 +3896,31 @@
       "match_score": 0.0
     },
     {
+      "film_id": "kralovska opera tosca 2026 27",
+      "title_cz": "Královská opera: TOSCA (2026/27)",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Kr%C3%A1lovsk%C3%A1+opera%3A+TOSCA+%282026%2F27%29",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Královská opera: TOSCA (2026/27)'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "kralovsky balet alenka v risi divu 2026 27",
       "title_cz": "Královský balet: ALENKA V ŘÍŠI DIVŮ (2026/27)",
       "title_en": "",
@@ -4033,6 +3968,31 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=Kr%C3%A1lovsk%C3%BD+balet%3A+LABUT%C3%8D+JEZERO+%282026%2F27%29",
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Královský balet: LABUTÍ JEZERO (2026/27)'",
+      "match_score": 0.0
+    },
+    {
+      "film_id": "kralovsky balet louskacek",
+      "title_cz": "Královský balet: Louskáček",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7551S2R4.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Kr%C3%A1lovsk%C3%BD+balet%3A+Lousk%C3%A1%C4%8Dek",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Královský balet: Louskáček'",
       "match_score": 0.0
     },
     {
@@ -5300,50 +5260,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-11-16T13:20:38+00:00"
-    },
-    {
-      "film_id": "neskutecna mama",
-      "title_cz": "Neskutečná máma",
-      "title_en": "Other Mommy",
-      "original_title": "Other Mommy",
-      "year": 2026,
-      "synopsis": "Bela je bezstarostná osmiletá holka vyrůstající v harmonické rodině, která má stejně jako spousta dalších dětí svého imaginárního přítele, který jí pomáhá překonávat samotu. V jejím případě má však podobu její vlastní matky, jen se nechová jako milující lidská bytost. Právě naopak, každá její interakce s Belou nahání husí kůži a pocit přítomnosti čehosi zlověstného je čím dál intenzívnější. Mnohem horší ale je, že tahle bytost není zdaleka tak imaginární, jak by si Bela a její rodiče přáli.",
-      "synopsis_language": "cs",
-      "runtime_min": 93,
-      "genres": [
-        "Horor"
-      ],
-      "director": [
-        "Rob Savage"
-      ],
-      "screenwriter": [
-        "Nathan Elston"
-      ],
-      "cast": [
-        "Jessica Chastain",
-        "Jay Duplass",
-        "Arabella Olivia Clark",
-        "Karen Allen",
-        "Arian Moayed",
-        "Dichen Lachman",
-        "Sean Kaufman",
-        "Adam Silver"
-      ],
-      "production_company": [
-        "Spin a Black Yarn",
-        "Blumhouse Atomic Monster"
-      ],
-      "poster_path": "/wC63aSSosgURJpfDLadm4gbDpxd.jpg",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/8328S2R.jpg",
-      "backdrop_path": "/ncm7djsVTHQQMX2HEbEVxMUFchG.jpg",
-      "trailer_youtube_key": "-mnTITqqiT0",
-      "age_rating": "15+",
-      "tmdb_id": 1400837,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Neskute%C4%8Dn%C3%A1+m%C3%A1ma+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.05, title 1.00)",
-      "match_score": 1.05,
-      "resolved_at": "2026-10-27T10:13:56+00:00"
     },
     {
       "film_id": "new york double feature",
@@ -6833,31 +6749,6 @@
       "match_score": 0.95
     },
     {
-      "film_id": "ramajana zrozeni legendy hindi",
-      "title_cz": "Rámájana: Zrození legendy HINDI",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/8566S2R1.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=R%C3%A1m%C3%A1jana%3A+Zrozen%C3%AD+legendy+HINDI",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Rámájana: Zrození legendy HINDI'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "resident evil",
       "title_cz": "Resident Evil",
       "title_en": "Resident Evil",
@@ -7528,6 +7419,52 @@
       "resolved_at": "2026-12-08T16:12:58+00:00"
     },
     {
+      "film_id": "sny",
+      "title_cz": "Sny",
+      "title_en": "Dreams",
+      "original_title": "Drømmer",
+      "year": 2024,
+      "synopsis": "Sedmnáctiletá Johanna prožívá svou první lásku – křehkou, platonickou a o to silnější. Intenzivní pocity, tápání a nejistotu svěřuje svému deníku. Když se však její zápisky dostanou do rukou matky a babičky, tři generace žen jsou nuceny čelit vlastním touhám i omezením, které jim diktuje společnost.",
+      "synopsis_language": "cs",
+      "runtime_min": 110,
+      "genres": [
+        "Romantický",
+        "Drama"
+      ],
+      "director": [
+        "Dag Johan Haugerud"
+      ],
+      "screenwriter": [
+        "Dag Johan Haugerud"
+      ],
+      "cast": [
+        "Ella Øverbye",
+        "Selome Emnetu",
+        "Anne Marit Jacobsen",
+        "Ane Dahl Torp",
+        "Andrine Sæther",
+        "Silje Breivik",
+        "Lars Jacob Holm",
+        "Valdemar Dørmænen Irgens"
+      ],
+      "production_company": [
+        "Motlys",
+        "Oslo Filmfond",
+        "Viaplay Group"
+      ],
+      "poster_path": "/6oGL2NkEjGLlAhTNlANFLmx83VK.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/gjUk32ohE9A05Y4NK9bbkCkAgMB.jpg",
+      "trailer_youtube_key": "ijqwWwGdHZY",
+      "age_rating": "12+",
+      "tmdb_id": 1228682,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Sny+2024",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-10T20:34:10+00:00"
+    },
+    {
       "film_id": "spider man zbrusu zbrusu novy den",
       "title_cz": "Spider-Man: (Zbrusu) Zbrusu nový den",
       "title_en": "Spider-Man: Brand New Day",
@@ -7857,6 +7794,61 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-11-25T15:17:20+00:00"
+    },
+    {
+      "film_id": "tajemstvi kristalove planety",
+      "title_cz": "Tajemství Křišťálové planety",
+      "title_en": "The Crystal Planet",
+      "original_title": "The Crystal Planet",
+      "year": 2026,
+      "synopsis": "Jedenáctiletá Rea se po rodinné tragédii stěhuje s otcem na nově osídlenou planetu, kde její otec nastupuje do replikační továrny. Rea se zde seznámí s Andym a společně objeví podzemní svět, o jehož existenci lidé netuší. Když najdou osamělé mládě vzácného tvora, rozhodnou se ho ochránit před chamtivým guvernérem, který chce zvíře zneužít pro vlastní zisk. Pátrání po pravdě je zavede do nebezpečných jeskyní, kde odhalí, že bezohledné zacházení s odpadem ohrožuje celý skrytý ekosystém.",
+      "synopsis_language": "cs",
+      "runtime_min": 97,
+      "genres": [
+        "Animovaný",
+        "Vědeckofantastický",
+        "Fantasy"
+      ],
+      "director": [
+        "Arsen Anton Ostojić"
+      ],
+      "screenwriter": [
+        "Aleksandar Ziljak",
+        "Arsen Anton Ostojić",
+        "Dušan Vukotić",
+        "Brett Shumway"
+      ],
+      "cast": [
+        "Jeremy Irons",
+        "Vanessa Redgrave",
+        "Michael York",
+        "Isabel Volava",
+        "Jessica Boone",
+        "Josh Morrison",
+        "Bastian Antonio Fuentes",
+        "Amelie Bellefeuille"
+      ],
+      "production_company": [
+        "BFILM",
+        "Filmosaurus Rex",
+        "Alkay Animation Prague",
+        "Hrvatski Audiovizualni Centar",
+        "Česká televize",
+        "Hrvatska Radiotelevizija",
+        "Creative Europe Media",
+        "Eurimages"
+      ],
+      "poster_path": "/5cbeqb8DWFNl7NoFTuG09OgJ7wv.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/8DP7O3xpTbNsk6v9CnRKNQrApvQ.jpg",
+      "trailer_youtube_key": "o9j7QM2zS6w",
+      "age_rating": "U",
+      "tmdb_id": 1477654,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Tajemstv%C3%AD+K%C5%99i%C5%A1%C5%A5%C3%A1lov%C3%A9+planety+2026",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-10T20:34:11+00:00"
     },
     {
       "film_id": "terminator 2 den zuctovani 35 vyroci",
@@ -8522,31 +8514,6 @@
       "resolved_at": "2026-12-08T16:13:02+00:00"
     },
     {
-      "film_id": "vi festival kolumbijskeho filmu v praze poeta",
-      "title_cz": "VI. Festival kolumbijského filmu v Praze – Poeta",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=VI.+Festival+kolumbijsk%C3%A9ho+filmu+v+Praze+%E2%80%93+Poeta",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'VI. Festival kolumbijského filmu v Praze – Poeta'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "vivaldi a ja",
       "title_cz": "Vivaldi a já",
       "title_en": "Primavera",
@@ -8775,6 +8742,31 @@
       "resolved_at": "2026-10-16T09:31:13+00:00"
     },
     {
+      "film_id": "wildwood tajemstvi zakazaneho lesa english friendly",
+      "title_cz": "Wildwood: Tajemství zakázaného lesa (English friendly)",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Wildwood%3A+Tajemstv%C3%AD+zak%C3%A1zan%C3%A9ho+lesa+%28English+friendly%29",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Wildwood: Tajemství zakázaného lesa (English friendly)'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "wirbel",
       "title_cz": "Wirbel",
       "title_en": "Wirbel",
@@ -8893,31 +8885,6 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'WTF OFF: Návrat – mezi chaosem a závratí'",
       "match_score": 0.0
-    },
-    {
-      "film_id": "young short",
-      "title_cz": "Young & Short",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Young+%26+Short",
-      "resolved": false,
-      "match_reason": "no candidate scored above 0.75",
-      "match_score": 0.579
     },
     {
       "film_id": "zanik ceskoslovenska v parlamentu",
@@ -9096,59 +9063,29 @@
       "resolved_at": "2026-11-11T12:25:19+00:00"
     },
     {
-      "film_id": "znenadani",
-      "title_cz": "Znenadání",
-      "title_en": "All of a Sudden",
-      "original_title": "急に具合が悪くなる",
-      "year": 2026,
-      "synopsis": "Director of a care facility for the elderly, Marie-Lou strives to introduce an innovative care philosophy based on listening and respecting residents’ dignity, despite resistance from part of her staff. Her encounter with Mari, a Japanese theater director battling cancer, will profoundly reshape her path. By forming a deep, supportive friendship, the two women join forces in a shared struggle to make the impossible possible.",
-      "synopsis_language": "en",
-      "runtime_min": 197,
-      "genres": [
-        "Drama"
-      ],
-      "director": [
-        "Ryusuke Hamaguchi"
-      ],
-      "screenwriter": [
-        "Ryusuke Hamaguchi",
-        "Léa Le Dimna"
-      ],
-      "cast": [
-        "Virginie Efira",
-        "Tao Okamoto",
-        "Kyōzō Nagatsuka",
-        "Kodai Kurosaki",
-        "Jean-Charles Clichet",
-        "Marie Bunel",
-        "Romain Cottard",
-        "Marie Denarnaud"
-      ],
-      "production_company": [
-        "Cinéfrance Studios",
-        "Office Shirous",
-        "Bitters End",
-        "Tarantula",
-        "Heimatfilm",
-        "ARTE France Cinéma",
-        "GapBusters",
-        "Same Player",
-        "Marignan Films",
-        "Fictive",
-        "Dauphin Films",
-        "Saudade Film"
-      ],
-      "poster_path": "/gniQjGg0LaLaiWQOqxdVJkMH0Jx.jpg",
-      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2026/06/22/d9b67bded1665fd89a66aa286645b230.webp",
-      "backdrop_path": "/rQEfTB65F71Y2yIlAzv3GJ3m7Rz.jpg",
-      "trailer_youtube_key": "2AxtdPvDojA",
-      "age_rating": "PG-13 (US)",
-      "tmdb_id": 1476614,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Znenad%C3%A1n%C3%AD+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-12-01T23:27:36+00:00"
+      "film_id": "zlaty kluk",
+      "title_cz": "Zlatý kluk | NT Live",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "https://www.kinosvetozor.cz/uploads/images/movies/2026/08/17/f64962475a2613f33a87892ec3b3ad41.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Zlat%C3%BD+kluk+%7C+NT+Live",
+      "resolved": false,
+      "match_reason": "title matched 'Zlatý kluk' but director contradict it",
+      "match_score": 0.9
     },
     {
       "film_id": "znovu vstan hoste",
@@ -9174,6 +9111,89 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Znovu vstaň & hosté'",
       "match_score": 0.0
+    },
+    {
+      "film_id": "zruseno uvidis vsechno english friendly",
+      "title_cz": "ZRUŠENO: Uvidíš všechno (English friendly)",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=ZRU%C5%A0ENO%3A+Uvid%C3%AD%C5%A1+v%C5%A1echno+%28English+friendly%29",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'ZRUŠENO: Uvidíš všechno (English friendly)'",
+      "match_score": 0.0
+    },
+    {
+      "film_id": "zviratka a vanoce",
+      "title_cz": "Zvířátka a Vánoce",
+      "title_en": "Animal Tales of Christmas Magic",
+      "original_title": "Le Grand Noël des animaux",
+      "year": 2024,
+      "synopsis": "Ponořte se do hřejivých a moderních příběhů, v nichž se zvířátka vydávají na kouzelnou cestu od Francie přes Japonsko až po daleký sever a jeho polární záři a šíří radost a štědrost. Každý příběh je rozmarným dobrodružstvím plným kouzla, smíchu a krásy zimního období. Nechte se unést poezií a přeneste se do světa, kde kouzlo Vánoc nezná hranic.",
+      "synopsis_language": "cs",
+      "runtime_min": 70,
+      "genres": [
+        "Animovaný",
+        "Rodinný",
+        "Fantasy"
+      ],
+      "director": [
+        "Caroline Attia",
+        "Camille Alméras",
+        "Ceylan Beyoğlu",
+        "Olesya Shchukina",
+        "Natalia Chernysheva",
+        "Haruna Kishi"
+      ],
+      "screenwriter": [
+        "Caroline Attia",
+        "Camille Alméras",
+        "Natalia Chernysheva",
+        "Haruna Kishi",
+        "Ceylan Beyoğlu",
+        "Olesya Shchukina"
+      ],
+      "cast": [
+        "Martial Le Minoux",
+        "Bruno Magne",
+        "Benoît Allemane",
+        "Magali Rosenzweig",
+        "Marie Chevalot",
+        "Marie Facundo",
+        "Marie Nonnenmacher",
+        "Martial Le Minoux"
+      ],
+      "production_company": [
+        "Les Valseurs",
+        "Luftkind Filmverleih",
+        "Gao Shan Pictures",
+        "Amopix"
+      ],
+      "poster_path": "/9yF7hIUBmhxG5OnJO76gfvhlHCm.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/xBUso0SZaPEf0fUi7amUtjYpmre.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "U",
+      "tmdb_id": 978102,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Zv%C3%AD%C5%99%C3%A1tka+a+V%C3%A1noce+2024",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-10T20:34:13+00:00"
     }
   ]
 }
