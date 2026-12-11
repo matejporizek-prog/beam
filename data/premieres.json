@@ -1,220 +1,7 @@
 {
-  "generated_at": "2026-12-10T20:34:14+00:00",
+  "generated_at": "2026-12-11T21:42:02+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "premieres": [
-    {
-      "film_id": "ink",
-      "title_cz": "Ink",
-      "title_en": "Ink",
-      "original_title": "Ink",
-      "year": 2026,
-      "synopsis": "A group of misfits and visionaries had an idea for a new kind of news - one that would give the people what they want, and would change the face of the world we live in today.",
-      "synopsis_language": "en",
-      "runtime_min": 116,
-      "genres": [
-        "Drama",
-        "Historický"
-      ],
-      "director": [
-        "Danny Boyle"
-      ],
-      "screenwriter": [
-        "James Graham"
-      ],
-      "cast": [
-        "Jack O'Connell",
-        "Guy Pearce",
-        "Claire Foy",
-        "Blake Harrison",
-        "Patrick Kennedy",
-        "Angus Imrie",
-        "Brian Gleeson",
-        "Bertie Carvel"
-      ],
-      "production_company": [
-        "Media Res",
-        "House Productions",
-        "Decibel Films",
-        "StudioCanal"
-      ],
-      "poster_path": "/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
-      "trailer_youtube_key": "eokBqEFiVHs",
-      "age_rating": "R (US)",
-      "tmdb_id": 1532610,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Ink+2026",
-      "resolved": true,
-      "match_reason": "TMDb discover: upcoming CZ theatrical release",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-02T13:05:11+00:00",
-      "release_date": "2026-12-10"
-    },
-    {
-      "film_id": "kamenakovi",
-      "title_cz": "Kameňákovi",
-      "title_en": "Rock Bottom",
-      "original_title": "Gungo y Los Juegos Cavernícolas",
-      "year": 2026,
-      "synopsis": "Gungo is a scrawny, spoiled young caveman who has lived a life of luxury as the son of the tribal chief. In an age where only the strongest survive, he’d rather perform his “Tik-Rocks” dances than hunt or fight. But when he’s falsely accused and exiled after a plot to overthrow his father, Gungo is forced to prove himself in the brutal Caveman Games—an ancient competition where strength and bravery determine who leads. Banished to a dangerous and wild land, Gungo must now train with a group of misfits he once mocked. Together, they’ll face prehistoric perils, uncover the truth behind the conspiracy, and learn that real strength comes not from muscles, but from unity, acceptance, and the courage to lead with heart.",
-      "synopsis_language": "en",
-      "runtime_min": 88,
-      "genres": [
-        "Animovaný",
-        "Komedie",
-        "Dobrodružný"
-      ],
-      "director": [
-        "Gabriel Riva Palacio Alatriste",
-        "Rodolfo Riva Palacio Alatriste"
-      ],
-      "screenwriter": [],
-      "cast": [
-        "Ricky Limón",
-        "Karen Torres",
-        "Joaquín Cosío",
-        "Daniel Sosa",
-        "Gabriel Riva Palacio Alatriste",
-        "Claudio Herrera",
-        "Humberto Vélez",
-        "Silvia Navarro"
-      ],
-      "production_company": [
-        "3 Doubles Producciones",
-        "Huevocartoon Producciones"
-      ],
-      "poster_path": "/mQNBZITnRDwhRGRqWzM7dPEFoXn.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg",
-      "trailer_youtube_key": "",
-      "age_rating": "U",
-      "tmdb_id": 1548369,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Kame%C5%88%C3%A1kovi+2026",
-      "resolved": true,
-      "match_reason": "TMDb discover: upcoming CZ theatrical release",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-02T13:05:06+00:00",
-      "release_date": "2026-12-10"
-    },
-    {
-      "film_id": "musi se zit",
-      "title_cz": "Musí se žít",
-      "title_en": "Musí se žít",
-      "original_title": "Musí se žít",
-      "year": null,
-      "synopsis": "Stručný popis děje",
-      "synopsis_language": "cs",
-      "runtime_min": 85,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": 1814915,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Mus%C3%AD+se+%C5%BE%C3%ADt",
-      "resolved": true,
-      "match_reason": "TMDb discover: upcoming CZ theatrical release",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-02T13:05:10+00:00",
-      "release_date": "2026-12-10"
-    },
-    {
-      "film_id": "na nove zacatky",
-      "title_cz": "Na nové začátky!",
-      "title_en": "To New Beginnings",
-      "original_title": "Det nye år",
-      "year": 2025,
-      "synopsis": "Je Silvestr. Přátelé Nomi, Jens, Charlotte a Kris se spolu se svými dětmi scházejí na slavnostní večeři, jak je již tradicí. Letos je však něco jinak než obvykle, protože jako překvapení dorazí i Nomiin nový přítel Finn.",
-      "synopsis_language": "cs",
-      "runtime_min": 95,
-      "genres": [
-        "Komedie",
-        "Drama"
-      ],
-      "director": [
-        "Paprika Steen"
-      ],
-      "screenwriter": [
-        "Jakob Weis"
-      ],
-      "cast": [
-        "Tuva Novotny",
-        "Anders W. Berthelsen",
-        "Birgitte Hjort Sørensen",
-        "Christian Tafdrup",
-        "Lars Brygmann",
-        "Solbjørg Højfeldt",
-        "Daniel Andreas Ørum-Hansen",
-        "Nikoline Rohold"
-      ],
-      "production_company": [
-        "TrustNordisk",
-        "Nordisk Film Denmark"
-      ],
-      "poster_path": "/bo6UGhD6cVHAyQ4MhgbvgNrt3zN.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/AkpT0jXUNIMZh3QDDPvQlHTgQvo.jpg",
-      "trailer_youtube_key": "vjZLr-NsNq8",
-      "age_rating": "15+",
-      "tmdb_id": 1541356,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Na+nov%C3%A9+za%C4%8D%C3%A1tky%21+2025",
-      "resolved": true,
-      "match_reason": "TMDb discover: upcoming CZ theatrical release",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-02T13:05:03+00:00",
-      "release_date": "2026-12-10"
-    },
-    {
-      "film_id": "posledni sezona",
-      "title_cz": "Poslední sezóna",
-      "title_en": "The Last Season",
-      "original_title": "Posledná sezóna",
-      "year": 2026,
-      "synopsis": "Alan, chlapec vyrůstající u kolotočů, se snaží najít svou vlastní cestu a odlišit se od rodinných očekávání.",
-      "synopsis_language": "cs",
-      "runtime_min": 83,
-      "genres": [
-        "Drama",
-        "Romantický"
-      ],
-      "director": [
-        "Pavol Hirjak"
-      ],
-      "screenwriter": [
-        "Pavol Hirjak"
-      ],
-      "cast": [
-        "Tadeáš Moravec",
-        "Mária Miklošková",
-        "Tomáš Havlínek",
-        "Broňa Kováčiková",
-        "Marko Igonda",
-        "Michal Soltész",
-        "František Beleš",
-        "Katka Krajčovičová"
-      ],
-      "production_company": [
-        "inframe pictures",
-        "FAMU"
-      ],
-      "poster_path": "/jxwZyhwkq7wpFxAfCxKgBOOOLo7.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "9puFrnjDd98",
-      "age_rating": "15+",
-      "tmdb_id": 1448030,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Posledn%C3%AD+sez%C3%B3na+2026",
-      "resolved": true,
-      "match_reason": "TMDb discover: upcoming CZ theatrical release",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-30T16:33:16+00:00",
-      "release_date": "2026-12-10"
-    },
     {
       "film_id": "avengers doomsday",
       "title_cz": "Avengers: Doomsday",
@@ -457,6 +244,43 @@
       "age_rating": "",
       "tmdb_id": 1260649,
       "csfd_url": "https://www.csfd.cz/hledat/?q=Jumanji%3A+Open+World+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "release_date": "2026-12-25"
+    },
+    {
+      "film_id": "lajna konecne film",
+      "title_cz": "Lajna - konečně film!",
+      "title_en": "Lajna - konečně film!",
+      "original_title": "Lajna - konečně film!",
+      "year": 2026,
+      "synopsis": "Filmové pokračování oblíbeného českého seriálu Lajna. V hlavních rolích se vrací Jiří Langmajer, Hana Vagnerová či Václav Neužil",
+      "synopsis_language": "cs",
+      "runtime_min": null,
+      "genres": [
+        "Komedie"
+      ],
+      "director": [
+        "Vladimír Skórka"
+      ],
+      "screenwriter": [
+        "Petr Kolečko"
+      ],
+      "cast": [
+        "Jiří Langmajer",
+        "Hana Vagnerová",
+        "Václav Neužil",
+        "Michal Suchánek"
+      ],
+      "production_company": [],
+      "poster_path": "/zpE1p2dut9d20aK3ti6gpJ1sa8K.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/tMS7pVnJMZK4LkIXl8kNrPbfzsP.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1664241,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Lajna+-+kone%C4%8Dn%C4%9B+film%21+2026",
       "resolved": true,
       "match_reason": "TMDb discover: upcoming CZ theatrical release",
       "match_score": 1.0,
@@ -821,43 +645,6 @@
       "match_reason": "TMDb discover: upcoming CZ theatrical release",
       "match_score": 1.0,
       "resolved_at": "2026-10-17T09:01:11+00:00",
-      "release_date": "2027-01-07"
-    },
-    {
-      "film_id": "lajna konecne film",
-      "title_cz": "Lajna - konečně film!",
-      "title_en": "Lajna - konečně film!",
-      "original_title": "Lajna - konečně film!",
-      "year": 2026,
-      "synopsis": "Filmové pokračování oblíbeného českého seriálu Lajna. V hlavních rolích se vrací Jiří Langmajer, Hana Vagnerová či Václav Neužil",
-      "synopsis_language": "cs",
-      "runtime_min": null,
-      "genres": [
-        "Komedie"
-      ],
-      "director": [
-        "Vladimír Skórka"
-      ],
-      "screenwriter": [
-        "Petr Kolečko"
-      ],
-      "cast": [
-        "Jiří Langmajer",
-        "Hana Vagnerová",
-        "Václav Neužil",
-        "Michal Suchánek"
-      ],
-      "production_company": [],
-      "poster_path": "/zpE1p2dut9d20aK3ti6gpJ1sa8K.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/tMS7pVnJMZK4LkIXl8kNrPbfzsP.jpg",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": 1664241,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Lajna+-+kone%C4%8Dn%C4%9B+film%21+2026",
-      "resolved": true,
-      "match_reason": "TMDb discover: upcoming CZ theatrical release",
-      "match_score": 1.0,
       "release_date": "2027-01-07"
     },
     {
