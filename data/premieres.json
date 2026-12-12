@@ -1,7 +1,49 @@
 {
-  "generated_at": "2026-12-11T21:42:02+00:00",
+  "generated_at": "2026-12-12T20:24:06+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "premieres": [
+    {
+      "film_id": "dynamo sedm",
+      "title_cz": "Dynamo: SEDM",
+      "title_en": "Dynamo: SEDM",
+      "original_title": "Dynamo: SEDM",
+      "year": 2026,
+      "synopsis": "Dlouhých čtrnáct let čekaly Pardubice na další vítězství v Tipsport extralize ledního hokeje. Za tu dobu se v českém Hockeytownu událo mnoho – od těžkých let označovaných jako období temna až po příchod nového majitele. Od té chvíle Dynamo budovalo tým, který nad hlavu znovu zvedne mistrovský pohár, jenže dlouhodobě selhávalo v klíčových momentech.  Film Dynamo: Sedm nabídne vedle klíčových momentů mistrovského ročníku 2025/2026 také celou řadu příběhů, které byly doposud skryté pod rouškou tajemství. Roman Will promluví o svém vnitřním boji, Jan Mandát o definitivním vykoupení z pozice dopingového hříšníka a Patrik Poulíček o svém zdánlivě nedosažitelném hokejovém snu. Členové mistrovského týmu také poprvé popíšou, jak kádr ovlivnila rozsáhlá viróza během semifinálové série se Spartou.",
+      "synopsis_language": "cs",
+      "runtime_min": 90,
+      "genres": [
+        "Dokumentární"
+      ],
+      "director": [
+        "Jan Mroviec"
+      ],
+      "screenwriter": [
+        "Jan Mroviec"
+      ],
+      "cast": [
+        "Ladislav Špiner",
+        "Filip Pešán",
+        "Lukáš Sedlák",
+        "Roman Červenka",
+        "Roman Will",
+        "Patrik Poulíček",
+        "Tomáš Dvořák",
+        "Jan Mandát"
+      ],
+      "production_company": [],
+      "poster_path": "/lC90wzMVgMYy6xgUazfOIaig1Ws.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1874441,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Dynamo%3A+SEDM+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-12T20:24:06+00:00",
+      "release_date": "2026-12-12"
+    },
     {
       "film_id": "avengers doomsday",
       "title_cz": "Avengers: Doomsday",

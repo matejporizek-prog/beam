@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T21:42:01+00:00",
+  "generated_at": "2026-12-12T20:24:05+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -821,6 +821,53 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Behemot! (English friendly)'",
       "match_score": 0.0
+    },
+    {
+      "film_id": "bile vanoce",
+      "title_cz": "Bílé Vánoce",
+      "title_en": "White Christmas",
+      "original_title": "White Christmas",
+      "year": 1954,
+      "synopsis": "Dvojice úspěšných tenečníků a zpěváků se romanticky zaplete s dvěmi sestrami - zpěvačkami. A tak se stane, že skončí ve vánočním Vermontnu, který je bez sněhu a vytahují z bryndy svého velitele.",
+      "synopsis_language": "cs",
+      "runtime_min": 115,
+      "genres": [
+        "Komedie",
+        "Hudební",
+        "Romantický"
+      ],
+      "director": [
+        "Michael Curtiz"
+      ],
+      "screenwriter": [
+        "Norman Krasna",
+        "Melvin Frank",
+        "Norman Panama"
+      ],
+      "cast": [
+        "Bing Crosby",
+        "Danny Kaye",
+        "Rosemary Clooney",
+        "Vera-Ellen",
+        "Dean Jagger",
+        "Mary Wickes",
+        "John Brascia",
+        "Anne Whitfield"
+      ],
+      "production_company": [
+        "Paramount Pictures"
+      ],
+      "poster_path": "/A5kBQsHKbIptxJyELEpHQJROCRj.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/uChOlEWqFwxwJ3eZP9eQj2yqczd.jpg",
+      "trailer_youtube_key": "3n3-UtakD3I",
+      "age_rating": "NR (US)",
+      "tmdb_id": 13368,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=B%C3%ADl%C3%A9+V%C3%A1noce+1954",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.15, title 1.00)",
+      "match_score": 1.15,
+      "resolved_at": "2026-12-12T20:24:04+00:00"
     },
     {
       "film_id": "blade runner 2049",
@@ -2483,54 +2530,6 @@
       "resolved_at": "2026-09-16T09:40:24+00:00"
     },
     {
-      "film_id": "hard boiled",
-      "title_cz": "Hard Boiled",
-      "title_en": "Hard Boiled",
-      "original_title": "辣手神探",
-      "year": 1992,
-      "synopsis": "Hongkongské obyvatelstvo je terorizováno nebezpečnými gangstery a brutálními triádami. Policejní inspektor Yuen přísahá, že prohnilé podsvětí vyčistí. Na pomoc mu přichází tajný policista Tony. Oba muži, oddaní stejnému poslání ale každý zvyklý hrát jinak, spojí své síly, aby se pokusili vyhrát boj proti nenáviděnému nepříteli.",
-      "synopsis_language": "cs",
-      "runtime_min": 126,
-      "genres": [
-        "Akční",
-        "Thriller",
-        "Krimi"
-      ],
-      "director": [
-        "John Woo"
-      ],
-      "screenwriter": [
-        "Gordon Chan",
-        "Barry Wong Ping-yiu",
-        "John Woo"
-      ],
-      "cast": [
-        "Chow Yun-Fat",
-        "Tony Leung Chiu-wai",
-        "Anthony Wong Chau-sang",
-        "Teresa Mo Shun-kwan",
-        "Philip Chan Yan-kin",
-        "Stephen Tung Wai",
-        "Herman Kwan Hoi-san",
-        "John Woo"
-      ],
-      "production_company": [
-        "Golden Princess Film Productions",
-        "Milestone Pictures"
-      ],
-      "poster_path": "/b9hdfI2HyPICKRk4R7JNSStlWE0.jpg",
-      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2026/04/29/eead8a86b815060a4fb8ecc7dbc1ca55.jpg",
-      "backdrop_path": "/bL3rgYFs0NTAoLBMpCBIJ7aX6hp.jpg",
-      "trailer_youtube_key": "N_XBwks_MB8",
-      "age_rating": "NR (US)",
-      "tmdb_id": 11782,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Hard+Boiled+1992",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-12-04T05:43:58+00:00"
-    },
-    {
       "film_id": "hasit ohnem",
       "title_cz": "Hasit ohněm",
       "title_en": "Light it Before it Burns",
@@ -3185,31 +3184,6 @@
       "resolved_at": "2026-12-05T14:00:53+00:00"
     },
     {
-      "film_id": "jongles vs kocour v klobouku",
-      "title_cz": "Jongles vs Kocour v Klobouku",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7482S2R2.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Jongles+vs+Kocour+v+Klobouku",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Jongles vs Kocour v Klobouku'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "jumanji velky utek",
       "title_cz": "Jumanji: Velký útěk",
       "title_en": "Jumanji: Open World",
@@ -3415,31 +3389,6 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=Kdyby+se+holubi+prom%C4%9Bnili+ve+zlato+%28English+friendly%29",
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Kdyby se holubi proměnili ve zlato (English friendly)'",
-      "match_score": 0.0
-    },
-    {
-      "film_id": "kinospunti a kapybary",
-      "title_cz": "Kinošpunti a kapybary",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Kino%C5%A1punti+a+kapybary",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Kinošpunti a kapybary'",
       "match_score": 0.0
     },
     {
@@ -3936,54 +3885,6 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-11-28T13:52:12+00:00"
-    },
-    {
-      "film_id": "lepsi zitrek",
-      "title_cz": "Lepší zítřek",
-      "title_en": "A Better Tomorrow",
-      "original_title": "英雄本色",
-      "year": 1986,
-      "synopsis": "Poslední akce a Ti Lung končí s organizovaným zločinem. Jeho bratr, policista Leslie Cheung, může být spokojen, jenomže podsvětí se brzy začne mstít...",
-      "synopsis_language": "cs",
-      "runtime_min": 95,
-      "genres": [
-        "Akční",
-        "Krimi",
-        "Drama"
-      ],
-      "director": [
-        "John Woo"
-      ],
-      "screenwriter": [
-        "John Woo",
-        "Chan Hing-kai",
-        "Leung Suk-Wah"
-      ],
-      "cast": [
-        "Ti Lung",
-        "Chow Yun-Fat",
-        "Leslie Cheung Kwok-wing",
-        "Emily Chu Bo-yee",
-        "Waise Lee Chi-hung",
-        "Tien Feng",
-        "John Woo",
-        "Sek Yin-Tsi"
-      ],
-      "production_company": [
-        "Cinema City Company Limited",
-        "Film Workshop"
-      ],
-      "poster_path": "/uxZIWxOm2yonHyjLARzW37aEZjF.jpg",
-      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2026/11/11/40c31bb54cc5fde481675671cbc9c1cb.jpg",
-      "backdrop_path": "/o3NOUSFVCHjQFUUvS6OYPvC4sBE.jpg",
-      "trailer_youtube_key": "gbWPKSvj4cE",
-      "age_rating": "R (US)",
-      "tmdb_id": 11471,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Lep%C5%A1%C3%AD+z%C3%ADt%C5%99ek+1986",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-12-04T05:44:00+00:00"
     },
     {
       "film_id": "listovani cz blizci veronika gonzalez",
@@ -4953,50 +4854,6 @@
       "resolved_at": "2026-11-14T11:56:26+00:00"
     },
     {
-      "film_id": "nejosamelejsi muz ve meste",
-      "title_cz": "Nejosamělejší muž ve městě",
-      "title_en": "The Loneliest Man in Town",
-      "original_title": "The Loneliest Man in Town",
-      "year": 2026,
-      "synopsis": "Blues musician Al Cook lives in an apartment filled with memories. Outside, the world carries on without him. But when his home is slated for demolition, out of the ruins of his existence, a long-forgotten dream suddenly resurfaces.",
-      "synopsis_language": "en",
-      "runtime_min": 86,
-      "genres": [
-        "Hudební",
-        "Drama"
-      ],
-      "director": [
-        "Tizza Covi",
-        "Rainer Frimmel"
-      ],
-      "screenwriter": [
-        "Tizza Covi"
-      ],
-      "cast": [
-        "Alois Koch",
-        "Brigitte Meduna",
-        "Alfred Blechinger",
-        "Flurina Schneider",
-        "Sarah Morrissette",
-        "Natascha Hiermann",
-        "Ingrid Schaffernack"
-      ],
-      "production_company": [
-        "Vento Film"
-      ],
-      "poster_path": "/dm8HprLOd4uKCuik8gpXhpc8LwB.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/t3ZwVqb0BFxZneoO6rXnav0QyZM.jpg",
-      "trailer_youtube_key": "-M4x9qXC71k",
-      "age_rating": "12+",
-      "tmdb_id": 1426957,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Nejosam%C4%9Blej%C5%A1%C3%AD+mu%C5%BE+ve+m%C4%9Bst%C4%9B+2026",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-05T14:00:54+00:00"
-    },
-    {
       "film_id": "nejvetsi showman",
       "title_cz": "Největší showman",
       "title_en": "The Greatest Showman",
@@ -5067,54 +4924,6 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Neznámá žena'",
       "match_score": 0.0
-    },
-    {
-      "film_id": "nit z prizraku",
-      "title_cz": "Nit z přízraků",
-      "title_en": "Phantom Thread",
-      "original_title": "Phantom Thread",
-      "year": 2017,
-      "synopsis": "Příběh se odehrává v 50. letech 20. století v prostředí londýnské vysoké módy. Hlavní postavou je módní návrhář Reynolds Woodcock (Daniel Day-Lewis), který spolu se svou sestrou Cyril (Lesley Manville) patří mezi prominenty módního světa. Obléká členy královské rodiny, či filmové hvězdy. Jako uznávaný a bohatý starý mládenec nemá nouzi o ženskou pozornost, ale jeho v pevných kolejích zaběhnutý život naruší setkání s celkem obyčejnou mladou ženou Almou (Vicky Krieps).",
-      "synopsis_language": "cs",
-      "runtime_min": 130,
-      "genres": [
-        "Drama",
-        "Romantický"
-      ],
-      "director": [
-        "Paul Thomas Anderson"
-      ],
-      "screenwriter": [
-        "Paul Thomas Anderson"
-      ],
-      "cast": [
-        "Daniel Day-Lewis",
-        "Vicky Krieps",
-        "Lesley Manville",
-        "Camilla Rutherford",
-        "Gina McKee",
-        "Brian Gleeson",
-        "Harriet Sansom Harris",
-        "Lujza Richter"
-      ],
-      "production_company": [
-        "Focus Features",
-        "Annapurna Pictures",
-        "JoAnne Sellar Productions",
-        "Ghoulardi Film Company",
-        "Perfect World Pictures"
-      ],
-      "poster_path": "/hgoWjp9Sh0MI97eAMZCnIoVfgvq.jpg",
-      "poster_fallback_url": "https://kinoaero.cz/uploads/images/movies/2025/12/02/04f1c481d0cccfab181bf97bd9fd8bf3.jpg",
-      "backdrop_path": "/sJZd1H4cl2Nxhj0nutVCK5pMczL.jpg",
-      "trailer_youtube_key": "guDrQ6Fk6gI",
-      "age_rating": "18+",
-      "tmdb_id": 400617,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Nit+z+p%C5%99%C3%ADzrak%C5%AF+2017",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-12-04T05:44:01+00:00"
     },
     {
       "film_id": "nizka ocekavani",
@@ -6674,31 +6483,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-06T14:10:11+00:00"
-    },
-    {
-      "film_id": "s herdynem do kina",
-      "title_cz": "S Herdynem do kina",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/0045O3X1.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=S+Herdynem+do+kina",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'S Herdynem do kina'",
-      "match_score": 0.0
     },
     {
       "film_id": "s laskou vincent",
@@ -8758,50 +8542,50 @@
       "resolved_at": "2026-11-04T12:46:45+00:00"
     },
     {
-      "film_id": "zhave vystrely",
-      "title_cz": "Žhavé výstřely",
-      "title_en": "Hot Shots!",
-      "original_title": "Hot Shots!",
-      "year": 1991,
-      "synopsis": "Na začátku se velitel vojenské letecké základny Block vydá do prérie, aby přiměl k návratu nejlepšího pilota námořního letectva, Seana Harleye, řečeného Machr, který odešel od letectva kvůli fobii způsobené selháním jeho otce před dvaceti lety. Mladík žije mezi indiány pod jménem Měkká Tlapička a odmítá se vrátit. Na radu moudrého indiánského starce však své rozhodnutí změní. Na základně se seznámí nejen s kolegy - šilhavým pilotem Jimem Pfaffenbachem zvaným Průserář, obětavým Petem Thompsonem řečeným Smolař a Kentem Gregorym, který obviní jeho otce ze smrti svého otce - ale také se sympatickou psychiatričkou Ramadou Thompsonovou. Piloti se připravují na tajnou operaci Spící lasička, jejímž cílem je zlikvidovat atomové základny arabského diktátora...",
+      "film_id": "zivot je krasny",
+      "title_cz": "Život je krásný",
+      "title_en": "Life Is Beautiful",
+      "original_title": "La vita è bella",
+      "year": 1997,
+      "synopsis": "Píše se rok 1939. Italský číšník Guido Orefice, překypující energií a hýřící bláznivými nápady, přijíždí z venkova do velkého města. Na první pohled se tu zamiluje do půvabné učitelky Dory. Ta už sice nápadníka má, on však udělá vše, aby ji zachránil od sňatku s nemilovaným byrokratem. Získá její lásku a vezmou se. Narodí se jim syn Giosué. Po pěti letech šťastného manželství je Guido kvůli svému židovskému původu odvlečen spolu se synem do koncentračního tábora. Aby před malým chlapcem zatajil šokující okolnosti a uchránil ho před hrůzami nacismu, předstírá, že všechno kolem je pouhá hra, připravená k synovým narozeninám. Hra, na jejímž konci na oba čeká velká odměna…",
       "synopsis_language": "cs",
-      "runtime_min": 84,
+      "runtime_min": 116,
       "genres": [
-        "Akční",
         "Komedie",
-        "Válečný"
+        "Drama"
       ],
       "director": [
-        "Jim Abrahams"
+        "Roberto Benigni"
       ],
       "screenwriter": [
-        "Pat Proft",
-        "Jim Abrahams"
+        "Roberto Benigni",
+        "Vincenzo Cerami"
       ],
       "cast": [
-        "Charlie Sheen",
-        "Cary Elwes",
-        "Valeria Golino",
-        "Lloyd Bridges",
-        "Kevin Dunn",
-        "Jon Cryer",
-        "William O'Leary",
-        "Kristy Swanson"
+        "Roberto Benigni",
+        "Nicoletta Braschi",
+        "Giorgio Cantarini",
+        "Giustino Durano",
+        "Sergio Bini Bustric",
+        "Marisa Paredes",
+        "Horst Buchholz",
+        "Lidia Alfonsi"
       ],
       "production_company": [
-        "20th Century Fox"
+        "Mario e Vittorio Cecchi Gori - C.E.I.A.D.",
+        "Melampo Cinematografica"
       ],
-      "poster_path": "/gY73E1rjFKBFhbfQcoD8tOsD8iO.jpg",
+      "poster_path": "/fuzbu9hFSDskrwjVKvcEUzp4DDH.jpg",
       "poster_fallback_url": "",
-      "backdrop_path": "/4RriqSJFCQkYpRhxFnQGh3sxZYY.jpg",
-      "trailer_youtube_key": "sWjXE3fljtk",
-      "age_rating": "PG-13 (US)",
-      "tmdb_id": 9595,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%BDhav%C3%A9+v%C3%BDst%C5%99ely+1991",
+      "backdrop_path": "/6aNKD81RHR1DqUUa8kOZ1TBY1Lp.jpg",
+      "trailer_youtube_key": "AwUIGLORDNk",
+      "age_rating": "U",
+      "tmdb_id": 637,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%BDivot+je+kr%C3%A1sn%C3%BD+1997",
       "resolved": true,
-      "match_reason": "verified against director/runtime (1.00, title 1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-11T12:25:19+00:00"
+      "match_reason": "verified against director/runtime (1.15, title 1.00)",
+      "match_score": 1.15,
+      "resolved_at": "2026-12-12T20:24:05+00:00"
     },
     {
       "film_id": "zlaty kluk",
