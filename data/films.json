@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T20:24:05+00:00",
+  "generated_at": "2026-12-13T19:42:54+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -1117,58 +1117,6 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Černá koule'",
       "match_score": 0.0
-    },
-    {
-      "film_id": "cesta do fantazie",
-      "title_cz": "Cesta do fantazie",
-      "title_en": "Spirited Away",
-      "original_title": "千と千尋の神隠し",
-      "year": 2001,
-      "synopsis": "Desetiletá Chihiro je obyčejná japonská holčička. Když se se svými rodiči vydává poprvé do nového bydliště, jejich auto zabloudí na opuštěnou lesní cestu, vedoucí k záhadnému tunelu. Chihiro i její rodiče se vydají dovnitř a objeví cosi, co považují za opuštěný lunapark. Rodiče podlehnou lákavé nabídce občerstvení v opuštěných stáncích, ale záhy se promění ve vepře. Chihiro se snaží najít pomoc a narazí na tajuplného chlapce jménem Haku. Ten ji seznámí s duchy, kteří v noci lunapark obývají a najde jí zaměstnání u Yubaby, staré čarodějnice s malým tělem a velkou hlavou, která provozuje obrovské lázně, kam si chodí odpočinout milióny pozemských bohů a jiných fantastických bytostí. Zde se skrývá jediná možnost, jak může Chihiro zrušit zakletí svých rodičů a vrátit se do lidského světa.",
-      "synopsis_language": "cs",
-      "runtime_min": 125,
-      "genres": [
-        "Animovaný",
-        "Rodinný",
-        "Fantasy",
-        "Dobrodružný"
-      ],
-      "director": [
-        "Hayao Miyazaki"
-      ],
-      "screenwriter": [
-        "Hayao Miyazaki"
-      ],
-      "cast": [
-        "Rumi Hiiragi",
-        "Miyu Irino",
-        "Mari Natsuki",
-        "Takashi Naito",
-        "Yasuko Sawaguchi",
-        "Tatsuya Gashuin",
-        "Ryunosuke Kamiki",
-        "Yumi Tamai"
-      ],
-      "production_company": [
-        "Studio Ghibli",
-        "Tokuma Shoten",
-        "Nippon Television Network Corporation",
-        "Mitsubishi",
-        "dentsu",
-        "TFC",
-        "The Walt Disney Company (Japan)"
-      ],
-      "poster_path": "/k0U3HISwkSgBVjSyZD5Sh3XKDIH.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/mSDsSDwaP3E7dEfUPWy4J0djt4O.jpg",
-      "trailer_youtube_key": "7pnUlsSM_Oo",
-      "age_rating": "U",
-      "tmdb_id": 129,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Cesta+do+fantazie+2001",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-07T16:38:39+00:00"
     },
     {
       "film_id": "chlast",
@@ -2454,31 +2402,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "filmovy kviz",
-      "title_cz": "Filmový kvíz",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Filmov%C3%BD+kv%C3%ADz",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Filmový kvíz'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "fjord",
       "title_cz": "Fjord",
       "title_en": "Fjord",
@@ -3012,31 +2935,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-11T21:41:59+00:00"
-    },
-    {
-      "film_id": "jakub reziserka",
-      "title_cz": "Jakub + režisérka",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Jakub+%2B+re%C5%BEis%C3%A9rka",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Jakub + režisérka'",
-      "match_score": 0.0
     },
     {
       "film_id": "jeji soukrome peklo",
@@ -4365,54 +4263,6 @@
       "resolved_at": "2026-09-05T08:50:56+00:00"
     },
     {
-      "film_id": "muj pes barry",
-      "title_cz": "Můj pes Barry",
-      "title_en": "Barry & Me",
-      "original_title": "Mein Freund Barry",
-      "year": 2026,
-      "synopsis": "Late 18th century: In the midst of the picturesque but unforgiving Swiss mountains, 12-year-old Georg finds himself stranded with the monks on the Great St. Bernard Pass. His new life consists of cold, loneliness, and work—until he rescues a puppy from starvation.",
-      "synopsis_language": "en",
-      "runtime_min": null,
-      "genres": [
-        "Rodinný",
-        "Dobrodružný"
-      ],
-      "director": [
-        "Markus Welter"
-      ],
-      "screenwriter": [
-        "Jan Poldervaart"
-      ],
-      "cast": [
-        "Paco von Wyss",
-        "Alma Büchenbacher",
-        "Mael Gallati",
-        "Ulrich Tukur",
-        "Max Hubacher",
-        "Christoph Gaugler",
-        "Dani Mangisch",
-        "Yousef Sweid"
-      ],
-      "production_company": [
-        "Atlantis Pictures Ltd.",
-        "MMC Zodiac",
-        "SRF",
-        "Centauri Media",
-        "Blue Entertainment"
-      ],
-      "poster_path": "/ivCeO145LeO3kzmUaJxq20EAOET.jpg",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/5822S2R1.jpg",
-      "backdrop_path": "/90Lnci4ROwUyHr6Pcyd6VxTdzku.jpg",
-      "trailer_youtube_key": "huBNry3iXhY",
-      "age_rating": "U",
-      "tmdb_id": 1494724,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=M%C5%AFj+pes+Barry+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.00, title 1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-10T13:14:49+00:00"
-    },
-    {
       "film_id": "musi se zit",
       "title_cz": "Musí se žít",
       "title_en": "Musí se žít",
@@ -4770,45 +4620,6 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-11-02T13:04:53+00:00"
-    },
-    {
-      "film_id": "naza",
-      "title_cz": "NAZA",
-      "title_en": "NAZA",
-      "original_title": "NAZA",
-      "year": 2026,
-      "synopsis": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
-      "synopsis_language": "en",
-      "runtime_min": 77,
-      "genres": [
-        "Dokumentární"
-      ],
-      "director": [
-        "Yuval Abraham",
-        "Rachel Szor"
-      ],
-      "screenwriter": [],
-      "cast": [
-        "Yuval Abraham",
-        "Benjamin Netanyahu"
-      ],
-      "production_company": [
-        "The Guardian",
-        "JW Films",
-        "Placeholder Films",
-        "Unseen Hand"
-      ],
-      "poster_path": "/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
-      "poster_fallback_url": "https://www.kinosvetozor.cz/uploads/images/movies/2026/09/29/0cbda48482b429e0c18930e7d306cac4.jpg",
-      "backdrop_path": "/5Dh4KSTZ0kz5cSyxrJT3YgOrEAf.jpg",
-      "trailer_youtube_key": "40KW6knYMo4",
-      "age_rating": "NR (US)",
-      "tmdb_id": 1755291,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=NAZA+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-12-09T18:41:28+00:00"
     },
     {
       "film_id": "neco jako rodina",
@@ -6020,52 +5831,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "pribehy noci",
-      "title_cz": "Příběhy noci",
-      "title_en": "The Birthday Party",
-      "original_title": "Histoires de la nuit",
-      "year": 2026,
-      "synopsis": "Thomas, Nora and their teenage daughter Ida live on remote marshland. Social contact is limited, as they only have one neighbour, Cristina, an Italian painter. As the two households plan a surprise birthday party for Nora, strange disturbances begin to occur and unease rolls over the marsh.",
-      "synopsis_language": "en",
-      "runtime_min": 114,
-      "genres": [
-        "Thriller"
-      ],
-      "director": [
-        "Léa Mysius"
-      ],
-      "screenwriter": [
-        "Léa Mysius"
-      ],
-      "cast": [
-        "Hafsia Herzi",
-        "Benoît Magimel",
-        "Bastien Bouillon",
-        "Monica Bellucci",
-        "Tawba El Gharchi",
-        "Paul Hamy",
-        "Alane Delhaye",
-        "Servane Ducorps"
-      ],
-      "production_company": [
-        "F Comme Film",
-        "France 3 Cinéma",
-        "DIVISION",
-        "Beside Productions"
-      ],
-      "poster_path": "/7prAuNDsQPUlHKyXiYNkuofyi0G.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/3vt3M9IrUvuH4E93ZlZpWvtxX3V.jpg",
-      "trailer_youtube_key": "",
-      "age_rating": "12+",
-      "tmdb_id": 1191818,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99%C3%ADb%C4%9Bhy+noci+2026",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-01T23:27:31+00:00"
-    },
-    {
       "film_id": "primetime",
       "title_cz": "Primetime",
       "title_en": "Primetime",
@@ -6249,31 +6014,6 @@
       "resolved_at": "2026-12-05T14:00:58+00:00"
     },
     {
-      "film_id": "radim hladik ma hra",
-      "title_cz": "Radim Hladík: Má hra",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Radim+Hlad%C3%ADk%3A+M%C3%A1+hra",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Radim Hladík: Má hra'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "ramajana zrozeni legendy",
       "title_cz": "Rámájana: Zrození legendy",
       "title_en": "",
@@ -6390,55 +6130,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-11-18T13:40:05+00:00"
-    },
-    {
-      "film_id": "rocky horror picture show",
-      "title_cz": "Rocky Horror Picture Show",
-      "title_en": "The Rocky Horror Picture Show",
-      "original_title": "The Rocky Horror Picture Show",
-      "year": 1975,
-      "synopsis": "Katoličtí novomanželé z maloměsta Janet a Brad se vydávají na svatební cestu, jenže s porouchaným autem uvíznou v deštivé noci někde v Ohiu, americkém zapadákově par excellence. Při hledání pomoci se dostanou na hrůzostrašný frankensteinovský zámek, kde se na právě probíhajícím výročním Transylvánském sjezdu sešla společnost podivných lidí v čele s šíleným vědcem Frankem N. Furterem oslavující jeho stvoření umělé bytosti – Rockyho.",
-      "synopsis_language": "cs",
-      "runtime_min": 100,
-      "genres": [
-        "Komedie",
-        "Vědeckofantastický",
-        "Horor"
-      ],
-      "director": [
-        "Jim Sharman"
-      ],
-      "screenwriter": [
-        "Jim Sharman",
-        "Richard O'Brien"
-      ],
-      "cast": [
-        "Tim Curry",
-        "Susan Sarandon",
-        "Barry Bostwick",
-        "Richard O'Brien",
-        "Patricia Quinn",
-        "Nell Campbell",
-        "Jonathan Adams",
-        "Peter Hinwood"
-      ],
-      "production_company": [
-        "20th Century Fox",
-        "Lou Adler Productions",
-        "Michael White Productions",
-        "Houtsnede Maatschappij"
-      ],
-      "poster_path": "/3pyE6ZqDbuJi7zrNzzQzcKTWdmN.jpg",
-      "poster_fallback_url": "https://kinoaero.cz/uploads/images/movies/2022/10/22/c9e2b0ea4a7d5ae8db5f2f9b2834c808.jpg",
-      "backdrop_path": "/54aVU7tnvDKkX6ibzFg6ke03BV.jpg",
-      "trailer_youtube_key": "4plqh6obZW4",
-      "age_rating": "15+",
-      "tmdb_id": 36685,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Rocky+Horror+Picture+Show+1975",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.10, title 1.00)",
-      "match_score": 1.1,
-      "resolved_at": "2026-12-05T14:00:59+00:00"
     },
     {
       "film_id": "rodinne svatky",
@@ -6753,31 +6444,6 @@
       "match_reason": "verified against director/runtime (1.05, title 1.00)",
       "match_score": 1.05,
       "resolved_at": "2026-11-30T16:33:12+00:00"
-    },
-    {
-      "film_id": "silene smutna princezna digitalizovana verze",
-      "title_cz": "Šíleně smutná princezna /digitalizovaná verze/",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%A0%C3%ADlen%C4%9B+smutn%C3%A1+princezna+%2Fdigitalizovan%C3%A1+verze%2F",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Šíleně smutná princezna /digitalizovaná verze/'",
-      "match_score": 0.0
     },
     {
       "film_id": "skryty ctvrtton",
@@ -7376,31 +7042,6 @@
       "resolved_at": "2026-12-10T20:34:11+00:00"
     },
     {
-      "film_id": "terminator 2 den zuctovani 35 vyroci",
-      "title_cz": "Terminátor 2: Den zúčtování (35. výročí)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Termin%C3%A1tor+2%3A+Den+z%C3%BA%C4%8Dtov%C3%A1n%C3%AD+%2835.+v%C3%BDro%C4%8D%C3%AD%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Terminátor 2: Den zúčtování (35. výročí)'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "thankskilling day",
       "title_cz": "Thankskilling Day",
       "title_en": "Thankskilling Day",
@@ -7520,56 +7161,6 @@
       "resolved_at": "2026-12-06T14:10:12+00:00"
     },
     {
-      "film_id": "tlapkova patrola dinosauri film",
-      "title_cz": "Tlapková patrola: Dinosauří film",
-      "title_en": "PAW Patrol: The Dino Movie",
-      "original_title": "PAW Patrol: The Dino Movie",
-      "year": 2026,
-      "synopsis": "Nejroztomilejší psí záchranáři z Tlapkové patroly se vracejí s dalším velkým dobrodružstvím. Čeká je výprava na zapomenutý exotický ostrov, na kterém dosud žijí dinosauři. A ti nemají návštěvy moc rádi.",
-      "synopsis_language": "cs",
-      "runtime_min": 88,
-      "genres": [
-        "Animovaný",
-        "Dobrodružný",
-        "Rodinný",
-        "Fantasy",
-        "Komedie"
-      ],
-      "director": [
-        "Cal Brunker"
-      ],
-      "screenwriter": [
-        "Cal Brunker",
-        "Bob Barlen"
-      ],
-      "cast": [
-        "Carter Young",
-        "Mckenna Grace",
-        "Terry Crews",
-        "Meredith MacNeill",
-        "Ron Pardo",
-        "Jennifer Hudson",
-        "Hayden Chemberlen",
-        "Fortune Feimster"
-      ],
-      "production_company": [
-        "Spin Master",
-        "Nickelodeon Movies",
-        "Paramount Animation"
-      ],
-      "poster_path": "/oIKOZuF94JsTRNUyZZgsFi183b1.jpg",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7760D2SS1.jpg",
-      "backdrop_path": "/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
-      "trailer_youtube_key": "xgI5iYmOf5Q",
-      "age_rating": "U",
-      "tmdb_id": 1185806,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Tlapkov%C3%A1+patrola%3A+Dinosau%C5%99%C3%AD+film+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.05, title 1.00)",
-      "match_score": 1.05,
-      "resolved_at": "2026-12-08T16:12:59+00:00"
-    },
-    {
       "film_id": "tri musketyri d artagnan",
       "title_cz": "Tři mušketýři: D'Artagnan",
       "title_en": "The Three Musketeers: D'Artagnan",
@@ -7646,54 +7237,6 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Tři oříšky pro Popelku /restaurovaná verze/'",
       "match_score": 0.0
-    },
-    {
-      "film_id": "tri prani pro popelku",
-      "title_cz": "Tři přání pro Popelku",
-      "title_en": "Three Wishes for Cinderella",
-      "original_title": "Tre nøtter til Askepott",
-      "year": 2021,
-      "synopsis": "Tři přání pro Popelku je nové zpracování legendární pohádky scenáristy Františka Pavlíčka a režiséra Václava Vorlíčka Tři oříšky pro Popelku. Severská pocta české filmové klasice přináší její moderní velkolepou verzi, nové kostýmy, scenérie nefalšované norské zimy a divokých zasněžených hvozdů a samozřejmě i zdravou dávku kouzel. Stejně jako u nás nebo v Německu se právě Vorlíčkova Popelka stala nesmrtelnou vánoční pohádkou i v Norsku, diváci ji tam milují a právě místní tvůrci si proto troufli ji po téměř padesáti letech znovu převyprávět. V příběhu odvahy, lásky, dobrého srdce a magie bude Popelka po smrti svého otce znovu bojovat s tyranskou macechou a nevlastní sestrou, překazí lov třem mladíkům a díky kouzelným oříškům se zúčastní úchvatného plesu, kde získá princovo srdce a na útěku ztratí svůj střevíček.",
-      "synopsis_language": "cs",
-      "runtime_min": 89,
-      "genres": [
-        "Fantasy",
-        "Rodinný"
-      ],
-      "director": [
-        "Cecilie A. Mosli"
-      ],
-      "screenwriter": [
-        "Siv Rajendram Eliassen",
-        "Anna Bache-Wiig",
-        "Kamilla Krogsveen",
-        "Karsten Fullu"
-      ],
-      "cast": [
-        "Astrid S",
-        "Cengiz Al",
-        "Ellen Dorrit Petersen",
-        "Ingrid Unnur Giæver",
-        "Thorbjørn Harr",
-        "Nasrin Khusrawi",
-        "Nils Jørgen Kaalstad",
-        "Bjørn Sundquist"
-      ],
-      "production_company": [
-        "Storm Films",
-        "Friland Produksjon AS"
-      ],
-      "poster_path": "/8FjhnhaQGsLmwHJ88c9frOjVDqC.jpg",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/4823O2X1.jpg",
-      "backdrop_path": "/cVRI4BHo4egESBdWkIfdDJGZ2Hb.jpg",
-      "trailer_youtube_key": "eDerY4O2Yzw",
-      "age_rating": "U",
-      "tmdb_id": 660262,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=T%C5%99i+p%C5%99%C3%A1n%C3%AD+pro+Popelku+2021",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.05, title 1.00)",
-      "match_score": 1.05,
-      "resolved_at": "2026-12-08T16:13:00+00:00"
     },
     {
       "film_id": "tri tydny pod morem",
@@ -8160,6 +7703,31 @@
       "match_reason": "verified against director/runtime (1.05, title 1.00)",
       "match_score": 1.05,
       "resolved_at": "2026-11-14T11:56:35+00:00"
+    },
+    {
+      "film_id": "vyprodano filmovy kviz",
+      "title_cz": "VYPRODÁNO: Filmový kvíz",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=VYPROD%C3%81NO%3A+Filmov%C3%BD+kv%C3%ADz",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'VYPRODÁNO: Filmový kvíz'",
+      "match_score": 0.0
     },
     {
       "film_id": "vyvoleny",
@@ -8635,31 +8203,6 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=Znovu+vsta%C5%88+%26+host%C3%A9",
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Znovu vstaň & hosté'",
-      "match_score": 0.0
-    },
-    {
-      "film_id": "zruseno uvidis vsechno english friendly",
-      "title_cz": "ZRUŠENO: Uvidíš všechno (English friendly)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=ZRU%C5%A0ENO%3A+Uvid%C3%AD%C5%A1+v%C5%A1echno+%28English+friendly%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'ZRUŠENO: Uvidíš všechno (English friendly)'",
       "match_score": 0.0
     },
     {
