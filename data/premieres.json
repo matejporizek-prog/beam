@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:42:55+00:00",
+  "generated_at": "2026-12-14T21:58:08+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "premieres": [
     {
@@ -2983,6 +2983,58 @@
       "match_score": 1.0,
       "resolved_at": "2026-12-07T16:38:50+00:00",
       "release_date": "2027-05-06"
+    },
+    {
+      "film_id": "pierre the pigeon hawk",
+      "title_cz": "Pierre the Pigeon-Hawk",
+      "title_en": "Pierre the Pigeon-Hawk",
+      "original_title": "Pierre the Pigeon-Hawk",
+      "year": 2027,
+      "synopsis": "In New York City, Pierre, born as a product of forbidden love between a hawk and a pigeon, is rejected by both communities. Tired of not fitting in, Pierre sets out on a mission to discover where he truly belongs.",
+      "synopsis_language": "en",
+      "runtime_min": 93,
+      "genres": [
+        "Animovaný",
+        "Dobrodružný",
+        "Komedie",
+        "Rodinný"
+      ],
+      "director": [
+        "John D. Eraklis",
+        "Tara Whitaker"
+      ],
+      "screenwriter": [
+        "Ciaran Crampton",
+        "Jay Dowski"
+      ],
+      "cast": [
+        "will.i.am",
+        "Kenan Thompson",
+        "Luis Guzmán",
+        "Jennifer Coolidge",
+        "Howie Mandel",
+        "Whoopi Goldberg",
+        "Jennifer Hudson",
+        "Snoop Dogg"
+      ],
+      "production_company": [
+        "Toonz Entertainment",
+        "Exodus Film Group",
+        "Telegael",
+        "Sugar Water Entertainment"
+      ],
+      "poster_path": "/pcDRIgRqJi0TmWO6zWB59MfcEbP.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/980RYfvb2sBGX9X6FHuHmyFhwWU.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 814795,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Pierre+the+Pigeon-Hawk+2027",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-14T21:58:08+00:00",
+      "release_date": "2027-05-13"
     }
   ]
 }

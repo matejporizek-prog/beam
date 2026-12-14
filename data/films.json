@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T19:42:54+00:00",
+  "generated_at": "2026-12-14T21:58:07+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -511,6 +511,31 @@
       "match_score": 0.0
     },
     {
+      "film_id": "avengers doomsday dabing atmos iv",
+      "title_cz": "Avengers: Doomsday DABING ATMOS IV",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Avengers%3A+Doomsday+DABING+ATMOS+IV",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Avengers: Doomsday DABING ATMOS IV'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "avengers doomsday dabing iv",
       "title_cz": "Avengers: Doomsday DABING IV",
       "title_en": "",
@@ -533,31 +558,6 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=Avengers%3A+Doomsday+DABING+IV",
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Avengers: Doomsday DABING IV'",
-      "match_score": 0.0
-    },
-    {
-      "film_id": "avengers doomsday dabing tdl iv",
-      "title_cz": "Avengers: Doomsday DABING TDL IV",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Avengers%3A+Doomsday+DABING+TDL+IV",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Avengers: Doomsday DABING TDL IV'",
       "match_score": 0.0
     },
     {
@@ -1094,31 +1094,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "cerna koule",
-      "title_cz": "Černá koule",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.kinolucerna.cz/uploads/images/movies/2026/11/05/13b26e78cf6f4fe58283df8d29a23aa5.webp",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=%C4%8Cern%C3%A1+koule",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Černá koule'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "chlast",
       "title_cz": "Chlast",
       "title_en": "Another Round",
@@ -1626,6 +1601,31 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-11-10T13:14:39+00:00"
+    },
+    {
+      "film_id": "dejvicke divadlo vrazda krale gonzaga primy prenos",
+      "title_cz": "DEJVICKÉ DIVADLO: Vražda krále Gonzaga (přímý přenos)",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=DEJVICK%C3%89+DIVADLO%3A+Vra%C5%BEda+kr%C3%A1le+Gonzaga+%28p%C5%99%C3%ADm%C3%BD+p%C5%99enos%29",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'DEJVICKÉ DIVADLO: Vražda krále Gonzaga (přímý přenos)'",
+      "match_score": 0.0
     },
     {
       "film_id": "devce ze zapadu opera",
@@ -2589,6 +2589,50 @@
       "resolved_at": "2026-12-07T16:38:42+00:00"
     },
     {
+      "film_id": "horke svatky",
+      "title_cz": "Hořké svátky",
+      "title_en": "Bitter Christmas",
+      "original_title": "Amarga Navidad",
+      "year": 2026,
+      "synopsis": "Okouzlující Elsa přijíždí v roce 2004 na slunné Lanzarote, aby utekla před životní krizí a hledala nový začátek. To je příběh, který píše stárnoucí uznávaný režisér Raúl. Události a postavy však podezřele připomínají osudy Raúlových blízkých. Ti v nich začínají poznávat sami sebe a klást nepříjemné otázky. Kde končí inspirace a začíná soukromí?",
+      "synopsis_language": "cs",
+      "runtime_min": 111,
+      "genres": [
+        "Drama",
+        "Komedie"
+      ],
+      "director": [
+        "Pedro Almodóvar"
+      ],
+      "screenwriter": [
+        "Pedro Almodóvar"
+      ],
+      "cast": [
+        "Bárbara Lennie",
+        "Leonardo Sbaraglia",
+        "Aitana Sánchez-Gijón",
+        "Victoria Luengo",
+        "Patrick Criado",
+        "Milena Smit",
+        "Quim Gutiérrez",
+        "Rossy de Palma"
+      ],
+      "production_company": [
+        "El Deseo"
+      ],
+      "poster_path": "/hABEiIaGhEZzwGMhfcHg14YDv4c.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/vkaujALtN1SZGr4M54selGTImVY.jpg",
+      "trailer_youtube_key": "R-9dlnkY448",
+      "age_rating": "12+",
+      "tmdb_id": 1088548,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Ho%C5%99k%C3%A9+sv%C3%A1tky+2026",
+      "resolved": true,
+      "match_reason": "manual override",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-14T21:58:00+00:00"
+    },
+    {
       "film_id": "houpacky",
       "title_cz": "Houpačky",
       "title_en": "Houpačky",
@@ -2630,6 +2674,59 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-10-29T11:17:56+00:00"
+    },
+    {
+      "film_id": "hrabe monte christo",
+      "title_cz": "Hrabě Monte Christo",
+      "title_en": "The Count of Monte Cristo",
+      "original_title": "Le Comte de Monte-Cristo",
+      "year": 2024,
+      "synopsis": "Marseille, 1815. Mladý lodní důstojník Edmond Dantes zažívá nejšťastnější obdobní svého života. Má se stát kapitánem a konečně se oženit s láskou svého života, krásnou Mercedes. Jeho úspěch ale u mnohých vzbuzuje žárlivost. Edmond se stává obětí zákeřného plánu. Ze dne na den je bez soudu uvězněn v kobce pevnosti If, bez naděje na propuštění. Jediný, s kým může Edmond mluvit, je Abbé Faria, vězeň z vedlejší kobky. Abbé se stává Edmondovým přítelem a učitelem. Před smrtí mu Abbé svěří tajemství o ztraceném pokladu. Po dlouhých čtrnácti letech utrpení, zoufalství a beznaděje se Edmondovi podaří uprchnout a najít poklad ukrytý na ostrově Monte Christo. Jediné, po čem Edmond Dantes touží, je zúčtovat se všemi, kteří ho zradili. Nyní, vyzbrojen obrovským majetkem, se bez slitování vydává na cestu pomsty…",
+      "synopsis_language": "cs",
+      "runtime_min": 179,
+      "genres": [
+        "Dobrodružný",
+        "Akční",
+        "Drama"
+      ],
+      "director": [
+        "Alexandre de La Patellière",
+        "Matthieu Delaporte"
+      ],
+      "screenwriter": [
+        "Alexandre de La Patellière",
+        "Matthieu Delaporte"
+      ],
+      "cast": [
+        "Pierre Niney",
+        "Bastien Bouillon",
+        "Anaïs Demoustier",
+        "Laurent Lafitte",
+        "Pierfrancesco Favino",
+        "Patrick Mille",
+        "Vassili Schneider",
+        "Julien de Saint Jean"
+      ],
+      "production_company": [
+        "Chapter 2",
+        "Pathé",
+        "M6 Films",
+        "Fargo Films",
+        "Logical Content Ventures",
+        "uMedia",
+        "uFund"
+      ],
+      "poster_path": "/nvaGoKd12ADMRkQz9gTK5vI0Q9W.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/bxT8jFcWNuWK5LmVo1oGhAm4dnZ.jpg",
+      "trailer_youtube_key": "Yxt30gNT100",
+      "age_rating": "12+",
+      "tmdb_id": 1084736,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Hrab%C4%9B+Monte+Christo+2024",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.00, title 1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-14T21:58:01+00:00"
     },
     {
       "film_id": "hunger games usvit sklizne",
@@ -2704,41 +2801,6 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Hunger Games: Úsvit sklizně (English friendly)'",
       "match_score": 0.0
-    },
-    {
-      "film_id": "hvezda betlemska",
-      "title_cz": "Hvězda betlémská",
-      "title_en": "Star of Bethlehem",
-      "original_title": "Hvězda betlémská",
-      "year": 1969,
-      "synopsis": "Biblický příběh o narození Ježíše krista v Betlémě.",
-      "synopsis_language": "cs",
-      "runtime_min": 12,
-      "genres": [
-        "Animovaný"
-      ],
-      "director": [
-        "Hermína Týrlová"
-      ],
-      "screenwriter": [
-        "Hermína Týrlová",
-        "Josef Strnad"
-      ],
-      "cast": [],
-      "production_company": [
-        "Krátký film Praha – Filmové studio Gottwaldov"
-      ],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": 726701,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Hv%C4%9Bzda+betl%C3%A9msk%C3%A1+1969",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-05T14:00:52+00:00"
     },
     {
       "film_id": "ivetka a hora",
@@ -3629,31 +3691,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "kuko drobcek ratafak znovu zasahuji",
-      "title_cz": "Kuko, Drobček & Raťafák znovu zasahují",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Kuko%2C+Drob%C4%8Dek+%26+Ra%C5%A5af%C3%A1k+znovu+zasahuj%C3%AD",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Kuko, Drobček & Raťafák znovu zasahují'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "kyvadlo",
       "title_cz": "Kyvadlo",
       "title_en": "Pendulum",
@@ -3985,31 +4022,6 @@
       "resolved": false,
       "match_reason": "no candidate scored above 0.75",
       "match_score": 0.595
-    },
-    {
-      "film_id": "marek ztraceny letenska plan 2026",
-      "title_cz": "MAREK ZTRACENÝ LETENSKÁ PLÁŇ 2026",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=MAREK+ZTRACEN%C3%9D+LETENSK%C3%81+PL%C3%81%C5%87+2026",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'MAREK ZTRACENÝ LETENSKÁ PLÁŇ 2026'",
-      "match_score": 0.0
     },
     {
       "film_id": "mia a skola monster",
@@ -4833,6 +4845,50 @@
       "match_score": 0.0
     },
     {
+      "film_id": "omylem jsem napsala knihu",
+      "title_cz": "Omylem jsem napsala knihu",
+      "title_en": "I Accidentally Wrote a Book",
+      "original_title": "Véletlenül írtam egy könyvet",
+      "year": 2025,
+      "synopsis": "Nina loves to make up stories, she wants to become a writer. Though she has her creative talent from her filmmaker father, there’s just one problem: Her clumsy magician brother Junior is bored of her stories. And since her mother died early, it’s difficult for Nina when a new love comes into her dad’s life. With the guidance of a bohemian writer next door, Nina uses writing to process the loss of her mother and open her heart to a new family member and first love. And suddenly, Nina realizes, her life is becoming a novel!",
+      "synopsis_language": "en",
+      "runtime_min": 98,
+      "genres": [
+        "Rodinný"
+      ],
+      "director": [
+        "Nóra Lakos"
+      ],
+      "screenwriter": [
+        "Nóra Lakos"
+      ],
+      "cast": [
+        "Villő Demeter",
+        "László Mátray",
+        "Vivien Rujder",
+        "Kati Zsurzs",
+        "Bonca Hárs",
+        "Réka Tenki",
+        "Rozi Lovas",
+        "Zoltán Mucsi"
+      ],
+      "production_company": [
+        "Juno11 Pictures",
+        "BIND"
+      ],
+      "poster_path": "/fFya2L7H7XK333IISu1Ds8BFFWd.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/6a3B40De7ZEfiQoQgbdveNSssRd.jpg",
+      "trailer_youtube_key": "suqQOjGG_eU",
+      "age_rating": "",
+      "tmdb_id": 1142501,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Omylem+jsem+napsala+knihu+2025",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-14T21:58:02+00:00"
+    },
+    {
       "film_id": "opusteny",
       "title_cz": "Opuštěný",
       "title_en": "Forsaken",
@@ -5263,56 +5319,6 @@
       "resolved": false,
       "match_reason": "title matched 'Parsifal' but runtime contradict it",
       "match_score": 0.677
-    },
-    {
-      "film_id": "pasmo pohadek",
-      "title_cz": "Pásmo pohádek",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://kinoaero.cz/uploads/images/movies/2022/09/29/b23f0ab7adbaa82c06d3319c5a928095.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C3%A1smo+poh%C3%A1dek",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Pásmo pohádek'",
-      "match_score": 0.0
-    },
-    {
-      "film_id": "pasmo pohadek s tvorivou dilnou",
-      "title_cz": "Pásmo pohádek s tvořivou dílnou",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://kinoaero.cz/uploads/images/movies/2024/09/05/fcb1bef1fc25763ec3dccef9851df53f.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C3%A1smo+poh%C3%A1dek+s+tvo%C5%99ivou+d%C3%ADlnou",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Pásmo pohádek s tvořivou dílnou'",
-      "match_score": 0.0
     },
     {
       "film_id": "pat a mat zpatky na venkove",
@@ -6176,6 +6182,53 @@
       "resolved_at": "2026-12-06T14:10:11+00:00"
     },
     {
+      "film_id": "rozum a cit",
+      "title_cz": "Rozum a cit",
+      "title_en": "Sense and Sensibility",
+      "original_title": "Sense and Sensibility",
+      "year": 2026,
+      "synopsis": "Rozum a cit, nesmrtelná klasika podle stejnojmenného románu Jane Austen znovu ožívá na plátnech kin. Vypráví příběh dvou sester, které si k cestě za štěstím vybraly zcela rozdílné průvodce. Jedna hlavu, druhá své srdce.",
+      "synopsis_language": "cs",
+      "runtime_min": 131,
+      "genres": [
+        "Drama",
+        "Romantický"
+      ],
+      "director": [
+        "Georgia Oakley"
+      ],
+      "screenwriter": [
+        "Diana Reid"
+      ],
+      "cast": [
+        "Daisy Edgar-Jones",
+        "Esmé Creed-Miles",
+        "Caitríona Balfe",
+        "George MacKay",
+        "Herbert Nordrum",
+        "Frank Dillane",
+        "Fiona Shaw",
+        "Bodhi Rae Breathnach"
+      ],
+      "production_company": [
+        "Focus Features",
+        "Working Title",
+        "November Pictures",
+        "Kiddo Films"
+      ],
+      "poster_path": "/tFZYaRLR1QwliMA3uoQ7qkyNjNI.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
+      "trailer_youtube_key": "w1x3pN2vtzc",
+      "age_rating": "12+",
+      "tmdb_id": 1503762,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Rozum+a+cit+2026",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.00, title 1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-14T21:58:03+00:00"
+    },
+    {
       "film_id": "s laskou vincent",
       "title_cz": "S láskou Vincent",
       "title_en": "Loving Vincent",
@@ -6227,31 +6280,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-05T14:01:00+00:00"
-    },
-    {
-      "film_id": "samson a dalila",
-      "title_cz": "Samson a Dalila | Camille Saint-Saëns",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.kinosvetozor.cz/uploads/images/movies/2026/05/21/7c73d3c8c9076d462f022b8184d95c42.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Samson+a+Dalila+%7C+Camille+Saint-Sa%C3%ABns",
-      "resolved": false,
-      "match_reason": "title matched 'Samson a Dalila' but director contradict it",
-      "match_score": 0.9
     },
     {
       "film_id": "santova kouzelna dilna",
@@ -6328,31 +6356,6 @@
       "match_reason": "manual override",
       "match_score": 1.0,
       "resolved_at": "2026-12-08T16:12:58+00:00"
-    },
-    {
-      "film_id": "seriovy manzel",
-      "title_cz": "Sériový manžel",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/0801S3SX1.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=S%C3%A9riov%C3%BD+man%C5%BEel",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Sériový manžel'",
-      "match_score": 0.0
     },
     {
       "film_id": "sestry z kourove sauny",
@@ -6444,6 +6447,56 @@
       "match_reason": "verified against director/runtime (1.05, title 1.00)",
       "match_score": 1.05,
       "resolved_at": "2026-11-30T16:33:12+00:00"
+    },
+    {
+      "film_id": "skola na skok do divociny",
+      "title_cz": "ŠKOLA: Na skok do divočiny",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%A0KOLA%3A+Na+skok+do+divo%C4%8Diny",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'ŠKOLA: Na skok do divočiny'",
+      "match_score": 0.0
+    },
+    {
+      "film_id": "skola odyssea dabing",
+      "title_cz": "ŠKOLA: Odyssea (dabing)",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%A0KOLA%3A+Odyssea+%28dabing%29",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'ŠKOLA: Odyssea (dabing)'",
+      "match_score": 0.0
     },
     {
       "film_id": "skryty ctvrtton",
@@ -6705,49 +6758,6 @@
       "resolved_at": "2026-11-27T14:40:53+00:00"
     },
     {
-      "film_id": "stastni spolu",
-      "title_cz": "Šťastni spolu",
-      "title_en": "Happy Together",
-      "original_title": "春光乍洩",
-      "year": 1997,
-      "synopsis": "Byli dva a kromě nich nebylo nic důležité. Vydali se na dlouhou cestu a najednou není, co bylo, a naopak je, co nikdo nechtěl. A na druhém konci světa, v pronajatém pokoji uprostřed Buenos Aires přemýšlí Lai Yiu-Fai, co tu vlastně chtěl? Film Šťastni spolu znamenal pro Kar-Wai Wonga první skutečný vstup na mezinárodní filmové scény, když za něj na MFF v Cannes 1997 získal Cenu za režii. Příběh homosexuální dvojice, jejíž láskyplný a zdánlivě pevný vztah se rozpadne, aniž by jeden nebo druhý věděli proč, částečně šokoval svou otevřeností a zároveň fascinoval originálním způsobem filmového vyprávění, okázale ignorujícím jakákoliv známá pravidla.",
-      "synopsis_language": "cs",
-      "runtime_min": 96,
-      "genres": [
-        "Drama",
-        "Romantický"
-      ],
-      "director": [
-        "Wong Kar-wai"
-      ],
-      "screenwriter": [
-        "Wong Kar-wai"
-      ],
-      "cast": [
-        "Leslie Cheung Kwok-wing",
-        "Tony Leung Chiu-wai",
-        "Chang Chen",
-        "Gregory Dayton"
-      ],
-      "production_company": [
-        "Block 2 Pictures",
-        "Seowoo Film Company",
-        "Prénom H Co. Ltd.",
-        "Jet Tone Production"
-      ],
-      "poster_path": "/tvoiZP6jtdSd5K8yOkZOtOmsdKA.jpg",
-      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2025/11/25/f95259ea5bac69cc50cfc78593c8afce.jpg",
-      "backdrop_path": "/2Xkd3WeAx11cHxb4Lr3wnSNDWcd.jpg",
-      "trailer_youtube_key": "cU_u8xQspQg",
-      "age_rating": "12+",
-      "tmdb_id": 18329,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%A0%C5%A5astni+spolu+1997",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-12-06T14:10:11+00:00"
-    },
-    {
       "film_id": "strihoruky edward",
       "title_cz": "Střihoruký Edward",
       "title_en": "Edward Scissorhands",
@@ -6938,6 +6948,31 @@
       "match_reason": "verified against director/runtime (1.00, title 1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-03T04:35:44+00:00"
+    },
+    {
+      "film_id": "svaty mikulas a ztraceny dopis",
+      "title_cz": "Svatý Mikuláš a ztracený dopis",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/0434O2SS1.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Svat%C3%BD+Mikul%C3%A1%C5%A1+a+ztracen%C3%BD+dopis",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Svatý Mikuláš a ztracený dopis'",
+      "match_score": 0.0
     },
     {
       "film_id": "tajemstvi dzungle",
@@ -7161,6 +7196,56 @@
       "resolved_at": "2026-12-06T14:10:12+00:00"
     },
     {
+      "film_id": "tlapkova patrola dinosauri film",
+      "title_cz": "Tlapková patrola: Dinosauří film",
+      "title_en": "PAW Patrol: The Dino Movie",
+      "original_title": "PAW Patrol: The Dino Movie",
+      "year": 2026,
+      "synopsis": "Nejroztomilejší psí záchranáři z Tlapkové patroly se vracejí s dalším velkým dobrodružstvím. Čeká je výprava na zapomenutý exotický ostrov, na kterém dosud žijí dinosauři. A ti nemají návštěvy moc rádi.",
+      "synopsis_language": "cs",
+      "runtime_min": 88,
+      "genres": [
+        "Animovaný",
+        "Dobrodružný",
+        "Rodinný",
+        "Fantasy",
+        "Komedie"
+      ],
+      "director": [
+        "Cal Brunker"
+      ],
+      "screenwriter": [
+        "Cal Brunker",
+        "Bob Barlen"
+      ],
+      "cast": [
+        "Carter Young",
+        "Mckenna Grace",
+        "Terry Crews",
+        "Meredith MacNeill",
+        "Ron Pardo",
+        "Jennifer Hudson",
+        "Hayden Chemberlen",
+        "Fortune Feimster"
+      ],
+      "production_company": [
+        "Spin Master",
+        "Nickelodeon Movies",
+        "Paramount Animation"
+      ],
+      "poster_path": "/oIKOZuF94JsTRNUyZZgsFi183b1.jpg",
+      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7760D2SS1.jpg",
+      "backdrop_path": "/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
+      "trailer_youtube_key": "xgI5iYmOf5Q",
+      "age_rating": "U",
+      "tmdb_id": 1185806,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Tlapkov%C3%A1+patrola%3A+Dinosau%C5%99%C3%AD+film+2026",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.05, title 1.00)",
+      "match_score": 1.05,
+      "resolved_at": "2026-12-14T21:58:05+00:00"
+    },
+    {
       "film_id": "tri musketyri d artagnan",
       "title_cz": "Tři mušketýři: D'Artagnan",
       "title_en": "The Three Musketeers: D'Artagnan",
@@ -7237,6 +7322,54 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Tři oříšky pro Popelku /restaurovaná verze/'",
       "match_score": 0.0
+    },
+    {
+      "film_id": "tri prani pro popelku",
+      "title_cz": "Tři přání pro Popelku",
+      "title_en": "Three Wishes for Cinderella",
+      "original_title": "Tre nøtter til Askepott",
+      "year": 2021,
+      "synopsis": "Tři přání pro Popelku je nové zpracování legendární pohádky scenáristy Františka Pavlíčka a režiséra Václava Vorlíčka Tři oříšky pro Popelku. Severská pocta české filmové klasice přináší její moderní velkolepou verzi, nové kostýmy, scenérie nefalšované norské zimy a divokých zasněžených hvozdů a samozřejmě i zdravou dávku kouzel. Stejně jako u nás nebo v Německu se právě Vorlíčkova Popelka stala nesmrtelnou vánoční pohádkou i v Norsku, diváci ji tam milují a právě místní tvůrci si proto troufli ji po téměř padesáti letech znovu převyprávět. V příběhu odvahy, lásky, dobrého srdce a magie bude Popelka po smrti svého otce znovu bojovat s tyranskou macechou a nevlastní sestrou, překazí lov třem mladíkům a díky kouzelným oříškům se zúčastní úchvatného plesu, kde získá princovo srdce a na útěku ztratí svůj střevíček.",
+      "synopsis_language": "cs",
+      "runtime_min": 89,
+      "genres": [
+        "Fantasy",
+        "Rodinný"
+      ],
+      "director": [
+        "Cecilie A. Mosli"
+      ],
+      "screenwriter": [
+        "Siv Rajendram Eliassen",
+        "Anna Bache-Wiig",
+        "Karsten Fullu",
+        "Kamilla Krogsveen"
+      ],
+      "cast": [
+        "Astrid S",
+        "Cengiz Al",
+        "Ellen Dorrit Petersen",
+        "Ingrid Unnur Giæver",
+        "Thorbjørn Harr",
+        "Nasrin Khusrawi",
+        "Nils Jørgen Kaalstad",
+        "Bjørn Sundquist"
+      ],
+      "production_company": [
+        "Storm Films",
+        "Friland Produksjon AS"
+      ],
+      "poster_path": "/8FjhnhaQGsLmwHJ88c9frOjVDqC.jpg",
+      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/4823O2X1.jpg",
+      "backdrop_path": "/cVRI4BHo4egESBdWkIfdDJGZ2Hb.jpg",
+      "trailer_youtube_key": "eDerY4O2Yzw",
+      "age_rating": "U",
+      "tmdb_id": 660262,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=T%C5%99i+p%C5%99%C3%A1n%C3%AD+pro+Popelku+2021",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.05, title 1.00)",
+      "match_score": 1.05,
+      "resolved_at": "2026-12-14T21:58:06+00:00"
     },
     {
       "film_id": "tri tydny pod morem",
@@ -8156,29 +8289,54 @@
       "resolved_at": "2026-12-12T20:24:05+00:00"
     },
     {
-      "film_id": "zlaty kluk",
-      "title_cz": "Zlatý kluk | NT Live",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.kinosvetozor.cz/uploads/images/movies/2026/08/17/f64962475a2613f33a87892ec3b3ad41.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Zlat%C3%BD+kluk+%7C+NT+Live",
-      "resolved": false,
-      "match_reason": "title matched 'Zlatý kluk' but director contradict it",
-      "match_score": 0.9
+      "film_id": "zivot k sezrani",
+      "title_cz": "Život k sežrání",
+      "title_en": "Living Large",
+      "original_title": "Život k sežrání",
+      "year": 2024,
+      "synopsis": "Raz dva, raz dva... zkouška mikrofonu. Dvanáctiletý Ben nadevše miluje nejen muziku, ale i jídlo a vaření. A je to na něm taky znát. Když se ale jednoho dne zabouchne do spolužačky Klárky, rozhodne se s kily navíc zatočit. Na cestě za vysněnou postavou i Klárčiným srdcem mu pomáhají hlavně kamarádi z kapely a starostlivá maminka.",
+      "synopsis_language": "cs",
+      "runtime_min": 80,
+      "genres": [
+        "Animovaný",
+        "Rodinný",
+        "Komedie"
+      ],
+      "director": [
+        "Kristina Dufková"
+      ],
+      "screenwriter": [
+        "Petr Jarchovský"
+      ],
+      "cast": [
+        "Hugo Kovács",
+        "Tatiana Dyková",
+        "David Novotný",
+        "Eliška Křenková",
+        "Jiří Bartoška",
+        "Simona Babčáková",
+        "Klára Melíšková",
+        "Martha Issová"
+      ],
+      "production_company": [
+        "Barletta",
+        "Novanima Productions",
+        "Novinski",
+        "Česká televize",
+        "RTVS",
+        "Magiclab"
+      ],
+      "poster_path": "/2npL4mngADnfQ4C0OCYF5AkG6cS.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/5ldLiJ42RzspBuAhZ6rFz001Lyl.jpg",
+      "trailer_youtube_key": "QLI2hWtgAOo",
+      "age_rating": "U",
+      "tmdb_id": 947512,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%BDivot+k+se%C5%BEr%C3%A1n%C3%AD+2024",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-14T21:58:07+00:00"
     },
     {
       "film_id": "znovu vstan hoste",
