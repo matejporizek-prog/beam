@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:48:05+00:00",
+  "generated_at": "2026-12-17T11:27:09+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "premieres": [
     {
@@ -2937,6 +2937,58 @@
       "match_score": 1.0,
       "resolved_at": "2026-10-26T10:47:43+00:00",
       "release_date": "2027-03-25"
+    },
+    {
+      "film_id": "proklety",
+      "title_cz": "Prokletý",
+      "title_en": "Day Drinker",
+      "original_title": "Day Drinker",
+      "year": 2027,
+      "synopsis": "Temný příběh z prostředí luxusní soukromé jachty sleduje osudy osamělého hosta a barmanky, kteří se nečekaně zapletou do nebezpečné sítě mezinárodního zločinu. Když se zdánlivě klidná plavba promění v boj o přežití, ukáže se, že nikdo na palubě není tím, kým se zdá být.",
+      "synopsis_language": "cs",
+      "runtime_min": null,
+      "genres": [
+        "Akční",
+        "Thriller"
+      ],
+      "director": [
+        "Marc Webb"
+      ],
+      "screenwriter": [
+        "Zach Dean"
+      ],
+      "cast": [
+        "Johnny Depp",
+        "Penélope Cruz",
+        "Madelyn Cline",
+        "Manu Ríos",
+        "Arón Piper",
+        "Juan Diego Botto",
+        "Anika Boyle",
+        "Jean-Marc Barr"
+      ],
+      "production_company": [
+        "Lionsgate",
+        "Thunder Road",
+        "30WEST",
+        "IN.2 FILM",
+        "Nostromo Pictures",
+        "Baby Door",
+        "Media Capital Technologies",
+        "True North"
+      ],
+      "poster_path": "/dhDLr2BcwTHgP2frULs8DFjSqpe.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/un4HMKWh9m3IDCAdXaSk0W8fRrY.jpg",
+      "trailer_youtube_key": "v9Oo0YRp7aU",
+      "age_rating": "R (US)",
+      "tmdb_id": 1266643,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Proklet%C3%BD+2027",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-17T11:27:09+00:00",
+      "release_date": "2027-04-01"
     },
     {
       "film_id": "beach read",

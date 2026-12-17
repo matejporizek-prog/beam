@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T15:48:04+00:00",
+  "generated_at": "2026-12-17T11:27:07+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -1849,6 +1849,51 @@
       "resolved_at": "2026-11-14T11:56:16+00:00"
     },
     {
+      "film_id": "dokonale dny",
+      "title_cz": "Dokonalé dny",
+      "title_en": "Perfect Days",
+      "original_title": "PERFECT DAYS",
+      "year": 2023,
+      "synopsis": "Hirajama přijímá práci uklízeče veřejných toalet s překvapivou pokorou, přestože jeho život se nám může zdát únavný a nudný, někdy i ponižující. Rutina ale dává dnům kýženou strukturu a radost přinese i prosté rozjímání v parku, chvíle strávená s knihou nebo poslech hudby. Ač Hirajama vyzařuje klid a spokojenost, nejde přece jen o pouhý obranný mechanismus?",
+      "synopsis_language": "cs",
+      "runtime_min": 124,
+      "genres": [
+        "Drama"
+      ],
+      "director": [
+        "Wim Wenders"
+      ],
+      "screenwriter": [
+        "Wim Wenders",
+        "Takuma Takasaki"
+      ],
+      "cast": [
+        "Koji Yakusho",
+        "Tokio Emoto",
+        "Arisa Nakano",
+        "Aoi Yamada",
+        "Yumi Aso",
+        "Sayuri Ishikawa",
+        "Tomokazu Miura",
+        "Min Tanaka"
+      ],
+      "production_company": [
+        "Master Mind",
+        "Wenders Images"
+      ],
+      "poster_path": "/cNOO4w85K0pVjmHjiRmPfUUsLT1.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/7WBIaphEm09Z8WFBo85kWGxYYkk.jpg",
+      "trailer_youtube_key": "hSGUfczF8uA",
+      "age_rating": "12+",
+      "tmdb_id": 976893,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Dokonal%C3%A9+dny+2023",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-17T11:27:05+00:00"
+    },
+    {
       "film_id": "doktor na tripu",
       "title_cz": "Doktor na tripu",
       "title_en": "Doktor na tripu",
@@ -1877,31 +1922,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-08T16:12:47+00:00"
-    },
-    {
-      "film_id": "dolarova manzelstvi",
-      "title_cz": "Dolarová manželství",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2026/11/26/537ef19c57bea1ee78f74e07acf615e7.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Dolarov%C3%A1+man%C5%BEelstv%C3%AD",
-      "resolved": false,
-      "match_reason": "title matched 'Dolarová manželství' but director contradict it",
-      "match_score": 0.915
     },
     {
       "film_id": "donnie darko",
@@ -1994,50 +2014,6 @@
       "match_reason": "verified against director/runtime (1.00, title 1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-01T23:27:27+00:00"
-    },
-    {
-      "film_id": "drevorubec",
-      "title_cz": "Dřevorubec",
-      "title_en": "Dřevorubec",
-      "original_title": "Dřevorubec",
-      "year": 2026,
-      "synopsis": "Jana pracuje v marketingové firmě a žije svůj klidný pražský život. Udržuje vztah s šéfem agentury Karlem a očekává, že brzy přijdou zásnuby. To se ale Karlovi nelíbí, a tak když zjistí, že Janin otec je těžce nemocný a prodává svoji roky budovanou pilu v Beskydech, koupí ji a Janu pověří jejím vedením. Jana tak musí odejít z Prahy do beskydských lesů a ocitá se v novém a naprosto neznámém prostředí. Chodu pily vůbec nerozumí, a tak jsou její první rozhodnutí naprosto katastrofální. Svérázný Pavel, který je pro chod pily naprosto zásadní, dostává výpověď jako první. Když Janě dojde, jakou chybu udělala, snaží se Pavla získat zpět.",
-      "synopsis_language": "cs",
-      "runtime_min": 98,
-      "genres": [
-        "Romantický",
-        "Komedie"
-      ],
-      "director": [
-        "Petr Zahrádka"
-      ],
-      "screenwriter": [
-        "Petr Zahrádka"
-      ],
-      "cast": [
-        "Pavla Gajdošíková",
-        "Adam Vacula",
-        "Marek Lambora",
-        "Viera Pavlíková",
-        "Martin Pechlát",
-        "Eva Leinweberová",
-        "Rozálie Kuběnová",
-        "Michaela Petřeková"
-      ],
-      "production_company": [
-        "Bontonfilm"
-      ],
-      "poster_path": "/tU3fS3Ol8TKuHZGNSmsYPcYFTDn.jpg",
-      "poster_fallback_url": "https://www.kinolucerna.cz/uploads/images/movies/2026/10/23/214920d3571fcd78ddc9d28538de83c4.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "qJHkjhbP-xs",
-      "age_rating": "",
-      "tmdb_id": 1671314,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=D%C5%99evorubec+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.10, title 1.00)",
-      "match_score": 1.1,
-      "resolved_at": "2026-10-27T10:13:53+00:00"
     },
     {
       "film_id": "duna cast treti",
@@ -3503,6 +3479,31 @@
       "match_score": 0.0
     },
     {
+      "film_id": "krehka laska",
+      "title_cz": "Křehká láska",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=K%C5%99ehk%C3%A1+l%C3%A1ska",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Křehká láska'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "kyvadlo",
       "title_cz": "Kyvadlo",
       "title_en": "Pendulum",
@@ -4381,46 +4382,6 @@
       "resolved_at": "2026-12-08T16:12:54+00:00"
     },
     {
-      "film_id": "navrat do nezname zeme",
-      "title_cz": "Návrat do neznámé země",
-      "title_en": "Return to a Strange Land",
-      "original_title": "Return to a Strange Land",
-      "year": 2026,
-      "synopsis": "Vizuálně působivý portrét věhlasného choreografa Jiřího Kyliána a jeho celoživotní múzy a osudové lásky Sabine Kupferberg je osobním zamyšlením nad lidskou existencí a neúprosným plynutím času. Prostřednictvím poetického a filozofického vyprávění Jiří a Sabine zkoumají svůj hluboký vztah k umění, tanci a jednoho k druhému, přičemž jádrem jejich letité umělecké spolupráce jsou humor a cit i neutuchající schopnost nacházet krásu života v jeho nejkřehčích okamžicích. Ačkoliv Jiří vytvořil v uplynulých dekádách pro Sabine řadu choreografií, v tomto filmu se poprvé v životě, ve svých devětasedmdesáti letech, objevuje po jejím boku jako hlavní protagonista. Snímek zasazený do úchvatné krajiny nizozemského ostrova Terschelling vykresluje vizuální i emocionální paralely mezi cykly přírody a koloběhem lidského života.",
-      "synopsis_language": "cs",
-      "runtime_min": 72,
-      "genres": [
-        "Dokumentární"
-      ],
-      "director": [
-        "Olga Malířová",
-        "Jiří Kylián"
-      ],
-      "screenwriter": [
-        "Olga Malířová"
-      ],
-      "cast": [
-        "Jiří Kylián",
-        "Sabine Kupferberg"
-      ],
-      "production_company": [
-        "Kylián Productions",
-        "Lonely Production",
-        "Heaven's Gate"
-      ],
-      "poster_path": "/o50zyVuCdSVOhR3wXvUaMb402Yx.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/46rdYT08DHEQCf7GIreQLzOKVEM.jpg",
-      "trailer_youtube_key": "",
-      "age_rating": "U",
-      "tmdb_id": 1676385,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=N%C3%A1vrat+do+nezn%C3%A1m%C3%A9+zem%C4%9B+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-11-02T13:04:53+00:00"
-    },
-    {
       "film_id": "neco jako rodina",
       "title_cz": "Něco jako rodina",
       "title_en": "Něco jako rodina",
@@ -4605,31 +4566,6 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-08-05T22:28:25+02:00"
-    },
-    {
-      "film_id": "oko naslepo",
-      "title_cz": "Oko naslepo",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.biooko.net/uploads/images/movies/2021/10/14/f96164bb6d0fd921d281feaa33b128b7.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Oko+naslepo",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Oko naslepo'",
-      "match_score": 0.0
     },
     {
       "film_id": "omylem jsem napsala knihu",
@@ -5058,6 +4994,31 @@
       "resolved_at": "2026-12-05T14:00:57+00:00"
     },
     {
+      "film_id": "papirovy tygr english friendly",
+      "title_cz": "Papírový tygr (English friendly)",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Pap%C3%ADrov%C3%BD+tygr+%28English+friendly%29",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Papírový tygr (English friendly)'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "par parmenu",
       "title_cz": "Pár Pařmenů",
       "title_en": "",
@@ -5407,51 +5368,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "posledni sezona",
-      "title_cz": "Poslední sezóna",
-      "title_en": "The Last Season",
-      "original_title": "Posledná sezóna",
-      "year": 2026,
-      "synopsis": "Alan, chlapec vyrůstající u kolotočů, se snaží najít svou vlastní cestu a odlišit se od rodinných očekávání.",
-      "synopsis_language": "cs",
-      "runtime_min": 83,
-      "genres": [
-        "Drama",
-        "Romantický"
-      ],
-      "director": [
-        "Pavol Hirjak"
-      ],
-      "screenwriter": [
-        "Pavol Hirjak"
-      ],
-      "cast": [
-        "Tadeáš Moravec",
-        "Mária Miklošková",
-        "Tomáš Havlínek",
-        "Broňa Kováčiková",
-        "Marko Igonda",
-        "Michal Soltész",
-        "František Beleš",
-        "Katka Krajčovičová"
-      ],
-      "production_company": [
-        "inframe pictures",
-        "FAMU"
-      ],
-      "poster_path": "/jxwZyhwkq7wpFxAfCxKgBOOOLo7.jpg",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/0226O2SX1.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "9puFrnjDd98",
-      "age_rating": "15+",
-      "tmdb_id": 1448030,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Posledn%C3%AD+sez%C3%B3na+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.05, title 1.00)",
-      "match_score": 1.05,
-      "resolved_at": "2026-12-08T16:12:57+00:00"
-    },
-    {
       "film_id": "pred usvitem",
       "title_cz": "Před úsvitem",
       "title_en": "Before Sunrise",
@@ -5521,56 +5437,6 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99edpremi%C3%A9ra%3A+Angry+Birds+ve+filmu+3",
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Předpremiéra: Angry Birds ve filmu 3'",
-      "match_score": 0.0
-    },
-    {
-      "film_id": "predpremiera avengers doomsday english friendly",
-      "title_cz": "Předpremiéra: Avengers: Doomsday (English friendly)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99edpremi%C3%A9ra%3A+Avengers%3A+Doomsday+%28English+friendly%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Předpremiéra: Avengers: Doomsday (English friendly)'",
-      "match_score": 0.0
-    },
-    {
-      "film_id": "predpremiera duna cast treti",
-      "title_cz": "Předpremiéra: Duna: Část třetí",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99edpremi%C3%A9ra%3A+Duna%3A+%C4%8C%C3%A1st+t%C5%99et%C3%AD",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Předpremiéra: Duna: Část třetí'",
       "match_score": 0.0
     },
     {
@@ -5895,97 +5761,6 @@
       "resolved_at": "2026-11-18T13:40:05+00:00"
     },
     {
-      "film_id": "rodinne svatky",
-      "title_cz": "Rodinné svátky",
-      "title_en": "Family Xmas",
-      "original_title": "Родинне свято",
-      "year": 2026,
-      "synopsis": "Taras Hrynchenko, a lonely elderly war veteran, decides to cut all contacts with his family for reasons unbeknownst to anyone but himself. His eight-year-old son Mirchyk accidentally comes across a pile of unopened letters that the family has been trying to send to Taras for years, yet, as they were never able to trace him, the letters never reached their intended destination. However, after a surprising mishap, the family ultimately ends up together at the Christmas table. However, things aren't as idyllic as it seems, with the many unresolved conflicts and grievances threatening to undermine an idyllic reunion.",
-      "synopsis_language": "en",
-      "runtime_min": 120,
-      "genres": [
-        "Komedie",
-        "Drama"
-      ],
-      "director": [
-        "Denis Tarasov"
-      ],
-      "screenwriter": [
-        "Anna Halytzka"
-      ],
-      "cast": [
-        "Anna Birzul",
-        "Angelina Tekucheva",
-        "Lesia Samaieva",
-        "Nina Naboka",
-        "Andrii Ponomarenko",
-        "Viktor Zhdanov",
-        "Іоланта Богдюн",
-        "Olha Sumska"
-      ],
-      "production_company": [
-        "MO Films"
-      ],
-      "poster_path": "/56PXif3ZPvhngEEWEjp8DIJ7GTH.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": 1741037,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Rodinn%C3%A9+sv%C3%A1tky+2026",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-06T14:10:11+00:00"
-    },
-    {
-      "film_id": "rozum a cit",
-      "title_cz": "Rozum a cit",
-      "title_en": "Sense and Sensibility",
-      "original_title": "Sense and Sensibility",
-      "year": 2026,
-      "synopsis": "Rozum a cit, nesmrtelná klasika podle stejnojmenného románu Jane Austen znovu ožívá na plátnech kin. Vypráví příběh dvou sester, které si k cestě za štěstím vybraly zcela rozdílné průvodce. Jedna hlavu, druhá své srdce.",
-      "synopsis_language": "cs",
-      "runtime_min": 131,
-      "genres": [
-        "Drama",
-        "Romantický"
-      ],
-      "director": [
-        "Georgia Oakley"
-      ],
-      "screenwriter": [
-        "Diana Reid"
-      ],
-      "cast": [
-        "Daisy Edgar-Jones",
-        "Esmé Creed-Miles",
-        "Caitríona Balfe",
-        "George MacKay",
-        "Herbert Nordrum",
-        "Frank Dillane",
-        "Fiona Shaw",
-        "Bodhi Rae Breathnach"
-      ],
-      "production_company": [
-        "Focus Features",
-        "Working Title",
-        "November Pictures",
-        "Kiddo Films"
-      ],
-      "poster_path": "/tFZYaRLR1QwliMA3uoQ7qkyNjNI.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
-      "trailer_youtube_key": "w1x3pN2vtzc",
-      "age_rating": "12+",
-      "tmdb_id": 1503762,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Rozum+a+cit+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.00, title 1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-14T21:58:03+00:00"
-    },
-    {
       "film_id": "santova kouzelna dilna",
       "title_cz": "Santova kouzelná dílna",
       "title_en": "Santa's Workshop",
@@ -6030,31 +5805,6 @@
       "match_reason": "verified against director/runtime (1.05, title 1.00)",
       "match_score": 1.05,
       "resolved_at": "2026-11-03T12:36:55+00:00"
-    },
-    {
-      "film_id": "scandi",
-      "title_cz": "SCANDI | Dance Club",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=SCANDI+%7C+Dance+Club",
-      "resolved": false,
-      "match_reason": "no candidate scored above 0.75",
-      "match_score": 0.545
     },
     {
       "film_id": "sepot lesa",
@@ -6345,6 +6095,49 @@
       "resolved_at": "2026-11-27T14:40:53+00:00"
     },
     {
+      "film_id": "stastni spolu",
+      "title_cz": "Šťastni spolu",
+      "title_en": "Happy Together",
+      "original_title": "春光乍洩",
+      "year": 1997,
+      "synopsis": "Byli dva a kromě nich nebylo nic důležité. Vydali se na dlouhou cestu a najednou není, co bylo, a naopak je, co nikdo nechtěl. A na druhém konci světa, v pronajatém pokoji uprostřed Buenos Aires přemýšlí Lai Yiu-Fai, co tu vlastně chtěl? Film Šťastni spolu znamenal pro Kar-Wai Wonga první skutečný vstup na mezinárodní filmové scény, když za něj na MFF v Cannes 1997 získal Cenu za režii. Příběh homosexuální dvojice, jejíž láskyplný a zdánlivě pevný vztah se rozpadne, aniž by jeden nebo druhý věděli proč, částečně šokoval svou otevřeností a zároveň fascinoval originálním způsobem filmového vyprávění, okázale ignorujícím jakákoliv známá pravidla.",
+      "synopsis_language": "cs",
+      "runtime_min": 96,
+      "genres": [
+        "Drama",
+        "Romantický"
+      ],
+      "director": [
+        "Wong Kar-wai"
+      ],
+      "screenwriter": [
+        "Wong Kar-wai"
+      ],
+      "cast": [
+        "Leslie Cheung Kwok-wing",
+        "Tony Leung Chiu-wai",
+        "Chang Chen",
+        "Gregory Dayton"
+      ],
+      "production_company": [
+        "Block 2 Pictures",
+        "Seowoo Film Company",
+        "Prénom H Co. Ltd.",
+        "Jet Tone Production"
+      ],
+      "poster_path": "/tvoiZP6jtdSd5K8yOkZOtOmsdKA.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/2Xkd3WeAx11cHxb4Lr3wnSNDWcd.jpg",
+      "trailer_youtube_key": "cU_u8xQspQg",
+      "age_rating": "12+",
+      "tmdb_id": 18329,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%A0%C5%A5astni+spolu+1997",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-17T11:27:07+00:00"
+    },
+    {
       "film_id": "strihoruky edward",
       "title_cz": "Střihoruký Edward",
       "title_en": "Edward Scissorhands",
@@ -6486,6 +6279,31 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-12-06T14:10:12+00:00"
+    },
+    {
+      "film_id": "sume zvuk revoluce",
+      "title_cz": "Sumé: Zvuk revoluce",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Sum%C3%A9%3A+Zvuk+revoluce",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Sumé: Zvuk revoluce'",
+      "match_score": 0.0
     },
     {
       "film_id": "sv mikulas a ztraceny dopis",
@@ -7679,48 +7497,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-05T14:01:04+00:00"
-    },
-    {
-      "film_id": "zasej obojky a sklidis psy",
-      "title_cz": "Zasej obojky a sklidíš psy",
-      "title_en": "Sow Leashes and Reap Dogs",
-      "original_title": "Zasej obojky a sklidíš psy",
-      "year": 2026,
-      "synopsis": "WWW Neurobeat is one of the pioneers of Czech rap, yet they never let themselves be bound by its rules. Alice Lacková’s documentary traces the band’s evolution from the 1990s to the present, primarily through interviews, archival footage, and concert recordings. How did an underground phenomenon become a unique artistic project straddling the boundaries of experimental music, poetry, and visual art? And how can the sound of a saw be transformed into music?",
-      "synopsis_language": "en",
-      "runtime_min": 67,
-      "genres": [
-        "Dokumentární",
-        "Hudební"
-      ],
-      "director": [
-        "Alice Lacková"
-      ],
-      "screenwriter": [
-        "Alice Lacková"
-      ],
-      "cast": [
-        "Ondřej Anděra",
-        "Lubomír Typlt",
-        "Milesa Anděra Zrnić",
-        "Monika Načeva"
-      ],
-      "production_company": [
-        "Offside Men",
-        "Česká televize",
-        "Slice of Space"
-      ],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": 1796214,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Zasej+obojky+a+sklid%C3%AD%C5%A1+psy+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-11-26T14:43:31+00:00"
     },
     {
       "film_id": "zasej obojky a sklidis psy english subtitles",
