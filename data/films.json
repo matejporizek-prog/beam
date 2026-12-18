@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:27:07+00:00",
+  "generated_at": "2026-12-18T10:56:41+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -311,6 +311,52 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-08T16:12:43+00:00"
+    },
+    {
+      "film_id": "artificial",
+      "title_cz": "Artificial",
+      "title_en": "Artificial",
+      "original_title": "Artificial",
+      "year": 2026,
+      "synopsis": "V listopadu 2023, na vrcholu celosvětového boomu umělé inteligence, se spoluzakladatel společnosti OpenAI Ilya Sutskever spojil s představenstvem společnosti, aby učinili jedno z přelomových rozhodnutí, která zásadně změnila společnost tak, jak ji známe dnes: odvolání současného generálního ředitele Sama Altmana. Toto kontroverzní rozhodnutí vyvolalo obrovskou vlnu odporu, která nakonec vedla k Altmanovu návratu o pět dní později.",
+      "synopsis_language": "cs",
+      "runtime_min": 140,
+      "genres": [
+        "Drama",
+        "Komedie"
+      ],
+      "director": [
+        "Luca Guadagnino"
+      ],
+      "screenwriter": [
+        "Simon Rich"
+      ],
+      "cast": [
+        "Andrew Garfield",
+        "Yura Borisov",
+        "Jason Schwartzman",
+        "Cooper Koch",
+        "Cooper Hoffman",
+        "Monica Barbaro",
+        "Billie Lourd",
+        "Zosia Mamet"
+      ],
+      "production_company": [
+        "Heyday Films",
+        "Jennifer Fox Productions",
+        "Frenesy Film"
+      ],
+      "poster_path": "/zxsXhi17ItiLakD3mDFgU1C6SFf.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+      "trailer_youtube_key": "ynjk9cg7jZk",
+      "age_rating": "PG-13 (US)",
+      "tmdb_id": 1492198,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Artificial+2026",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.05, title 1.00)",
+      "match_score": 1.05,
+      "resolved_at": "2026-12-18T10:56:37+00:00"
     },
     {
       "film_id": "asterix a obelix kralovstvi nubie",
@@ -673,31 +719,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-11-16T13:20:35+00:00"
-    },
-    {
-      "film_id": "beans and beers",
-      "title_cz": "Beans and Beers",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Beans+and+Beers",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Beans and Beers'",
-      "match_score": 0.0
     },
     {
       "film_id": "beckham primy prenos derniery ze studia dva",
@@ -1376,53 +1397,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-10-06T11:48:07+00:00"
-    },
-    {
-      "film_id": "club kid",
-      "title_cz": "Club Kid",
-      "title_en": "Club Kid",
-      "original_title": "Club Kid",
-      "year": 2026,
-      "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-      "synopsis_language": "en",
-      "runtime_min": 122,
-      "genres": [
-        "Komedie",
-        "Drama"
-      ],
-      "director": [
-        "Jordan Firstman"
-      ],
-      "screenwriter": [
-        "Jordan Firstman"
-      ],
-      "cast": [
-        "Jordan Firstman",
-        "Reggie Absolom",
-        "Cara Delevingne",
-        "Diego Calva",
-        "Kirby Howell-Baptiste",
-        "Colleen Camp",
-        "Vicki Pepperdine",
-        "Nigil Whyte"
-      ],
-      "production_company": [
-        "Topic Studios",
-        "Stay Gold Features",
-        "Rapt Films",
-        "Twin Productions"
-      ],
-      "poster_path": "/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "poster_fallback_url": "https://www.kinolucerna.cz/uploads/images/movies/2026/10/14/d0f17a9f66f3b50fc5821315a4af1218.jpg",
-      "backdrop_path": "/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
-      "trailer_youtube_key": "guKEdb_iRXw",
-      "age_rating": "12+",
-      "tmdb_id": 1585239,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Club+Kid+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.11, title 1.00)",
-      "match_score": 1.115,
-      "resolved_at": "2026-12-03T04:35:42+00:00"
     },
     {
       "film_id": "comedie francaise",
@@ -2150,59 +2124,6 @@
       "resolved_at": "2026-10-29T11:17:53+00:00"
     },
     {
-      "film_id": "electric kiss",
-      "title_cz": "Electric Kiss",
-      "title_en": "La Vénus électrique",
-      "original_title": "La Vénus électrique",
-      "year": 2026,
-      "synopsis": "A painter in 1928 Paris, unable to work since his wife’s death, unknowingly participates in fake spiritualist shows staged by a carnival worker. As he regains his inspiration, she falls in love with the man she is deceiving.",
-      "synopsis_language": "en",
-      "runtime_min": 122,
-      "genres": [
-        "Drama",
-        "Komedie"
-      ],
-      "director": [
-        "Pierre Salvadori"
-      ],
-      "screenwriter": [
-        "Pierre Salvadori",
-        "Benoît Graffin",
-        "Benjamin Charbit"
-      ],
-      "cast": [
-        "Pio Marmaï",
-        "Anaïs Demoustier",
-        "Gilles Lellouche",
-        "Vimala Pons",
-        "Gustave Kervern",
-        "Madeleine Baudot",
-        "Charline Cerri",
-        "Edwin Gillet"
-      ],
-      "production_company": [
-        "Les Films Pelléas",
-        "Versus Production",
-        "France 2 Cinéma",
-        "Pio & Co",
-        "Tovo Films",
-        "RTBF",
-        "Proximus",
-        "BeTV & Orange"
-      ],
-      "poster_path": "/6mGCyYnuGpxGT3Wx4xuRMV20EEi.jpg",
-      "poster_fallback_url": "https://www.kinolucerna.cz/uploads/images/movies/2026/10/03/eeeb142cadac15d59cea1a9749a1b6f3.jpg",
-      "backdrop_path": "/hKV9IrDUAY8jGkvxDgcHyUxjSSW.jpg",
-      "trailer_youtube_key": "UduHymnELtA",
-      "age_rating": "12+",
-      "tmdb_id": 1442669,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Electric+Kiss+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-11-14T11:56:17+00:00"
-    },
-    {
       "film_id": "elon a pokusni kralici",
       "title_cz": "Elon a pokusní králíci",
       "title_en": "Elon Musk Unveiled: The Tesla Experiment",
@@ -2582,6 +2503,57 @@
       "match_reason": "manual override",
       "match_score": 1.0,
       "resolved_at": "2026-12-14T21:58:00+00:00"
+    },
+    {
+      "film_id": "hotel palace",
+      "title_cz": "Hotel Palace",
+      "title_en": "The Palace",
+      "original_title": "The Palace",
+      "year": 2023,
+      "synopsis": "Kdysi dávno byl, a dodnes je... Hotel Palace. Neobyčejný zámek uprostřed zasněženého údolí má gotickou a pohádkovou atmosféru a scházejí se tu bohatí a požitkářští hosté z celého světa. Letos je všechny spojila jedinečná událost: silvestrovský večírek roku 2000. Jejich extravagantní požadavky se snaží plnit houf číšníků, poslíčků, kuchařů a recepčních. S blížícím se úsvitem nového tisíciletí Hansueli, obětavý padesátiletý ředitel luxusního hotelu, s téměř vojenskou přesností dohlíží na personál ještě před příchodem hostů na večírek a ujišťuje je, že to nebude konec světa. Ve vzduchu však visí Y2K a panují obavy i naděje, že úderem půlnoci může dojít k nečekaným výkyvům na účtech velkých finančníků v důsledku zhroucení světových počítačových systémů. Ve skutečnosti je však čeká bitva vedená s extravagancí a výstředností hotelových hostů.",
+      "synopsis_language": "cs",
+      "runtime_min": 100,
+      "genres": [
+        "Komedie"
+      ],
+      "director": [
+        "Roman Polanski"
+      ],
+      "screenwriter": [
+        "Roman Polanski",
+        "Jerzy Skolimowski",
+        "Ewa Piaskowska"
+      ],
+      "cast": [
+        "Oliver Masucci",
+        "Fanny Ardant",
+        "John Cleese",
+        "Bronwyn James",
+        "Joaquim de Almeida",
+        "Luca Barbareschi",
+        "Milan Peschel",
+        "Fortunato Cerlino"
+      ],
+      "production_company": [
+        "Èliseo Entertainment",
+        "RAI Cinema",
+        "CAB Productions",
+        "Lucky Bob",
+        "R.P. Productions",
+        "AgentDouble Productions",
+        "Grupa Moderator"
+      ],
+      "poster_path": "/33MHBIFfboqPISj9L2xii9EeCaJ.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/l41W91PrxtW7qWlH9QSLBuNL2ym.jpg",
+      "trailer_youtube_key": "BqoP0NMK_to",
+      "age_rating": "12+",
+      "tmdb_id": 824016,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Hotel+Palace+2023",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-18T10:56:38+00:00"
     },
     {
       "film_id": "hra o emu",
@@ -3208,6 +3180,31 @@
       "match_score": 0.0
     },
     {
+      "film_id": "kinospunti a kapybary",
+      "title_cz": "Kinošpunti a kapybary",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Kino%C5%A1punti+a+kapybary",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Kinošpunti a kapybary'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "kocici odysea",
       "title_cz": "Kočičí odysea",
       "title_en": "Flow",
@@ -3658,6 +3655,52 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'LiStOVáNí.cz: Blízcí (Veronika González)'",
       "match_score": 0.0
+    },
+    {
+      "film_id": "made in eu",
+      "title_cz": "Made in EU",
+      "title_en": "Made in EU",
+      "original_title": "Made in EU",
+      "year": 2026,
+      "synopsis": "Iva pracuje v oděvní továrně na bulharském venkově a bojuje s přetrvávající, avšak záhadnou nemocí. Když vyjde najevo, že je prvním případem COVIDu ve svém malém městečku, zpráva vyvolá nekonečnou vlnu obviňování – nejprve ze strany majitelů továrny, kteří se snaží svalit vinu na někoho jiného, poté ze strany jejích spolupracovníků, jejího syna a nakonec celé její komunity, a to i přesto, že Iva své městečko už roky neopustila. S tím, jak se s objevem prvních obětí viru stupňuje veřejná démonizace Ivy, stává se z ní rychle společenská vyvrhelka.",
+      "synopsis_language": "cs",
+      "runtime_min": 108,
+      "genres": [
+        "Drama"
+      ],
+      "director": [
+        "Stephan Komandarev"
+      ],
+      "screenwriter": [
+        "Stephan Komandarev",
+        "Simeon Ventsislavov"
+      ],
+      "cast": [
+        "Gergana Pletnyova",
+        "Todor Kotsev",
+        "Ivaylo Hristov",
+        "Gerasim Georgiev",
+        "Anastasia Ingilizova",
+        "Ivan Barnev",
+        "Ovanes Torosian",
+        "Martina Peneva"
+      ],
+      "production_company": [
+        "Argo Film",
+        "42film",
+        "Negativ"
+      ],
+      "poster_path": "/zqOnbbuMkFT4LNhWrulsh8CNnRP.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/g1X7lxHc7ScGt0ycOnYlIvADKbN.jpg",
+      "trailer_youtube_key": "CsQ2cUxP88g",
+      "age_rating": "12+",
+      "tmdb_id": 974236,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Made+in+EU+2026",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-18T10:56:39+00:00"
     },
     {
       "film_id": "mala morska vila",
@@ -4335,53 +4378,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "national theatre live",
-      "title_cz": "National Theatre LIVE | Zlatý kluk",
-      "title_en": "National Theatre Live: Nye",
-      "original_title": "National Theatre Live: Nye",
-      "year": 2024,
-      "synopsis": "Confronted with death, National Health Service founder Aneurin 'Nye' Bevan's deepest memories lead him on a mind-bending journey back through his life; from childhood to mining underground, Parliament and fights with Winston Churchill.",
-      "synopsis_language": "en",
-      "runtime_min": 146,
-      "genres": [
-        "Historický",
-        "Komedie",
-        "Drama"
-      ],
-      "director": [
-        "Rufus Norris"
-      ],
-      "screenwriter": [
-        "Tim Price"
-      ],
-      "cast": [
-        "Michael Sheen",
-        "Sharon Small",
-        "Remy Beasley",
-        "Jon Furlong",
-        "Roger Evans",
-        "Oliver Llewellyn Jenkins",
-        "Rhodri Meilir",
-        "Tony Jayawardena"
-      ],
-      "production_company": [
-        "National Theatre",
-        "Neal Street Productions",
-        "Wales Millennium Centre"
-      ],
-      "poster_path": "/zeDW3r8uUquW24xnNgDjaZNDjzk.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/laMLFWzRABQGhO8WS9aOp8n6VvN.jpg",
-      "trailer_youtube_key": "VEWGqDqgt6Q",
-      "age_rating": "",
-      "tmdb_id": 1237566,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=National+Theatre+LIVE+%7C+Zlat%C3%BD+kluk+2024",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (0.91, title 0.91)",
-      "match_score": 0.913,
-      "resolved_at": "2026-12-08T16:12:54+00:00"
-    },
-    {
       "film_id": "neco jako rodina",
       "title_cz": "Něco jako rodina",
       "title_en": "Něco jako rodina",
@@ -4658,6 +4654,108 @@
       "match_reason": "verified against director/runtime (1.00, title 1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-09T18:41:30+00:00"
+    },
+    {
+      "film_id": "osamely vlk",
+      "title_cz": "Osamělý vlk",
+      "title_en": "Lone wolf",
+      "original_title": "Osamělý vlk",
+      "year": 2026,
+      "synopsis": "Dokudrama Osamělý vlk sleduje život a bojové osudy stíhače RAF Josefa Františka. Režisér Ondřej Veverka představí divákům příběh letce, který se proslavil v řadách 303. polské stíhací perutě RAF během letecké bitvy o Británii. Příběh přiblíží Josefa Františka nejen jako letecké eso s osmnácti sestřely během bitvy o Británii, ale také jako člověka s vnitřními pochybnostmi a výjimečnou odvahou.",
+      "synopsis_language": "cs",
+      "runtime_min": 94,
+      "genres": [
+        "Dokumentární",
+        "Drama",
+        "Historický"
+      ],
+      "director": [
+        "Ondřej Veverka"
+      ],
+      "screenwriter": [
+        "Ondřej Veverka",
+        "Petr Pelech"
+      ],
+      "cast": [
+        "Viktor Zavadil",
+        "Tadeáš Moravec",
+        "Piotr Trojan",
+        "Kryštof Grygar",
+        "Josef Trojan",
+        "Jan Nedbal",
+        "Miroslav Hanuš",
+        "Jan Budař"
+      ],
+      "production_company": [
+        "Rolling media",
+        "Česká televize",
+        "QQ Studio Ostrava",
+        "Magiclab"
+      ],
+      "poster_path": "/8GERLOvaH9SOWvjuDgwFy1yowL1.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/aFZwSLAyRKsEWpKo5eAx7vXc1xH.jpg",
+      "trailer_youtube_key": "cQguQ4c-ZhI",
+      "age_rating": "U",
+      "tmdb_id": 1732663,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Osam%C4%9Bl%C3%BD+vlk+2026",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.05, title 1.00)",
+      "match_score": 1.05,
+      "resolved_at": "2026-12-18T10:56:40+00:00"
+    },
+    {
+      "film_id": "otec matka sestra bratr",
+      "title_cz": "Otec Matka Sestra Bratr",
+      "title_en": "Father Mother Sister Brother",
+      "original_title": "Father Mother Sister Brother",
+      "year": 2025,
+      "synopsis": "Odcizení sourozenci se po letech opět setkávají a jsou nuceni čelit nevyřešeným napětím a přehodnotit své napjaté vztahy s emocionálně vzdálenými rodiči.",
+      "synopsis_language": "cs",
+      "runtime_min": 111,
+      "genres": [
+        "Drama"
+      ],
+      "director": [
+        "Jim Jarmusch"
+      ],
+      "screenwriter": [
+        "Jim Jarmusch"
+      ],
+      "cast": [
+        "Tom Waits",
+        "Adam Driver",
+        "Mayim Bialik",
+        "Charlotte Rampling",
+        "Cate Blanchett",
+        "Vicky Krieps",
+        "Sarah Greene",
+        "Lillah Indya Moore"
+      ],
+      "production_company": [
+        "Badjetlag",
+        "Hail Mary Pictures",
+        "Saint Laurent Productions",
+        "MUBI",
+        "The Apartment Pictures",
+        "Weltkino",
+        "Cinema Inutile",
+        "Fís Éireann/Screen Ireland",
+        "Vague Notion",
+        "CG Cinéma",
+        "Saint Laurent"
+      ],
+      "poster_path": "/5yeAFMOkWVT5OfTsdEG5lOFAIF9.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/n36zycrAqHn2uzx65IeAdnsZcMj.jpg",
+      "trailer_youtube_key": "PA07EmbZ0b0",
+      "age_rating": "12+",
+      "tmdb_id": 1159206,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Otec+Matka+Sestra+Bratr+2025",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.15, title 1.00)",
+      "match_score": 1.15,
+      "resolved_at": "2026-12-18T10:56:40+00:00"
     },
     {
       "film_id": "othello opera",
@@ -5413,6 +5511,31 @@
       "match_reason": "verified against director/runtime (1.00, title 1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-11-12T13:31:44+00:00"
+    },
+    {
+      "film_id": "predpremiera",
+      "title_cz": "PŘEDPREMIÉRA | Bídníci",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%98EDPREMI%C3%89RA+%7C+B%C3%ADdn%C3%ADci",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'PŘEDPREMIÉRA'",
+      "match_score": 0.0
     },
     {
       "film_id": "predpremiera angry birds ve filmu 3",
