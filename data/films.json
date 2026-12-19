@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T10:56:41+00:00",
+  "generated_at": "2026-12-19T10:27:55+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -129,6 +129,31 @@
       "match_reason": "verified against director/runtime (1.05, title 1.00)",
       "match_score": 1.05,
       "resolved_at": "2026-12-07T16:38:38+00:00"
+    },
+    {
+      "film_id": "angry birds ve filmu 3 english friendly",
+      "title_cz": "Angry Birds ve filmu 3 (English friendly)",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Angry+Birds+ve+filmu+3+%28English+friendly%29",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Angry Birds ve filmu 3 (English friendly)'",
+      "match_score": 0.0
     },
     {
       "film_id": "annaismissing",
@@ -3205,6 +3230,49 @@
       "match_score": 0.0
     },
     {
+      "film_id": "kluci to vidi jinak nez holky",
+      "title_cz": "Kluci to vidí jinak než holky",
+      "title_en": "Changes",
+      "original_title": "Kluci to vidí jinak než holky",
+      "year": 2026,
+      "synopsis": "Praha je město sedmi mostů, jež spojují břehy i lidské osudy. Pulzující místo, kde jste obklopeni lidmi, a přesto v něm lze být až bolestně sám. V jeho rytmu se protínají životy sedmi postav – Martina, Kamily, Dana, Romany, Karla, Marka a Emmy. Každý z nich stojí v jiném bodě života, každý nese vlastní představy o štěstí, lásce a naplnění – a postupně zjišťuje, jak daleko se tyto představy rozešly s realitou.",
+      "synopsis_language": "cs",
+      "runtime_min": 107,
+      "genres": [
+        "Komedie",
+        "Drama"
+      ],
+      "director": [
+        "David Ondříček"
+      ],
+      "screenwriter": [
+        "David Ondříček"
+      ],
+      "cast": [
+        "Martha Issová",
+        "Jaroslav Plesl",
+        "Václav Neužil",
+        "Jan Nedbal",
+        "Vojtěch Vodochodský",
+        "Denisa Barešová",
+        "Anna Kameníková"
+      ],
+      "production_company": [
+        "Lucky Man Films"
+      ],
+      "poster_path": "/xhnWc6xf9MrpJJm4De8XylYImHH.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/59OIjA28tKHyBsiVYLk1t7SYUA7.jpg",
+      "trailer_youtube_key": "MMUR9tcVn6U",
+      "age_rating": "12+",
+      "tmdb_id": 1742276,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Kluci+to+vid%C3%AD+jinak+ne%C5%BE+holky+2026",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-19T10:27:49+00:00"
+    },
+    {
       "film_id": "kocici odysea",
       "title_cz": "Kočičí odysea",
       "title_en": "Flow",
@@ -4308,51 +4376,6 @@
       "resolved_at": "2026-12-11T21:42:00+00:00"
     },
     {
-      "film_id": "naporad",
-      "title_cz": "Napořád",
-      "title_en": "Everytime",
-      "original_title": "Everytime",
-      "year": 2026,
-      "synopsis": "Smutek je zvláštní droga. Dostává se pod kůži, přežívá v srdečních komorách, deformuje realitu. Jak se vyrovnat s náhlou smrtí mladé dívky a otázkami, které přetrvávají i rok poté? Dívčina matka, malá sestra a dívčin někdejší přítel truchlí nejprve každý sám, později ale všichni společně vyrážejí na daleké Tenerife, kde se zhmotňují pocity viny, možnost odpuštění i tajuplné výjevy minulosti.",
-      "synopsis_language": "cs",
-      "runtime_min": 123,
-      "genres": [
-        "Drama"
-      ],
-      "director": [
-        "Sandra Wollner"
-      ],
-      "screenwriter": [
-        "Sandra Wollner"
-      ],
-      "cast": [
-        "Birgit Minichmayr",
-        "Lotte Keiling",
-        "Tristán López",
-        "Carla Hüttermann",
-        "Hermann Beyer",
-        "Eva Weißenborn",
-        "Knut Berger",
-        "Lilly Marie Tschörtner"
-      ],
-      "production_company": [
-        "The Barricades",
-        "ZDF",
-        "Panama Film"
-      ],
-      "poster_path": "/obPIoa3nTQ0LZir3l9XE3suHjC0.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/bRkk5HjNLQMWB3LlZdxySSzxVLi.jpg",
-      "trailer_youtube_key": "ujndmhBXFUE",
-      "age_rating": "12+",
-      "tmdb_id": 1655419,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Napo%C5%99%C3%A1d+2026",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-16T15:48:03+00:00"
-    },
-    {
       "film_id": "napric kyrgyzstanem na nejextremnejsim bikepacking zavode sveta",
       "title_cz": "Napříč Kyrgyzstánem na nejextrémnějším bikepacking závodě světa",
       "title_en": "",
@@ -4376,6 +4399,57 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Napříč Kyrgyzstánem na nejextrémnějším bikepacking závodě světa'",
       "match_score": 0.0
+    },
+    {
+      "film_id": "nebe nad berlinem",
+      "title_cz": "Nebe nad Berlínem",
+      "title_en": "Wings of Desire",
+      "original_title": "Der Himmel über Berlin",
+      "year": 1987,
+      "synopsis": "Nebe nad Berlínem je německý dramatický film režiséra Wima Wenderse z roku 1987. Děj filmu se odehrává v Berlíně a vypráví příběh dvou andělů Damiela a Cassiela a cirkusové artistky Marion.",
+      "synopsis_language": "cs",
+      "runtime_min": 127,
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romantický"
+      ],
+      "director": [
+        "Wim Wenders"
+      ],
+      "screenwriter": [
+        "Peter Handke",
+        "Richard Reitinger",
+        "Wim Wenders",
+        "Bernard Eisenschitz"
+      ],
+      "cast": [
+        "Bruno Ganz",
+        "Solveig Dommartin",
+        "Otto Sander",
+        "Curt Bois",
+        "Peter Falk",
+        "Hans Martin Stier",
+        "Elmar Wilms",
+        "Sigurd Rachman"
+      ],
+      "production_company": [
+        "Road Movies",
+        "Argos films",
+        "WDR",
+        "Wim Wenders Stiftung"
+      ],
+      "poster_path": "/xgPuxj2BHLQ4tPyLwsBr1Jk3sBr.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/7TlGXrB4WQ3wbpOCUQnBXseCuOl.jpg",
+      "trailer_youtube_key": "0iAzYofuItM",
+      "age_rating": "U",
+      "tmdb_id": 144,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Nebe+nad+Berl%C3%ADnem+1987",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-19T10:27:49+00:00"
     },
     {
       "film_id": "neco jako rodina",
@@ -4608,54 +4682,6 @@
       "resolved_at": "2026-12-14T21:58:02+00:00"
     },
     {
-      "film_id": "opusteny",
-      "title_cz": "Opuštěný",
-      "title_en": "Forsaken",
-      "original_title": "Forsaken",
-      "year": 2015,
-      "synopsis": "John Henry Clayton se vrací po letech z války domů. Tam zjišťuje, že mu zemřela matka a na světě už má pouze otce, místního reverenda. S tím má ale velmi komplikovaný vztah kvůli jeho pistolnické minulosti. Zbraň pověsí na hřebík a chce začít žít jako obyčejný člověk. Problémy na sebe ale nenechají dlouho čekat, když se jeho otec postaví na stranu farmářů, jejichž pozemky se snaží pod nátlakem získat místní šéf McCurdy. John odolává posměškům i ponížení až do okamžiku, kdy najatí bandité skoro zabijí jeho otce. V ten okamžik se karta obrací a vše spěje k nevyhnutelnému konci.",
-      "synopsis_language": "cs",
-      "runtime_min": 90,
-      "genres": [
-        "Western"
-      ],
-      "director": [
-        "Jon Cassar"
-      ],
-      "screenwriter": [
-        "Brad Mirman"
-      ],
-      "cast": [
-        "Kiefer Sutherland",
-        "Donald Sutherland",
-        "Demi Moore",
-        "Brian Cox",
-        "Siobhan Williams",
-        "Michael Wincott",
-        "Landon Liboiron",
-        "Greg Ellis"
-      ],
-      "production_company": [
-        "Moving Pictures Media",
-        "Minds Eye Entertainment",
-        "Panacea Entertainment",
-        "FilmWest Productions",
-        "Rollercoaster Films",
-        "Vortex Words + Pictures"
-      ],
-      "poster_path": "/fbTpSiqGn6ImqSAyawHlLf7goat.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/eiHNVxEXJIY7nBlcL9zXmtP7qtz.jpg",
-      "trailer_youtube_key": "zO8xbYx6tco",
-      "age_rating": "R (US)",
-      "tmdb_id": 354110,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Opu%C5%A1t%C4%9Bn%C3%BD+2015",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.00, title 1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-09T18:41:30+00:00"
-    },
-    {
       "film_id": "osamely vlk",
       "title_cz": "Osamělý vlk",
       "title_en": "Lone wolf",
@@ -4703,6 +4729,54 @@
       "match_reason": "verified against director/runtime (1.05, title 1.00)",
       "match_score": 1.05,
       "resolved_at": "2026-12-18T10:56:40+00:00"
+    },
+    {
+      "film_id": "osviceni",
+      "title_cz": "Osvícení",
+      "title_en": "The Shining",
+      "original_title": "The Shining",
+      "year": 1980,
+      "synopsis": "Neúspěšný spisovatel Jack Torrance přijme práci správce v luxusním horském hotelu Overlook, který je přes zimu zcela odříznutý od světa. Pro muže je to vítaná příležitost najít klid na práci. Jenže od první chvíle se zdá být něco v nepořádku...",
+      "synopsis_language": "cs",
+      "runtime_min": 144,
+      "genres": [
+        "Horor",
+        "Thriller"
+      ],
+      "director": [
+        "Stanley Kubrick"
+      ],
+      "screenwriter": [
+        "Diane Johnson",
+        "Stanley Kubrick"
+      ],
+      "cast": [
+        "Jack Nicholson",
+        "Shelley Duvall",
+        "Danny Lloyd",
+        "Scatman Crothers",
+        "Barry Nelson",
+        "Philip Stone",
+        "Joe Turkel",
+        "Anne Jackson"
+      ],
+      "production_company": [
+        "Warner Bros. Pictures",
+        "Peregrine",
+        "Hawk Films",
+        "The Producer Circle Co."
+      ],
+      "poster_path": "/9PtPnOJSH6pewElRlJPGqC5Gd3W.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
+      "trailer_youtube_key": "jAE7dNurHR4",
+      "age_rating": "R (US)",
+      "tmdb_id": 694,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Osv%C3%ADcen%C3%AD+1980",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-19T10:27:50+00:00"
     },
     {
       "film_id": "otec matka sestra bratr",
@@ -5200,6 +5274,51 @@
       "resolved_at": "2026-11-10T13:14:51+00:00"
     },
     {
+      "film_id": "pet svestek",
+      "title_cz": "Pět švestek",
+      "title_en": "What a Way To Go",
+      "original_title": "Pět švestek",
+      "year": 2026,
+      "synopsis": "Věra žije sama a už ji v životě zdánlivě nic nečeká. Zasteskne se jí po době, kdy bývala  opravdu šťastná – když jezdila s přáteli na moře. Ze staré party však zbyly jen trosky a není  jisté, zda takové dobrodružství vůbec zvládnou. Přesto zatouží ještě jednou společně vyplout  na otevřené moře vstříc idylickým zátokám a západům slunce. Netuší, že největším  ohrožením jejich výpravy nebude moře, ani staré křivdy, které během cesty vyplují napovrch,  ale vlastní děti, které nemají pro bláznivý výlet starých rodičů pochopení.",
+      "synopsis_language": "cs",
+      "runtime_min": 100,
+      "genres": [
+        "Komedie"
+      ],
+      "director": [
+        "Jan Svěrák"
+      ],
+      "screenwriter": [
+        "Jan Svěrák"
+      ],
+      "cast": [
+        "Lenka Termerová",
+        "Oldřich Kaiser",
+        "Jan Vlasák",
+        "Dana Syslová",
+        "Petr Kostka",
+        "Petra Špalková",
+        "Petr Lněnička",
+        "Judit Pecháček"
+      ],
+      "production_company": [
+        "Biograf Jan Svěrák",
+        "Portobello Pictures",
+        "prima+"
+      ],
+      "poster_path": "/9WzSp58KeedU8NHcAcJkqYNYnuv.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/oPn4zwOQQYGaddNfoUAqdkc7Gvm.jpg",
+      "trailer_youtube_key": "Kmjyl3BhWM0",
+      "age_rating": "U",
+      "tmdb_id": 1678214,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C4%9Bt+%C5%A1vestek+2026",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-19T10:27:50+00:00"
+    },
+    {
       "film_id": "piemule a staroverci",
       "title_cz": "Piemule a Starověrci",
       "title_en": "",
@@ -5300,6 +5419,58 @@
       "resolved_at": "2026-12-08T16:12:56+00:00"
     },
     {
+      "film_id": "poeta",
+      "title_cz": "Poeta",
+      "title_en": "A Poet",
+      "original_title": "Un poeta",
+      "year": 2025,
+      "synopsis": "Oscar je neúspěšný básník a profesionální ztroskotanec. Stále bydlí s matkou a když zrovna necituje sám sebe, potácí se opilý ulicemi Medellínu. Nabídka stát se mentorem mladé studentky mu přináší nečekanou šanci vzít život do vlastních rukou. Pokud to zase nezvorá.",
+      "synopsis_language": "cs",
+      "runtime_min": 123,
+      "genres": [
+        "Komedie",
+        "Drama"
+      ],
+      "director": [
+        "Simón Mesa Soto"
+      ],
+      "screenwriter": [
+        "Simón Mesa Soto"
+      ],
+      "cast": [
+        "Ubeimar Rios",
+        "Rebeca Andrade",
+        "Guillermo Cardona",
+        "Alisson Correa",
+        "Humberto Restrepo",
+        "Margarita Soto",
+        "Hilda Gutíerrez Lodoño",
+        "Emmanuel Garcés Botero"
+      ],
+      "production_company": [
+        "Ocúltimo",
+        "Medio de Contención Producciones",
+        "ma.ja.de. Fiction",
+        "Momento Film",
+        "Film i Väst",
+        "Das kleine Fernsehspiel",
+        "ZDF/Arte",
+        "Dago García Producciones",
+        "Caracol Televisión"
+      ],
+      "poster_path": "/le5ndbfKPLsb4ItYht4SwP6neSX.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/kJQ56bguSWbXAzN7EK1RUekfY0S.jpg",
+      "trailer_youtube_key": "xRyVkKYG3BA",
+      "age_rating": "15+",
+      "tmdb_id": 1465563,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Poeta+2025",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-19T10:27:51+00:00"
+    },
+    {
       "film_id": "pohadky tisice a jedne noci",
       "title_cz": "Pohádky tisíce a jedné noci",
       "title_en": "Tales of 1,001 Nights",
@@ -5336,6 +5507,54 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-08T16:12:56+00:00"
+    },
+    {
+      "film_id": "poklad na stribrnem jezere",
+      "title_cz": "Poklad na Stříbrném jezeře",
+      "title_en": "Treasure of Silver Lake",
+      "original_title": "Der Schatz im Silbersee",
+      "year": 1962,
+      "synopsis": "U Stříbrného jezera, kdesi vysoko v horách, je prý ukryto pohádkové bohatství, které střeží duchové starých Indiánů. Není to ale pouze legenda? Bandité vedení Cornelem Brinkleyem věří, že poklad skutečně existuje. A neštítí se ani vraždy, když se rozhodnou získat plán cesty k němu. Tajná indiánská mapa má však dvě části - tu druhou chtějí bandité násilím získat na Buttlerově farmě. Do cesty se jim postaví rudý náčelník Vinnetou a jeho pokrevní bratr Old Shatterhand. Ďábelskou lstí se však Brinkleyova banda o cestě ke Stříbrnému jezeru přesto dovídá a začíná dramatický souboj s časem: kdo projde dříve územím nepřátelských Utahů a získá legendární poklad?",
+      "synopsis_language": "cs",
+      "runtime_min": 107,
+      "genres": [
+        "Western",
+        "Dobrodružný"
+      ],
+      "director": [
+        "Harald Reinl"
+      ],
+      "screenwriter": [
+        "Harald G. Petersson"
+      ],
+      "cast": [
+        "Lex Barker",
+        "Pierre Brice",
+        "Götz George",
+        "Karin Dor",
+        "Herbert Lom",
+        "Marianne Hoppe",
+        "Ralf Wolter",
+        "Eddi Arent"
+      ],
+      "production_company": [
+        "Jadran film",
+        "Société Nouvelle de Cinématographie",
+        "Rialto Film",
+        "Taurus Film",
+        "Constantin Film"
+      ],
+      "poster_path": "/en9wBCz7fyjctk9QVCHJywRHzZF.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/rNqagxqo0c4FF4no7mlArTKlf24.jpg",
+      "trailer_youtube_key": "2ABAq6xugQs",
+      "age_rating": "",
+      "tmdb_id": 5636,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Poklad+na+St%C5%99%C3%ADbrn%C3%A9m+jeze%C5%99e+1962",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-19T10:27:51+00:00"
     },
     {
       "film_id": "pomoc neviditelnych",
@@ -5563,6 +5782,106 @@
       "match_score": 0.0
     },
     {
+      "film_id": "predpremiera club kid",
+      "title_cz": "Předpremiéra: Club Kid",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99edpremi%C3%A9ra%3A+Club+Kid",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Předpremiéra: Club Kid'",
+      "match_score": 0.0
+    },
+    {
+      "film_id": "predpremiera lajna konecne film",
+      "title_cz": "Předpremiéra: Lajna - konečně film!",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99edpremi%C3%A9ra%3A+Lajna+-+kone%C4%8Dn%C4%9B+film%21",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Předpremiéra: Lajna - konečně film!'",
+      "match_score": 0.0
+    },
+    {
+      "film_id": "predpremiera papirovy tygr english friendly",
+      "title_cz": "Předpremiéra: Papírový tygr (English friendly)",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99edpremi%C3%A9ra%3A+Pap%C3%ADrov%C3%BD+tygr+%28English+friendly%29",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Předpremiéra: Papírový tygr (English friendly)'",
+      "match_score": 0.0
+    },
+    {
+      "film_id": "predpremiera zbabelec english friendly",
+      "title_cz": "Předpremiéra: Zbabělec (English friendly)",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99edpremi%C3%A9ra%3A+Zbab%C4%9Blec+%28English+friendly%29",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Předpremiéra: Zbabělec (English friendly)'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "primetime",
       "title_cz": "Primetime",
       "title_en": "Primetime",
@@ -5658,51 +5977,6 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Připrav své srdce'",
       "match_score": 0.0
-    },
-    {
-      "film_id": "prisaham ze za to nemuzu",
-      "title_cz": "Přísahám, že za to nemůžu",
-      "title_en": "I Swear",
-      "original_title": "I Swear",
-      "year": 2025,
-      "synopsis": "Příběh Johna Davidsona (Robert Aramayo), kterému se v patnácti letech nezvratně změní život po náhlém propuknutí Tourettova syndromu. V roce 1983, kdy bylo toto onemocnění ještě málo známé, se u něho objeví nekontrolovatelné hlasové a tělesné tiky. Cítí se jako vyvrženec a postupně se uchyluje do studu a osamění. Po mnoha letech se to ale začne měnit, když se seznámí s Dottie (Maxine Peake), energickou matkou bývalého spolužáka, která právě zjistila, že má rakovinu v konečném stádiu. Vznikne mezi nimi nečekaný vztah, díky kterému John nachází vnitřní sílu a smysl života. Film byl natočen podle skutečného příběhu.",
-      "synopsis_language": "cs",
-      "runtime_min": 121,
-      "genres": [
-        "Drama",
-        "Historický"
-      ],
-      "director": [
-        "Kirk Jones"
-      ],
-      "screenwriter": [
-        "Kirk Jones"
-      ],
-      "cast": [
-        "Robert Aramayo",
-        "Maxine Peake",
-        "Peter Mullan",
-        "Shirley Henderson",
-        "Scott Ellis Watson",
-        "David Carlyle",
-        "Francesco Piacentini-Smith",
-        "Somerled Campbell"
-      ],
-      "production_company": [
-        "One Story High",
-        "Tempo Productions"
-      ],
-      "poster_path": "/9zqwWz7ngPcQ0TkxRgzQ9ibOun3.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/4mKczHAW4XPDXGk7V5k7Ui3dgUk.jpg",
-      "trailer_youtube_key": "10ynpduiRpM",
-      "age_rating": "12+",
-      "tmdb_id": 1317149,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99%C3%ADsah%C3%A1m%2C+%C5%BEe+za+to+nem%C5%AF%C5%BEu+2025",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-12-16T00:55:15+00:00"
     },
     {
       "film_id": "pro deti",
@@ -5837,51 +6111,6 @@
       "match_reason": "verified against director/runtime (1.00, title 1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-08-06T07:39:56+00:00"
-    },
-    {
-      "film_id": "robert richardson bily dabel",
-      "title_cz": "Robert Richardson: Bílý ďábel",
-      "title_en": "Robert Richardson: The White Devil",
-      "original_title": "Robert Richardson: The White Devil",
-      "year": 2026,
-      "synopsis": "What started as a student exercise and master’s degree project soon evolved into a creative partnership and personal friendship between Jana Hojdová, a former cinematography student at Prague’s FAMU, and distinguished cinematographer Robert Richardson.",
-      "synopsis_language": "en",
-      "runtime_min": 105,
-      "genres": [
-        "Dokumentární"
-      ],
-      "director": [
-        "Jana Hojdová"
-      ],
-      "screenwriter": [],
-      "cast": [
-        "Jana Hojdová",
-        "Robert Richardson",
-        "Robert Downey Jr.",
-        "Woody Harrelson",
-        "Kate Hudson",
-        "Martin Scorsese",
-        "Andy Serkis",
-        "Oliver Stone"
-      ],
-      "production_company": [
-        "Barletta",
-        "Bridge Films",
-        "HN Film",
-        "CameRRaman",
-        "PPF Foundation"
-      ],
-      "poster_path": "/lZrCSXgyQ0hojglvleQxJFOT801.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/eKukYhhGU93rNsVflMiCcv2cm59.jpg",
-      "trailer_youtube_key": "Y03xvJ4SYQg",
-      "age_rating": "12+",
-      "tmdb_id": 1706746,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Robert+Richardson%3A+B%C3%ADl%C3%BD+%C4%8F%C3%A1bel+2026",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-18T13:40:05+00:00"
     },
     {
       "film_id": "santova kouzelna dilna",
@@ -6121,6 +6350,53 @@
       "match_reason": "verified against director/runtime (1.00, title 1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-11-12T13:31:46+00:00"
+    },
+    {
+      "film_id": "smrtonosna past 2",
+      "title_cz": "Smrtonosná past 2",
+      "title_en": "Die Hard 2",
+      "original_title": "Die Hard 2",
+      "year": 1990,
+      "synopsis": "Přesně rok po dramatické misi v Los Angeles plánuje John McClane klidné vánoční svátky. Na Štědrý den jede na newyorské letiště vyzvednout manželku Holly, jež má přiletět z Los Angeles, ale letiště padne do rukou po zuby ozbrojených a perfektně vycvičených teroristů. A když jde o život jeho rodině i stovkám ostatních pasažérů, kteří se stali rukojmími, musí John znovu sáhnout po zbrani.",
+      "synopsis_language": "cs",
+      "runtime_min": 124,
+      "genres": [
+        "Akční",
+        "Thriller"
+      ],
+      "director": [
+        "Renny Harlin"
+      ],
+      "screenwriter": [
+        "Doug Richardson",
+        "Steven E. de Souza"
+      ],
+      "cast": [
+        "Bruce Willis",
+        "Bonnie Bedelia",
+        "William Sadler",
+        "John Amos",
+        "Franco Nero",
+        "William Atherton",
+        "Dennis Franz",
+        "Art Evans"
+      ],
+      "production_company": [
+        "Gordon Company",
+        "Silver Pictures",
+        "20th Century Fox"
+      ],
+      "poster_path": "/yYj95RxIMCsHHJAHBWmq3zDKqsz.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/cDtefl7KGnKrDziEUXetMnztvqr.jpg",
+      "trailer_youtube_key": "IoZCfS5290M",
+      "age_rating": "R (US)",
+      "tmdb_id": 1573,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Smrtonosn%C3%A1+past+2+1990",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-19T10:27:53+00:00"
     },
     {
       "film_id": "sny",
@@ -6774,59 +7050,6 @@
       "resolved_at": "2026-12-14T21:58:05+00:00"
     },
     {
-      "film_id": "tri musketyri d artagnan",
-      "title_cz": "Tři mušketýři: D'Artagnan",
-      "title_en": "The Three Musketeers: D'Artagnan",
-      "original_title": "Les Trois Mousquetaires : D'Artagnan",
-      "year": 2023,
-      "synopsis": "V království rozděleném náboženskými válkami a pod hrozbou britské invaze, hrstka mužů a žen zkříží meče a spojí svůj osud s osudem Francie… Temperamentní mladý gaskoněc d‘Artagnan, neohrožení a věrní královští mušketýři Athos, Porthos a Aramis, křehká Constance, ďábelsky prohnaný kardinál z Richelieu či krásná a tajemná Milady de Winter jsou hlavními protagonisty nesmrtelného vyprávění o odvaze, lásce a cti.",
-      "synopsis_language": "cs",
-      "runtime_min": 121,
-      "genres": [
-        "Dobrodružný",
-        "Akční",
-        "Drama",
-        "Historický"
-      ],
-      "director": [
-        "Martin Bourboulon"
-      ],
-      "screenwriter": [
-        "Alexandre de La Patellière",
-        "Matthieu Delaporte"
-      ],
-      "cast": [
-        "François Civil",
-        "Vincent Cassel",
-        "Romain Duris",
-        "Pio Marmaï",
-        "Eva Green",
-        "Louis Garrel",
-        "Vicky Krieps",
-        "Lyna Khoudri"
-      ],
-      "production_company": [
-        "Pathé",
-        "Chapter 2",
-        "M6 Films",
-        "Constantin Film",
-        "ZDF",
-        "uMedia",
-        "DeAPlaneta"
-      ],
-      "poster_path": "/bbuJiJeqN1r2kJQy4DQANs0OLY2.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/lx89oBeJIastndjbQxznnfSYpmR.jpg",
-      "trailer_youtube_key": "_aIcE72a8W4",
-      "age_rating": "12+",
-      "tmdb_id": 796185,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=T%C5%99i+mu%C5%A1ket%C3%BD%C5%99i%3A+D%27Artagnan+2023",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-01T23:27:35+00:00"
-    },
-    {
       "film_id": "tri orisky pro popelku restaurovana verze",
       "title_cz": "Tři oříšky pro Popelku /restaurovaná verze/",
       "title_en": "",
@@ -7059,6 +7282,31 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-09-12T09:02:31+00:00"
+    },
+    {
+      "film_id": "vagabundi na cestach",
+      "title_cz": "Vagabundi na Cestách | Pěšky přes půl planety: z Bali do Česka",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Vagabundi+na+Cest%C3%A1ch+%7C+P%C4%9B%C5%A1ky+p%C5%99es+p%C5%AFl+planety%3A+z+Bali+do+%C4%8Ceska",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Vagabundi na Cestách'",
+      "match_score": 0.0
     },
     {
       "film_id": "velrybi pisen",
@@ -7507,51 +7755,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "wirbel",
-      "title_cz": "Wirbel",
-      "title_en": "Wirbel",
-      "original_title": "Wirbel",
-      "year": 2026,
-      "synopsis": "Martin nečekaně zdědí zchátralý dům na samotě. Přestože se chce problematického dědictví původně vzdát, plány mu naruší podivné setkání s tajemnou Agnes. S pomocí staré mapy odhaluje, že jeho dům je součástí zapomenuté krajinné kompozice, budované po celá staletí. Když se po sérii otřesů ztrácí voda ze studní, pole přestávají rodit a prastaré nebezpečí skryté v půdě ožívá, Martin pochopí, že Agnes je s touto zemí osudově spojena a hrozí její smrtelné nebezpečí. Aby zachránil ji, zem i sám sebe, musí obnovit ztracenou paměť tohoto tajemného místa.",
-      "synopsis_language": "cs",
-      "runtime_min": 96,
-      "genres": [
-        "Drama",
-        "Mysteriózní"
-      ],
-      "director": [
-        "Tomáš Hubáček"
-      ],
-      "screenwriter": [
-        "Tomáš Hubáček"
-      ],
-      "cast": [
-        "David Švehlík",
-        "Judit Pecháček",
-        "Milan Mikulčík",
-        "Martin Finger",
-        "Alexej Pyško",
-        "Markéta Coufalová",
-        "Marie Švestková",
-        "Philipp Schenker"
-      ],
-      "production_company": [
-        "Mimesis Film",
-        "Sentimentalfilm"
-      ],
-      "poster_path": "/3VltYvrz1CSnXtGpclHRDQkDtE6.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/jMFjSBrOtOHGn1czCKpLBDQlzwE.jpg",
-      "trailer_youtube_key": "dGzmkdhJxyc",
-      "age_rating": "U",
-      "tmdb_id": 1734866,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Wirbel+2026",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-07T16:38:49+00:00"
-    },
-    {
       "film_id": "wirbel english subtitles",
       "title_cz": "Wirbel (English subtitles)",
       "title_en": "",
@@ -7647,6 +7850,50 @@
       "match_score": 0.0
     },
     {
+      "film_id": "zeme odkud prichazim",
+      "title_cz": "Země, odkud přicházím",
+      "title_en": "The Country I Come From",
+      "original_title": "Le pays d'où je viens",
+      "year": 1956,
+      "synopsis": "Francouzský barevný film vynikajícího režiséra Marcela Carného, který zde vytvořil poetický vánoční příběh v němž se realita všedního života prolíná s motivy téměř pohádkovými. Mladý příslušník šlechtického rodu Percevalů je nespokojen s prostředím a životem k němuž ho jeho původ zavazuje. Pronásledován pochopy strýce Ludvíka, se dostane na svém útěku právě na Štědrý večer do městečka Saint Parfait. Ke svému úžasu zjistí, že je dokonalým dvojníkem místního hudebníka Juliena Barera, který miluje krásnou číšnici Marinettu, ale je příliš nesmělý a neodvažuje se jí vyznat lásku. Perceval se rozhodne zasáhnout. Jako Barerův dvojník vyvolá v městečku mnohé zmatky, ale nakonec se mu podaří zajistit štěstí mladého párku. Poté stejně tajemně, jako se zjevil, opět zmizí, zanechávaje po sobě nejistotu, byl-li skutečností nebo pouhým přeludem Štědrovečerní fantasie.",
+      "synopsis_language": "cs",
+      "runtime_min": 94,
+      "genres": [
+        "Fantasy",
+        "Komedie"
+      ],
+      "director": [
+        "Marcel Carné"
+      ],
+      "screenwriter": [
+        "Jacques Emmanuel",
+        "Marcel Achard",
+        "Marcel Carné"
+      ],
+      "cast": [
+        "Gilbert Bécaud",
+        "Françoise Arnoul",
+        "Jean Toulout",
+        "Claude Brasseur",
+        "André Gabriello",
+        "Marcel Bozzuffi",
+        "Jacques Dhéry",
+        "Camille Guérini"
+      ],
+      "production_company": [],
+      "poster_path": "/avEtC8uqIMQGUZYStsJ6c4RiJVp.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/aad0vbfiAcN6xt10x8RNi4QR7ot.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 147402,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Zem%C4%9B%2C+odkud+p%C5%99ich%C3%A1z%C3%ADm+1956",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-19T10:27:54+00:00"
+    },
+    {
       "film_id": "zeny v lihu",
       "title_cz": "Ženy v lihu",
       "title_en": "Ženy v lihu",
@@ -7736,6 +7983,53 @@
       "resolved_at": "2026-12-12T20:24:05+00:00"
     },
     {
+      "film_id": "zivot je krasny 1946",
+      "title_cz": "Život je krásný (1946)",
+      "title_en": "It's a Wonderful Life",
+      "original_title": "It's a Wonderful Life",
+      "year": 1946,
+      "synopsis": "Na počátku příběhu slyšíme modlitby za muže jménem George Bailey (James Stewart), který chce v předvečer Štědrého dne z vlastní vůle ukončit život. Protože se za něj modlí mnoho lidí, nebeské síly je vyslyší a chystají se na Zem vyslat svého zástupce Clarence, který se, aby mohl pomoci, musí seznámit s celým Georgeovým životem. Společně s ním divák sleduje nejdůležitější okamžiky v životě dobráckého chlapce/muže, jehož dospělý život nenaplňovalo téměř nic jiného, než pomáhání svým blízkým a obyvatelům malého městečka Bedford Falls. Hlavní zápornou postavou je potom zahořklý, pouze po majetku toužící podnikatel Henry F. Potter (Lionel Barrymore). Georgeovu životní lásku Mary Hatch výborně ztvárnila krásná Donna Reed. Život je krásný je odpovědí režiséra Franka Capry na noirové snímky ze čtyřicátých let. Ve své (poválečné) době nebyl film přijat příliš dobře, americkou vánoční klasikou se stal až v průběhu let. Nutno říct, že zcela zaslouženě.",
+      "synopsis_language": "cs",
+      "runtime_min": 130,
+      "genres": [
+        "Drama",
+        "Rodinný",
+        "Fantasy"
+      ],
+      "director": [
+        "Frank Capra"
+      ],
+      "screenwriter": [
+        "Frances Goodrich",
+        "Frank Capra",
+        "Albert Hackett"
+      ],
+      "cast": [
+        "James Stewart",
+        "Donna Reed",
+        "Lionel Barrymore",
+        "Thomas Mitchell",
+        "Henry Travers",
+        "Beulah Bondi",
+        "Frank Faylen",
+        "Ward Bond"
+      ],
+      "production_company": [
+        "Liberty Films"
+      ],
+      "poster_path": "/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+      "trailer_youtube_key": "iLR3gZrU2Xo",
+      "age_rating": "PG (US)",
+      "tmdb_id": 1585,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%BDivot+je+kr%C3%A1sn%C3%BD+%281946%29+1946",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.00, title 1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-19T10:27:55+00:00"
+    },
+    {
       "film_id": "zivot k sezrani",
       "title_cz": "Život k sežrání",
       "title_en": "Living Large",
@@ -7784,6 +8078,62 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-14T21:58:07+00:00"
+    },
+    {
+      "film_id": "ztratili jsme stalina",
+      "title_cz": "Ztratili jsme stalina",
+      "title_en": "The Death of Stalin",
+      "original_title": "The Death of Stalin",
+      "year": 2017,
+      "synopsis": "5. března 1953 umírá muž. Tím mužem je Josef Stalin. Po jeho skonu vypuká v řadách jeho nejbližších naprostý zmatek a panika. Na to, co nastane po skonu velkého vůdce, se dosud báli jen pomyslet. Vždyť Lenin byl, je a bude vždy živý. Proč by nemohl i Stalin? Během jeho života se soustředili především na to, jak jej přežít. A teď se začnou naplno projevovat absurdní a pokřivené charaktery všech těchto Stalinových pohrobků. Začíná boj o veškerou moc nad komunistickou říší, která do této chvíle patřila jen a pouze brutálnímu diktátorovi. O nejvyšší post nebo aspoň o bezpečné místečko pod ním se perou ti, kteří se za dobu Stalinovy krutovlády dokázali zbavit jakéhokoli vlastního názoru. Stále se ujišťují, co by tomu nebo tamtomu řekl Stalin, a co by se jim za to asi tak mohlo stát. Povýšení? Gulag? Provaz? Koho se mají bát teď? Jedni kují pikle proti druhým a do toho společně organizují okázalý diktátorův pohřeb.",
+      "synopsis_language": "cs",
+      "runtime_min": 107,
+      "genres": [
+        "Komedie",
+        "Drama",
+        "Historický"
+      ],
+      "director": [
+        "Armando Iannucci"
+      ],
+      "screenwriter": [
+        "Fabien Nury",
+        "David Schneider",
+        "Armando Iannucci",
+        "Ian Martin"
+      ],
+      "cast": [
+        "Steve Buscemi",
+        "Simon Russell Beale",
+        "Jeffrey Tambor",
+        "Jason Isaacs",
+        "Michael Palin",
+        "Rupert Friend",
+        "Andrea Riseborough",
+        "Dermot Crowley"
+      ],
+      "production_company": [
+        "Gaumont",
+        "Quad Productions",
+        "Main Journey",
+        "France 3 Cinéma",
+        "La Compagnie Cinématographique",
+        "Panache Productions",
+        "AFPI",
+        "Title Media",
+        "Free Range Films"
+      ],
+      "poster_path": "/uJz35nTuL4QrXycKYd6ikxWVRJg.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/x2FqFdUxRekbNdow3vZdtDqL96z.jpg",
+      "trailer_youtube_key": "LiJ-0cjMD60",
+      "age_rating": "12+",
+      "tmdb_id": 402897,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Ztratili+jsme+stalina+2017",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-19T10:27:55+00:00"
     },
     {
       "film_id": "zviratka a vanoce",
