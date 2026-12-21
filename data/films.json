@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T10:34:37+00:00",
+  "generated_at": "2026-12-21T12:34:45+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -384,6 +384,31 @@
       "resolved_at": "2026-12-18T10:56:37+00:00"
     },
     {
+      "film_id": "artificial titulky tady vary",
+      "title_cz": "Artificial TITULKY TADY VARY",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Artificial+TITULKY+TADY+VARY",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Artificial TITULKY TADY VARY'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "asterix a obelix kralovstvi nubie",
       "title_cz": "Asterix a Obelix: Království Núbie",
       "title_en": "Asterix: The Kingdom of Nubia",
@@ -429,31 +454,6 @@
       "match_reason": "verified against director/runtime (1.05, title 1.00)",
       "match_score": 1.05,
       "resolved_at": "2026-11-18T13:39:55+00:00"
-    },
-    {
-      "film_id": "asterix a obelix kralovstvi nubie cesky dabing",
-      "title_cz": "Asterix a Obelix: Království Núbie (český dabing)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Asterix+a+Obelix%3A+Kr%C3%A1lovstv%C3%AD+N%C3%BAbie+%28%C4%8Desk%C3%BD+dabing%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Asterix a Obelix: Království Núbie (český dabing)'",
-      "match_score": 0.0
     },
     {
       "film_id": "avengers doomsday",
@@ -842,53 +842,6 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Behemot! (English friendly)'",
       "match_score": 0.0
-    },
-    {
-      "film_id": "bile vanoce",
-      "title_cz": "Bílé Vánoce",
-      "title_en": "White Christmas",
-      "original_title": "White Christmas",
-      "year": 1954,
-      "synopsis": "Dvojice úspěšných tenečníků a zpěváků se romanticky zaplete s dvěmi sestrami - zpěvačkami. A tak se stane, že skončí ve vánočním Vermontnu, který je bez sněhu a vytahují z bryndy svého velitele.",
-      "synopsis_language": "cs",
-      "runtime_min": 115,
-      "genres": [
-        "Komedie",
-        "Hudební",
-        "Romantický"
-      ],
-      "director": [
-        "Michael Curtiz"
-      ],
-      "screenwriter": [
-        "Norman Krasna",
-        "Melvin Frank",
-        "Norman Panama"
-      ],
-      "cast": [
-        "Bing Crosby",
-        "Danny Kaye",
-        "Rosemary Clooney",
-        "Vera-Ellen",
-        "Dean Jagger",
-        "Mary Wickes",
-        "John Brascia",
-        "Anne Whitfield"
-      ],
-      "production_company": [
-        "Paramount Pictures"
-      ],
-      "poster_path": "/A5kBQsHKbIptxJyELEpHQJROCRj.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/uChOlEWqFwxwJ3eZP9eQj2yqczd.jpg",
-      "trailer_youtube_key": "3n3-UtakD3I",
-      "age_rating": "NR (US)",
-      "tmdb_id": 13368,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=B%C3%ADl%C3%A9+V%C3%A1noce+1954",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-12-12T20:24:04+00:00"
     },
     {
       "film_id": "blade runner 2049",
@@ -2060,6 +2013,31 @@
       "resolved_at": "2026-09-09T09:26:09+00:00"
     },
     {
+      "film_id": "duna cast treti english friendly",
+      "title_cz": "Duna: Část třetí (English friendly)",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Duna%3A+%C4%8C%C3%A1st+t%C5%99et%C3%AD+%28English+friendly%29",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Duna: Část třetí (English friendly)'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "dve deci tuse",
       "title_cz": "Dvě deci tuše",
       "title_en": "A Pint of Ink",
@@ -3022,6 +3000,31 @@
       "resolved_at": "2026-12-08T16:12:50+00:00"
     },
     {
+      "film_id": "josephine titulky tady vary",
+      "title_cz": "Josephine TITULKY TADY VARY",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Josephine+TITULKY+TADY+VARY",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Josephine TITULKY TADY VARY'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "jumanji velky utek",
       "title_cz": "Jumanji: Velký útěk",
       "title_en": "Jumanji: Open World",
@@ -3867,53 +3870,6 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Malupien, Olšový Spas'",
       "match_score": 0.0
-    },
-    {
-      "film_id": "mama a tata jsou bozi",
-      "title_cz": "Máma a táta jsou boží",
-      "title_en": "Mom and Dad are Gods",
-      "original_title": "Máma a Táta jsou Boží",
-      "year": 2026,
-      "synopsis": "Ve střetu vzdálených staletí a kultur se dvě děti ze 7. století probudí uvnitř mystické jeskyně z tisíciletého spánku do chaotického 21. století. Spolu s nimi povstanou i dva pradávní slovanští bohové, kteří se vtělí do rodičů Petra a Simony, sourozenců z 21. století, což vede k nespočtu zábavných dobrodružství, při nichž se čtveřice dětí spojí a překlene most mezi starými a novými časy, kulturami i zvyky, aby zachránily duše rodičů, kteří jsou momentálně nesnesitelně Boží.",
-      "synopsis_language": "cs",
-      "runtime_min": 105,
-      "genres": [
-        "Dobrodružný",
-        "Rodinný",
-        "Komedie"
-      ],
-      "director": [
-        "Adam Hobzik",
-        "Jan Chramosta"
-      ],
-      "screenwriter": [
-        "Adam Hobzik",
-        "Jan Chramosta"
-      ],
-      "cast": [
-        "Vica Kerekes",
-        "Petr Lněnička",
-        "Jakub Jenčík",
-        "Anna Dvořáková",
-        "Anna Vyčítalová",
-        "Jiří Chadraba",
-        "Jiří Lábus",
-        "Klára Issová"
-      ],
-      "production_company": [
-        "Bontonfilm"
-      ],
-      "poster_path": "/os0xqQHeq4pZm2xdnbJX8wMFK7P.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/5ef2jAEw7TiWkOM7ARfCjVUueVL.jpg",
-      "trailer_youtube_key": "chWy3RWISZw",
-      "age_rating": "U",
-      "tmdb_id": 1483625,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=M%C3%A1ma+a+t%C3%A1ta+jsou+bo%C5%BE%C3%AD+2026",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-10T13:14:46+00:00"
     },
     {
       "film_id": "mama medvedice",
@@ -5066,31 +5022,6 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-12-05T14:00:56+00:00"
-    },
-    {
-      "film_id": "pan tau nadeluje",
-      "title_cz": "Pan Tau naděluje",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Pan+Tau+nad%C4%9Bluje",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Pan Tau naděluje'",
-      "match_score": 0.0
     },
     {
       "film_id": "papaja",
@@ -6474,52 +6405,6 @@
       "resolved_at": "2026-12-19T10:27:53+00:00"
     },
     {
-      "film_id": "sny",
-      "title_cz": "Sny",
-      "title_en": "Dreams",
-      "original_title": "Drømmer",
-      "year": 2024,
-      "synopsis": "Sedmnáctiletá Johanna prožívá svou první lásku – křehkou, platonickou a o to silnější. Intenzivní pocity, tápání a nejistotu svěřuje svému deníku. Když se však její zápisky dostanou do rukou matky a babičky, tři generace žen jsou nuceny čelit vlastním touhám i omezením, které jim diktuje společnost.",
-      "synopsis_language": "cs",
-      "runtime_min": 110,
-      "genres": [
-        "Romantický",
-        "Drama"
-      ],
-      "director": [
-        "Dag Johan Haugerud"
-      ],
-      "screenwriter": [
-        "Dag Johan Haugerud"
-      ],
-      "cast": [
-        "Ella Øverbye",
-        "Selome Emnetu",
-        "Anne Marit Jacobsen",
-        "Ane Dahl Torp",
-        "Andrine Sæther",
-        "Silje Breivik",
-        "Lars Jacob Holm",
-        "Valdemar Dørmænen Irgens"
-      ],
-      "production_company": [
-        "Motlys",
-        "Oslo Filmfond",
-        "Viaplay Group"
-      ],
-      "poster_path": "/6oGL2NkEjGLlAhTNlANFLmx83VK.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/gjUk32ohE9A05Y4NK9bbkCkAgMB.jpg",
-      "trailer_youtube_key": "ijqwWwGdHZY",
-      "age_rating": "12+",
-      "tmdb_id": 1228682,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Sny+2024",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-10T20:34:10+00:00"
-    },
-    {
       "film_id": "spider man zbrusu zbrusu novy den",
       "title_cz": "Spider-Man: (Zbrusu) Zbrusu nový den",
       "title_en": "Spider-Man: Brand New Day",
@@ -7803,51 +7688,6 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Wirbel (English subtitles)'",
       "match_score": 0.0
-    },
-    {
-      "film_id": "zanik ceskoslovenska v parlamentu",
-      "title_cz": "Zánik Československa v parlamentu",
-      "title_en": "Zánik Československa v parlamentu",
-      "original_title": "Zánik Československa v parlamentu",
-      "year": 2024,
-      "synopsis": "Film o tom, co se dálo v proslulé budově mezi muzeem a divadlem začátkem devadesátých let. Rozhodnout o zániku státu, byť je jeho konec neodvratný, není snadné. Zvláště, když na začátku všichni vyhlásí zásadní a protichůdné postoje. Film zachycuje parlamentní komunitu postavenou před neobvyklý úkol, zachycuje nejistotu křehkých vztahů, pokusy o domluvu i nekomunikaci a podezřívání, taktizování, práci i teatrální výstupy. To vše nejen jednací síni, ale především v kuloárech. Přesto, že poslanci projevovali různě velkou ochotu nechat nahlédnout štáb „pod pokličku“, film se snaží jít za kulisu projevů a ukázat aspoň trochu, jak se dělá politika. Během třech měsíců, kdy filmaři Federální shromáždění navštěvovali, se jednání o zániku proměnilo v drama plné nejistoty a napětí. Podobně film graduje s každou novou schůzí až k pohřební hostině za federaci na závěr.",
-      "synopsis_language": "cs",
-      "runtime_min": 75,
-      "genres": [
-        "Dokumentární"
-      ],
-      "director": [
-        "Pavel Koutecký"
-      ],
-      "screenwriter": [
-        "Pavel Koutecký"
-      ],
-      "cast": [
-        "Peter Švec",
-        "Martin Borovička",
-        "Jaroslav Verner",
-        "Štefan Paulov",
-        "Pavel Dostál",
-        "Václav Benda",
-        "Michaela Jílková",
-        "Michal Kováč"
-      ],
-      "production_company": [
-        "Krátký film Praha",
-        "Studio 61",
-        "Film & Sociologie"
-      ],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": 1242700,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Z%C3%A1nik+%C4%8Ceskoslovenska+v+parlamentu+2024",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-05T14:01:04+00:00"
     },
     {
       "film_id": "zeme odkud prichazim",
