@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:34:45+00:00",
+  "generated_at": "2026-12-22T12:26:14+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -75,6 +75,55 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-05T14:00:49+00:00"
+    },
+    {
+      "film_id": "amelie z montmartru",
+      "title_cz": "Amélie z Montmartru",
+      "title_en": "Amélie",
+      "original_title": "Le Fabuleux Destin d'Amélie Poulain",
+      "year": 2001,
+      "synopsis": "Amélie žije v pařížské čtvrti Montmartre, která je světem sama pro sebe. Je číšnicí v místním bistru, nakupuje u místního zelináře, zdraví sousedy jako na malém městě. V jejím životě se nikdy neudálo nic zvláštního, až na matčinu kuriózní smrt, nad níž Améliin tatínek stále truchlí. Amélie by asi zůstala smířená se svým osamělým údělem, kdyby jednoho dne neobjevila ve svém bytě ukrytý poklad v podobě staré krabice s památkami na dětství někdejšího nájemníka. Nejenže se Amélie rozhodne po letech doručit krabici jejímu majiteli, ale dospěje současně k poznání, že může pomáhat zlepšit a napravovat okolní svět. Když pak jednoho dne objeví člověka sbírajícího u nádražních fotoautomatů zahozené podobenky cizích lidí, Amélie se zamiluje. Trvá to ale ještě nějaký čas, než se seznámí s Ninem a než mu dovolí rozšifrovat její tajemné zprávy.",
+      "synopsis_language": "cs",
+      "runtime_min": 117,
+      "genres": [
+        "Komedie",
+        "Romantický"
+      ],
+      "director": [
+        "Jean-Pierre Jeunet"
+      ],
+      "screenwriter": [
+        "Guillaume Laurant",
+        "Jean-Pierre Jeunet"
+      ],
+      "cast": [
+        "Audrey Tautou",
+        "Mathieu Kassovitz",
+        "Rufus",
+        "Serge Merlin",
+        "Jamel Debbouze",
+        "Clotilde Mollet",
+        "Claire Maurier",
+        "Isabelle Nanty"
+      ],
+      "production_company": [
+        "Victoires Productions",
+        "Tapioca Films",
+        "France 3 Cinéma",
+        "MMC Independent",
+        "UGC"
+      ],
+      "poster_path": "/taIfqSxEdYiIWX7niu3CgeMgjAE.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+      "trailer_youtube_key": "h6nASqVczdc",
+      "age_rating": "U",
+      "tmdb_id": 194,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Am%C3%A9lie+z+Montmartru+2001",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-22T12:26:08+00:00"
     },
     {
       "film_id": "angry birds ve filmu 3",
@@ -2736,6 +2785,31 @@
       "match_score": 0.0
     },
     {
+      "film_id": "iron boy titulky tady vary",
+      "title_cz": "Iron Boy TITULKY TADY VARY",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Iron+Boy+TITULKY+TADY+VARY",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Iron Boy TITULKY TADY VARY'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "ivetka a hora",
       "title_cz": "Ivetka a hora",
       "title_en": "Ivetka a hora",
@@ -2852,59 +2926,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-11-14T11:56:20+00:00"
-    },
-    {
-      "film_id": "jagna",
-      "title_cz": "Jagna",
-      "title_en": "The Peasants",
-      "original_title": "Chłopi",
-      "year": 2023,
-      "synopsis": "Po celosvětovém úspěchu filmu S láskou Vincent se tentokrát dvojice režisérů DK Welchman a Hugh Welchman zaměřila na jedno z nejvýznamnějších děl polské literatury „Sedláci“. Román, za nějž jeho autor W. S. Reymont získal Nobelovu cenu. Ústřední postavou příběhu je krásná Jagna, nemajetná dívka, do které se zamiluje starý a bohatý sedlák Boryna. Přes protesty své rodiny se s ní ožení. Jagna však čelí rozhodnutí, zda je pro ni důležitější spokojený život v blahobytu nebo láska k Antkovi, synovi sedláka Boryny. Bohužel v zemi tradic se lásce nepřeje. Režiséři se ve filmu vrací k polským kořenům a román Władysława Reymonta prezentují široké veřejnosti za pomoci techniky animované malby, která si již díky filmu nominovaném na Oscara S láskou Vincent získala srdce sta tisíců fanoušků po celém světě.",
-      "synopsis_language": "cs",
-      "runtime_min": 115,
-      "genres": [
-        "Animovaný",
-        "Historický",
-        "Drama"
-      ],
-      "director": [
-        "Hugh Welchman",
-        "DK Welchman"
-      ],
-      "screenwriter": [
-        "DK Welchman",
-        "Hugh Welchman"
-      ],
-      "cast": [
-        "Kamila Urzędowska",
-        "Robert Gulaczyk",
-        "Mirosław Baka",
-        "Sonia Mietielica",
-        "Ewa Kasprzyk",
-        "Cezary Łukaszewicz",
-        "Małgorzata Kożuchowska",
-        "Sonia Bohosiewicz"
-      ],
-      "production_company": [
-        "Breakthru Films",
-        "ArtShot",
-        "DigitalKraft",
-        "CANAL+ Polska",
-        "Narodowe Centrum Kultury",
-        "Mazowiecki Instytut Kultury",
-        "SKP Ślusarek Kubiak Pieczyk"
-      ],
-      "poster_path": "/cYg8HHdVKoCTg0AuOBZ9gBDd2Ee.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/6U6F2OnHTLs1Pxk8ZVDCRbd3a76.jpg",
-      "trailer_youtube_key": "W0KCi_AI6lM",
-      "age_rating": "12+",
-      "tmdb_id": 734002,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Jagna+2023",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-11T21:41:59+00:00"
     },
     {
       "film_id": "jeji soukrome peklo",
@@ -3231,6 +3252,31 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Kdyby se holubi proměnili ve zlato (English friendly)'",
       "match_score": 0.0
+    },
+    {
+      "film_id": "king",
+      "title_cz": "KING",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/0118S3SX1.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=KING",
+      "resolved": false,
+      "match_reason": "best candidate 'King Kong' only scored 0.63",
+      "match_score": 0.63
     },
     {
       "film_id": "kinospunti a kapybary",
@@ -4663,6 +4709,54 @@
       "resolved_at": "2026-12-14T21:58:02+00:00"
     },
     {
+      "film_id": "opusteny",
+      "title_cz": "Opuštěný",
+      "title_en": "Forsaken",
+      "original_title": "L'abandon",
+      "year": 2026,
+      "synopsis": "Snímek rekonstruuje posledních jedenáct dní života Samuela Patyho, francouzského učitele dějepisu a zeměpisu. V říjnu 2020 ve své třídě otevírá debatu o svobodě slova a o vztahu náboženství a státu. Během vyučování ukáže svým žákům karikatury proroka Mohameda, které byly uveřejněné v satirickém časopisu Charlie Hebdo. Tato diskuse učitele se studenty spouští nezadržitelnou lavinu nedorozumění, vášní a obviňování. Situaci vyostří dezinformace zveřejněné na sociálních sítích. Film ukazuje neschopnost státních institucí zasáhnout a chránit jednotlivce, což vede k tragickému konci, k brutální vraždě.",
+      "synopsis_language": "cs",
+      "runtime_min": 100,
+      "genres": [
+        "Drama"
+      ],
+      "director": [
+        "Vincent Garenq"
+      ],
+      "screenwriter": [
+        "Vincent Garenq",
+        "Alexis Abdelkrim Kebbas"
+      ],
+      "cast": [
+        "Antoine Reinartz",
+        "Emmanuelle Bercot",
+        "Nedjim Bouizzoul",
+        "Emma Boumali",
+        "Azize Kabouche",
+        "Marie-Sohna Condé",
+        "Jean-Michel Lahmi",
+        "Nhoa François"
+      ],
+      "production_company": [
+        "Outside Films",
+        "Les Films du Kiosque",
+        "France 3 Cinéma",
+        "uMedia",
+        "UGC"
+      ],
+      "poster_path": "/ySVk3502Ob4mErOwz7ovdI46uL3.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/37LuuL6AFYr6vj0EOTpev9pJMi3.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "12+",
+      "tmdb_id": 1645368,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Opu%C5%A1t%C4%9Bn%C3%BD+2026",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.00, title 1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-22T12:26:11+00:00"
+    },
+    {
       "film_id": "osamely vlk",
       "title_cz": "Osamělý vlk",
       "title_en": "Lone wolf",
@@ -5688,31 +5782,6 @@
       "resolved_at": "2026-11-12T13:31:44+00:00"
     },
     {
-      "film_id": "predpremiera",
-      "title_cz": "PŘEDPREMIÉRA | Bídníci",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%98EDPREMI%C3%89RA+%7C+B%C3%ADdn%C3%ADci",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'PŘEDPREMIÉRA'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "predpremiera angry birds ve filmu 3",
       "title_cz": "Předpremiéra: Angry Birds ve filmu 3",
       "title_en": "",
@@ -6094,6 +6163,130 @@
       "resolved_at": "2026-08-06T07:39:56+00:00"
     },
     {
+      "film_id": "rodinne svatky",
+      "title_cz": "Rodinné svátky",
+      "title_en": "Family Xmas",
+      "original_title": "Родинне свято",
+      "year": 2026,
+      "synopsis": "Taras Hrynchenko, a lonely elderly war veteran, decides to cut all contacts with his family for reasons unbeknownst to anyone but himself. His eight-year-old son Mirchyk accidentally comes across a pile of unopened letters that the family has been trying to send to Taras for years, yet, as they were never able to trace him, the letters never reached their intended destination. However, after a surprising mishap, the family ultimately ends up together at the Christmas table. However, things aren't as idyllic as it seems, with the many unresolved conflicts and grievances threatening to undermine an idyllic reunion.",
+      "synopsis_language": "en",
+      "runtime_min": 120,
+      "genres": [
+        "Komedie",
+        "Drama"
+      ],
+      "director": [
+        "Denis Tarasov"
+      ],
+      "screenwriter": [
+        "Anna Halytzka"
+      ],
+      "cast": [
+        "Anna Birzul",
+        "Angelina Tekucheva",
+        "Lesia Samaieva",
+        "Nina Naboka",
+        "Andrii Ponomarenko",
+        "Viktor Zhdanov",
+        "Іоланта Богдюн",
+        "Olha Sumska"
+      ],
+      "production_company": [
+        "MO Films"
+      ],
+      "poster_path": "/56PXif3ZPvhngEEWEjp8DIJ7GTH.jpg",
+      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/0828D2SX1.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1741037,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Rodinn%C3%A9+sv%C3%A1tky+2026",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.00, title 1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-22T12:26:12+00:00"
+    },
+    {
+      "film_id": "rodinny poklad",
+      "title_cz": "Rodinný poklad",
+      "title_en": "Treasure",
+      "original_title": "Treasure",
+      "year": 2024,
+      "synopsis": "Čerstvě rozvedená třicátnice Ruth a její otec Edek se vydávají z New Yorku do Polska devadesátých let pátrat po rodinných kořenech. Zatímco ona se snaží pochopit strastiplný osud svých židovských předků, rozverný a svobodomyslný Edek její snažení sabotuje a dělá si vše po svém. Na pozadí ponurých porevolučních polských měst se otevírá pestrá cesta plná zábavných setkání, ale i nevyřčených emocí a vzájemného pochopení. Křehký film Julie von Heinz ukazuje, že i zdánlivě nepovedený výlet může vést k objevu nečekaných pokladů.",
+      "synopsis_language": "cs",
+      "runtime_min": 111,
+      "genres": [
+        "Drama",
+        "Komedie"
+      ],
+      "director": [
+        "Julia von Heinz"
+      ],
+      "screenwriter": [
+        "John Quester",
+        "Julia von Heinz"
+      ],
+      "cast": [
+        "Lena Dunham",
+        "Stephen Fry",
+        "Zbigniew Zamachowski",
+        "Iwona Bielska",
+        "Maria Mamona",
+        "Wenanty Nosul",
+        "Klara Bielawka",
+        "Magdalena Celówna-Janikowska"
+      ],
+      "production_company": [
+        "Seven Elephants",
+        "Good Thing Going",
+        "Haïku Films",
+        "FilmNation Entertainment",
+        "Lava Films",
+        "Alamode Filmproduktion",
+        "Magic Media",
+        "Kings & Queens Filmproduktion",
+        "ARTE",
+        "Creative Europe Media",
+        "Haut et Court"
+      ],
+      "poster_path": "/gQjvp3qwCzNsJTo2zoj6QWdXOiD.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/8nQzt0zzc0eV4zzy4dpQiDP6CBg.jpg",
+      "trailer_youtube_key": "VHNBAwSGkus",
+      "age_rating": "12+",
+      "tmdb_id": 1220515,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Rodinn%C3%BD+poklad+2024",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-22T12:26:13+00:00"
+    },
+    {
+      "film_id": "rovnovaha",
+      "title_cz": "Rovnováha",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Rovnov%C3%A1ha",
+      "resolved": false,
+      "match_reason": "title matched 'Rovnováha' but director contradict it",
+      "match_score": 0.9
+    },
+    {
       "film_id": "santova kouzelna dilna",
       "title_cz": "Santova kouzelná dílna",
       "title_en": "Santa's Workshop",
@@ -6138,31 +6331,6 @@
       "match_reason": "verified against director/runtime (1.05, title 1.00)",
       "match_score": 1.05,
       "resolved_at": "2026-11-03T12:36:55+00:00"
-    },
-    {
-      "film_id": "scandi",
-      "title_cz": "SCANDI | Árru",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=SCANDI+%7C+%C3%81rru",
-      "resolved": false,
-      "match_reason": "no candidate scored above 0.75",
-      "match_score": 0.545
     },
     {
       "film_id": "sepot lesa",
@@ -6739,6 +6907,31 @@
       "match_score": 0.0
     },
     {
+      "film_id": "tady vary 5",
+      "title_cz": "TADY VARY 5 | Artificial",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=TADY+VARY+5+%7C+Artificial",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'TADY VARY 5'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "tajemstvi dzungle",
       "title_cz": "Tajemství džungle",
       "title_en": "Born in the Jungle",
@@ -6960,56 +7153,6 @@
       "resolved_at": "2026-12-06T14:10:12+00:00"
     },
     {
-      "film_id": "tlapkova patrola dinosauri film",
-      "title_cz": "Tlapková patrola: Dinosauří film",
-      "title_en": "PAW Patrol: The Dino Movie",
-      "original_title": "PAW Patrol: The Dino Movie",
-      "year": 2026,
-      "synopsis": "Nejroztomilejší psí záchranáři z Tlapkové patroly se vracejí s dalším velkým dobrodružstvím. Čeká je výprava na zapomenutý exotický ostrov, na kterém dosud žijí dinosauři. A ti nemají návštěvy moc rádi.",
-      "synopsis_language": "cs",
-      "runtime_min": 88,
-      "genres": [
-        "Animovaný",
-        "Dobrodružný",
-        "Rodinný",
-        "Fantasy",
-        "Komedie"
-      ],
-      "director": [
-        "Cal Brunker"
-      ],
-      "screenwriter": [
-        "Cal Brunker",
-        "Bob Barlen"
-      ],
-      "cast": [
-        "Carter Young",
-        "Mckenna Grace",
-        "Terry Crews",
-        "Meredith MacNeill",
-        "Ron Pardo",
-        "Jennifer Hudson",
-        "Hayden Chemberlen",
-        "Fortune Feimster"
-      ],
-      "production_company": [
-        "Spin Master",
-        "Nickelodeon Movies",
-        "Paramount Animation"
-      ],
-      "poster_path": "/oIKOZuF94JsTRNUyZZgsFi183b1.jpg",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/7760D2SS1.jpg",
-      "backdrop_path": "/6TSxLmwT7j1ugtKi8NyMmdzWAGj.jpg",
-      "trailer_youtube_key": "xgI5iYmOf5Q",
-      "age_rating": "U",
-      "tmdb_id": 1185806,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Tlapkov%C3%A1+patrola%3A+Dinosau%C5%99%C3%AD+film+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.05, title 1.00)",
-      "match_score": 1.05,
-      "resolved_at": "2026-12-14T21:58:05+00:00"
-    },
-    {
       "film_id": "tri prani pro popelku",
       "title_cz": "Tři přání pro Popelku",
       "title_en": "Three Wishes for Cinderella",
@@ -7217,31 +7360,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-09-12T09:02:31+00:00"
-    },
-    {
-      "film_id": "vagabundi na cestach",
-      "title_cz": "Vagabundi na Cestách | Pěšky přes půl planety: z Bali do Česka",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Vagabundi+na+Cest%C3%A1ch+%7C+P%C4%9B%C5%A1ky+p%C5%99es+p%C5%AFl+planety%3A+z+Bali+do+%C4%8Ceska",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Vagabundi na Cestách'",
-      "match_score": 0.0
     },
     {
       "film_id": "velrybi pisen",
@@ -7822,56 +7940,6 @@
       "match_reason": "verified against director/runtime (1.00, title 1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-19T10:27:55+00:00"
-    },
-    {
-      "film_id": "zivot k sezrani",
-      "title_cz": "Život k sežrání",
-      "title_en": "Living Large",
-      "original_title": "Život k sežrání",
-      "year": 2024,
-      "synopsis": "Raz dva, raz dva... zkouška mikrofonu. Dvanáctiletý Ben nadevše miluje nejen muziku, ale i jídlo a vaření. A je to na něm taky znát. Když se ale jednoho dne zabouchne do spolužačky Klárky, rozhodne se s kily navíc zatočit. Na cestě za vysněnou postavou i Klárčiným srdcem mu pomáhají hlavně kamarádi z kapely a starostlivá maminka.",
-      "synopsis_language": "cs",
-      "runtime_min": 80,
-      "genres": [
-        "Animovaný",
-        "Rodinný",
-        "Komedie"
-      ],
-      "director": [
-        "Kristina Dufková"
-      ],
-      "screenwriter": [
-        "Petr Jarchovský"
-      ],
-      "cast": [
-        "Hugo Kovács",
-        "Tatiana Dyková",
-        "David Novotný",
-        "Eliška Křenková",
-        "Jiří Bartoška",
-        "Simona Babčáková",
-        "Klára Melíšková",
-        "Martha Issová"
-      ],
-      "production_company": [
-        "Barletta",
-        "Novanima Productions",
-        "Novinski",
-        "Česká televize",
-        "RTVS",
-        "Magiclab"
-      ],
-      "poster_path": "/2npL4mngADnfQ4C0OCYF5AkG6cS.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/5ldLiJ42RzspBuAhZ6rFz001Lyl.jpg",
-      "trailer_youtube_key": "QLI2hWtgAOo",
-      "age_rating": "U",
-      "tmdb_id": 947512,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%BDivot+k+se%C5%BEr%C3%A1n%C3%AD+2024",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-14T21:58:07+00:00"
     },
     {
       "film_id": "ztratili jsme stalina",
