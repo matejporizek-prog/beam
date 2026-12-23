@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:26:15+00:00",
+  "generated_at": "2026-12-23T11:59:33+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "premieres": [
     {
@@ -53,6 +53,55 @@
       "match_reason": "TMDb discover: upcoming CZ theatrical release",
       "match_score": 1.0,
       "release_date": "2026-12-23"
+    },
+    {
+      "film_id": "",
+      "title_cz": "किंग",
+      "title_en": "King",
+      "original_title": "किंग",
+      "year": 2026,
+      "synopsis": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+      "synopsis_language": "en",
+      "runtime_min": 198,
+      "genres": [
+        "Akční",
+        "Thriller"
+      ],
+      "director": [
+        "Siddharth Anand"
+      ],
+      "screenwriter": [
+        "Sujoy Ghosh",
+        "Sagar Pandya",
+        "Suresh Nair",
+        "Siddharth Anand"
+      ],
+      "cast": [
+        "Shah Rukh Khan",
+        "Suhana Khan",
+        "Deepika Padukone",
+        "Abhishek Bachchan",
+        "Rani Mukerji",
+        "Anil Kapoor",
+        "Jaideep Ahlawat",
+        "Raghav Juyal"
+      ],
+      "production_company": [
+        "Red Chillies Entertainment",
+        "Marflix Pictures"
+      ],
+      "poster_path": "/mCeqj456ZX9ylpdgOfUAdffF8xM.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/tInyP783MTHruydmJMSo7mfag1U.jpg",
+      "trailer_youtube_key": "6AEju7_sZxg",
+      "age_rating": "NR (US)",
+      "tmdb_id": 1145110,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%E0%A4%95%E0%A4%BF%E0%A4%82%E0%A4%97+2026",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-23T11:59:33+00:00",
+      "release_date": "2026-12-24"
     },
     {
       "film_id": "jumanji open world",

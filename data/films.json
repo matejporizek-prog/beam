@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:26:14+00:00",
+  "generated_at": "2026-12-23T11:59:32+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -203,51 +203,6 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Angry Birds ve filmu 3 (English friendly)'",
       "match_score": 0.0
-    },
-    {
-      "film_id": "annaismissing",
-      "title_cz": "#annaismissing",
-      "title_en": "#annaismissing",
-      "original_title": "#annaismissing",
-      "year": 2023,
-      "synopsis": "Anna, influencerka známá svým provokativním obsahem, se na sítích tajemně odmlčí. Když patnáctiletá Nina najde fotku polonahé Anny v mobilu svého táty, rozhodne se ji vypátrat. Sled dalších událostí změní život jak Nině, tak její rodině.",
-      "synopsis_language": "cs",
-      "runtime_min": 108,
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "director": [
-        "Pavel Soukup"
-      ],
-      "screenwriter": [
-        "Lucie Kryzová"
-      ],
-      "cast": [
-        "Alexandra Vostrejžová",
-        "Viktorie Vítová",
-        "Marek Němec",
-        "Barbora Bočková",
-        "Magdalena Čečo",
-        "Petra Bučková",
-        "Vlastina Svátková",
-        "Terezie Holá"
-      ],
-      "production_company": [
-        "Bionaut Dark",
-        "Fameplay"
-      ],
-      "poster_path": "/dhtep8qMwXJuv7bRRCzHZFQAtOj.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/3LvW5edeyM37l9DlMhLuRYgzffa.jpg",
-      "trailer_youtube_key": "jX_Oy9yQQGk",
-      "age_rating": "12+",
-      "tmdb_id": 1142110,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=%23annaismissing+2023",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-12-04T05:43:53+00:00"
     },
     {
       "film_id": "architektura cssr 58 89",
@@ -996,55 +951,6 @@
       "resolved_at": "2026-11-22T13:03:51+00:00"
     },
     {
-      "film_id": "buddy",
-      "title_cz": "Buddy",
-      "title_en": "Buddy",
-      "original_title": "Buddy",
-      "year": 2026,
-      "synopsis": "Kouzelný, zpívající oranžový jednorožec drží herce jako rukojmí v surrealistické dimenzi televizní show, zatímco se stává čím dál tím šílenějším.",
-      "synopsis_language": "cs",
-      "runtime_min": 95,
-      "genres": [
-        "Horor",
-        "Komedie",
-        "Fantasy"
-      ],
-      "director": [
-        "Casper Kelly"
-      ],
-      "screenwriter": [
-        "Casper Kelly",
-        "Jamie King"
-      ],
-      "cast": [
-        "Keegan-Michael Key",
-        "Delaney Quinn",
-        "Tristan Borders",
-        "Madison Skyy Polan",
-        "Caleb Williams",
-        "Cristin Milioti",
-        "Topher Grace",
-        "Patton Oswalt"
-      ],
-      "production_company": [
-        "BoulderLight Pictures",
-        "Low Spark Films",
-        "SIPUR",
-        "Substance"
-      ],
-      "poster_path": "/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/sMmG82PtjK8A9rVc34gwKQtCm3A.jpg",
-      "trailer_youtube_key": "TkU3Gg9yAmk",
-      "age_rating": "R (US)",
-      "tmdb_id": 1514026,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Buddy+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.05, title 1.00)",
-      "match_score": 1.05,
-      "resolved_at": "2026-11-23T15:40:33+00:00"
-    },
-    {
       "film_id": "bulvar",
       "title_cz": "Bulvár",
       "title_en": "Ink",
@@ -1114,31 +1020,6 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=Bulv%C3%A1r+%28English+friendly%29",
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Bulvár (English friendly)'",
-      "match_score": 0.0
-    },
-    {
-      "film_id": "cecko made in eu",
-      "title_cz": "Čéčko: Made in EU",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=%C4%8C%C3%A9%C4%8Dko%3A+Made+in+EU",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Čéčko: Made in EU'",
       "match_score": 0.0
     },
     {
@@ -2176,31 +2057,6 @@
       "resolved_at": "2026-10-29T11:17:53+00:00"
     },
     {
-      "film_id": "ebenezer vanocni koleda english friendly",
-      "title_cz": "Ebenezer: Vánoční koleda (English friendly)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Ebenezer%3A+V%C3%A1no%C4%8Dn%C3%AD+koleda+%28English+friendly%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Ebenezer: Vánoční koleda (English friendly)'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "elon a pokusni kralici",
       "title_cz": "Elon a pokusní králíci",
       "title_en": "Elon Musk Unveiled: The Tesla Experiment",
@@ -2536,50 +2392,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-07T16:38:42+00:00"
-    },
-    {
-      "film_id": "horke svatky",
-      "title_cz": "Hořké svátky",
-      "title_en": "Bitter Christmas",
-      "original_title": "Amarga Navidad",
-      "year": 2026,
-      "synopsis": "Okouzlující Elsa přijíždí v roce 2004 na slunné Lanzarote, aby utekla před životní krizí a hledala nový začátek. To je příběh, který píše stárnoucí uznávaný režisér Raúl. Události a postavy však podezřele připomínají osudy Raúlových blízkých. Ti v nich začínají poznávat sami sebe a klást nepříjemné otázky. Kde končí inspirace a začíná soukromí?",
-      "synopsis_language": "cs",
-      "runtime_min": 111,
-      "genres": [
-        "Drama",
-        "Komedie"
-      ],
-      "director": [
-        "Pedro Almodóvar"
-      ],
-      "screenwriter": [
-        "Pedro Almodóvar"
-      ],
-      "cast": [
-        "Bárbara Lennie",
-        "Leonardo Sbaraglia",
-        "Aitana Sánchez-Gijón",
-        "Victoria Luengo",
-        "Patrick Criado",
-        "Milena Smit",
-        "Quim Gutiérrez",
-        "Rossy de Palma"
-      ],
-      "production_company": [
-        "El Deseo"
-      ],
-      "poster_path": "/hABEiIaGhEZzwGMhfcHg14YDv4c.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/vkaujALtN1SZGr4M54selGTImVY.jpg",
-      "trailer_youtube_key": "R-9dlnkY448",
-      "age_rating": "12+",
-      "tmdb_id": 1088548,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Ho%C5%99k%C3%A9+sv%C3%A1tky+2026",
-      "resolved": true,
-      "match_reason": "manual override",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-14T21:58:00+00:00"
     },
     {
       "film_id": "hotel palace",
@@ -5782,8 +5594,8 @@
       "resolved_at": "2026-11-12T13:31:44+00:00"
     },
     {
-      "film_id": "predpremiera angry birds ve filmu 3",
-      "title_cz": "Předpremiéra: Angry Birds ve filmu 3",
+      "film_id": "predpremiera",
+      "title_cz": "PŘEDPREMIÉRA | Bídníci",
       "title_en": "",
       "original_title": "",
       "year": null,
@@ -5801,9 +5613,9 @@
       "trailer_youtube_key": "",
       "age_rating": "",
       "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99edpremi%C3%A9ra%3A+Angry+Birds+ve+filmu+3",
+      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%98EDPREMI%C3%89RA+%7C+B%C3%ADdn%C3%ADci",
       "resolved": false,
-      "match_reason": "TMDb returned no results for 'Předpremiéra: Angry Birds ve filmu 3'",
+      "match_reason": "TMDb returned no results for 'PŘEDPREMIÉRA'",
       "match_score": 0.0
     },
     {
@@ -5904,31 +5716,6 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99edpremi%C3%A9ra%3A+Zbab%C4%9Blec",
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Předpremiéra: Zbabělec'",
-      "match_score": 0.0
-    },
-    {
-      "film_id": "predpremiera zbabelec english friendly",
-      "title_cz": "Předpremiéra: Zbabělec (English friendly)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99edpremi%C3%A9ra%3A+Zbab%C4%9Blec+%28English+friendly%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Předpremiéra: Zbabělec (English friendly)'",
       "match_score": 0.0
     },
     {
@@ -6073,46 +5860,6 @@
       "match_reason": "verified against director/runtime (0.76, title 0.76)",
       "match_score": 0.762,
       "resolved_at": "2026-11-28T13:52:14+00:00"
-    },
-    {
-      "film_id": "radeji zesilet v divocine",
-      "title_cz": "Raději zešílet v divočině",
-      "title_en": "Better Go Mad in the Wild",
-      "original_title": "Raději zešílet v divočině",
-      "year": 2025,
-      "synopsis": "Film volně rozvíjí motiv stejnojmenné knihy Aleše Palána a Jana Šíbíka o šumavských samotářích. Průvodci filmu jsou dvojčata František a Ondřej Klišíkovi – věčné děti žijící v magickém světě se svými domácími zvířaty. Společně sdílejí každý den, každou rutinu, každou myšlenku. Navenek působí jako zrcadla jeden druhého, uvnitř jsou však dvě naprosto odlišné duše. Roky neoddělitelného soužití jim začínají přerůstat přes hlavu. Franta sní o úniku, o létání, o světě za zdmi, které ho svazují. Ondra zůstává zakořeněný v tom, co dobře zná. Je vůbec možné uniknout, když celý svět nosí vaši vlastní tvář?",
-      "synopsis_language": "cs",
-      "runtime_min": 81,
-      "genres": [
-        "Dokumentární"
-      ],
-      "director": [
-        "Miro Remo"
-      ],
-      "screenwriter": [
-        "Miro Remo",
-        "Aleš Palán"
-      ],
-      "cast": [
-        "Fratna Klišík",
-        "Ondřej Klišík",
-        "Jiří Lábus"
-      ],
-      "production_company": [
-        "Arsy-Versy",
-        "Nutprodukce"
-      ],
-      "poster_path": "/bi4EM5TedHJ8hZnRkJnvI2UJjlS.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/8QEPrWaHn6PdXGQl8sIXmP1o1tr.jpg",
-      "trailer_youtube_key": "Hjs4zJpSg8A",
-      "age_rating": "12+",
-      "tmdb_id": 1491966,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Rad%C4%9Bji+ze%C5%A1%C3%ADlet+v+divo%C4%8Din%C4%9B+2025",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-05T14:00:58+00:00"
     },
     {
       "film_id": "resident evil",
@@ -6479,53 +6226,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "smrtonosna past",
-      "title_cz": "Smrtonosná past",
-      "title_en": "Die Hard",
-      "original_title": "Die Hard",
-      "year": 1988,
-      "synopsis": "Newyorský policista John McClane přijel do Los Angles navštívit svou ženu, která je zrovna na vánočním večírku v nedostavěné budově firmy Nakatomi. Do budovy však vtrhne německý terorista Hans Gruber se svou jednotkou a zajme všechny hosty (včetně McClaneovy ženy). Jen McClane unikne požárním schodištěm. Teroristé nechtějí propuštění několika svých členů, jak říkají, ale jejich hacker se pokouší dostat do sejfu firmy Nakatomi, ve kterém se nachází 640 milionů dolarů. McClane musí zasáhnout.",
-      "synopsis_language": "cs",
-      "runtime_min": 132,
-      "genres": [
-        "Akční",
-        "Thriller"
-      ],
-      "director": [
-        "John McTiernan"
-      ],
-      "screenwriter": [
-        "Jeb Stuart",
-        "Steven E. de Souza"
-      ],
-      "cast": [
-        "Bruce Willis",
-        "Alan Rickman",
-        "Alexander Godunov",
-        "Bonnie Bedelia",
-        "Reginald VelJohnson",
-        "Paul Gleason",
-        "De'voreaux White",
-        "William Atherton"
-      ],
-      "production_company": [
-        "Gordon Company",
-        "Silver Pictures",
-        "20th Century Fox"
-      ],
-      "poster_path": "/4zw7uNToiU4VTk8NDCNGnFrvpa5.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
-      "trailer_youtube_key": "YLHsE6HtXyM",
-      "age_rating": "R (US)",
-      "tmdb_id": 562,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Smrtonosn%C3%A1+past+1988",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.00, title 1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-12T13:31:46+00:00"
-    },
-    {
       "film_id": "smrtonosna past 2",
       "title_cz": "Smrtonosná past 2",
       "title_en": "Die Hard 2",
@@ -6663,52 +6363,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-17T11:27:07+00:00"
-    },
-    {
-      "film_id": "strihoruky edward",
-      "title_cz": "Střihoruký Edward",
-      "title_en": "Edward Scissorhands",
-      "original_title": "Edward Scissorhands",
-      "year": 1990,
-      "synopsis": "Království za ruce by dal hrdina amerického filmu, který sice není tak úplně člověk, přestože se chová lidštěji než většina lidí v jeho okolí. Edward je výtvorem starého vynálezce, který však zemřel dříve než jej stačil dokončit a nahradit důmyslnou sestavu ostrých břitů lidskýma rukama. Edward zůstal úplně sám v chátrajícím hradě a kdovíjak dlouho trvalo, než jej zcela náhodou objevila podnikavá Peggy a vzala s sebou do města. Přestože Edward vypadá jako nějaké hrozivé monstrum, ve skutečnosti je hodný, milý a velmi plachý. Brzy si získá uznání a obdiv svým střihačským uměním, jenže jak už to chodí, jsou i lidé závistiví a zlí, jímž chlapcova obliba nedá spát, obzvláště když si všimnou náklonnosti, kterou chová k hezké dívce Kim.",
-      "synopsis_language": "cs",
-      "runtime_min": 101,
-      "genres": [
-        "Fantasy",
-        "Drama",
-        "Romantický"
-      ],
-      "director": [
-        "Tim Burton"
-      ],
-      "screenwriter": [
-        "Caroline Thompson",
-        "Tim Burton"
-      ],
-      "cast": [
-        "Johnny Depp",
-        "Winona Ryder",
-        "Dianne Wiest",
-        "Anthony Michael Hall",
-        "Kathy Baker",
-        "Robert Oliveri",
-        "Conchata Ferrell",
-        "Caroline Aaron"
-      ],
-      "production_company": [
-        "20th Century Fox"
-      ],
-      "poster_path": "/kihBpvByz3WajyzyuLoR5zHZ2tZ.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/uNLIMPxknsV4n3IAEDpS1iqF5dm.jpg",
-      "trailer_youtube_key": "S8bBjpUBbro",
-      "age_rating": "PG-13 (US)",
-      "tmdb_id": 162,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=St%C5%99ihoruk%C3%BD+Edward+1990",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-11-12T13:31:47+00:00"
     },
     {
       "film_id": "studio dva divadlo beckham",
@@ -6979,61 +6633,6 @@
       "resolved_at": "2026-11-25T15:17:20+00:00"
     },
     {
-      "film_id": "tajemstvi kristalove planety",
-      "title_cz": "Tajemství Křišťálové planety",
-      "title_en": "The Crystal Planet",
-      "original_title": "The Crystal Planet",
-      "year": 2026,
-      "synopsis": "Jedenáctiletá Rea se po rodinné tragédii stěhuje s otcem na nově osídlenou planetu, kde její otec nastupuje do replikační továrny. Rea se zde seznámí s Andym a společně objeví podzemní svět, o jehož existenci lidé netuší. Když najdou osamělé mládě vzácného tvora, rozhodnou se ho ochránit před chamtivým guvernérem, který chce zvíře zneužít pro vlastní zisk. Pátrání po pravdě je zavede do nebezpečných jeskyní, kde odhalí, že bezohledné zacházení s odpadem ohrožuje celý skrytý ekosystém.",
-      "synopsis_language": "cs",
-      "runtime_min": 97,
-      "genres": [
-        "Animovaný",
-        "Vědeckofantastický",
-        "Fantasy"
-      ],
-      "director": [
-        "Arsen Anton Ostojić"
-      ],
-      "screenwriter": [
-        "Aleksandar Ziljak",
-        "Arsen Anton Ostojić",
-        "Dušan Vukotić",
-        "Brett Shumway"
-      ],
-      "cast": [
-        "Jeremy Irons",
-        "Vanessa Redgrave",
-        "Michael York",
-        "Isabel Volava",
-        "Jessica Boone",
-        "Josh Morrison",
-        "Bastian Antonio Fuentes",
-        "Amelie Bellefeuille"
-      ],
-      "production_company": [
-        "BFILM",
-        "Filmosaurus Rex",
-        "Alkay Animation Prague",
-        "Hrvatski Audiovizualni Centar",
-        "Česká televize",
-        "Hrvatska Radiotelevizija",
-        "Creative Europe Media",
-        "Eurimages"
-      ],
-      "poster_path": "/5cbeqb8DWFNl7NoFTuG09OgJ7wv.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/8DP7O3xpTbNsk6v9CnRKNQrApvQ.jpg",
-      "trailer_youtube_key": "o9j7QM2zS6w",
-      "age_rating": "U",
-      "tmdb_id": 1477654,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Tajemstv%C3%AD+K%C5%99i%C5%A1%C5%A5%C3%A1lov%C3%A9+planety+2026",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-10T20:34:11+00:00"
-    },
-    {
       "film_id": "thankskilling day",
       "title_cz": "Thankskilling Day",
       "title_en": "Thankskilling Day",
@@ -7151,54 +6750,6 @@
       "match_reason": "verified against director/runtime (1.15, title 1.00)",
       "match_score": 1.15,
       "resolved_at": "2026-12-06T14:10:12+00:00"
-    },
-    {
-      "film_id": "tri prani pro popelku",
-      "title_cz": "Tři přání pro Popelku",
-      "title_en": "Three Wishes for Cinderella",
-      "original_title": "Tre nøtter til Askepott",
-      "year": 2021,
-      "synopsis": "Tři přání pro Popelku je nové zpracování legendární pohádky scenáristy Františka Pavlíčka a režiséra Václava Vorlíčka Tři oříšky pro Popelku. Severská pocta české filmové klasice přináší její moderní velkolepou verzi, nové kostýmy, scenérie nefalšované norské zimy a divokých zasněžených hvozdů a samozřejmě i zdravou dávku kouzel. Stejně jako u nás nebo v Německu se právě Vorlíčkova Popelka stala nesmrtelnou vánoční pohádkou i v Norsku, diváci ji tam milují a právě místní tvůrci si proto troufli ji po téměř padesáti letech znovu převyprávět. V příběhu odvahy, lásky, dobrého srdce a magie bude Popelka po smrti svého otce znovu bojovat s tyranskou macechou a nevlastní sestrou, překazí lov třem mladíkům a díky kouzelným oříškům se zúčastní úchvatného plesu, kde získá princovo srdce a na útěku ztratí svůj střevíček.",
-      "synopsis_language": "cs",
-      "runtime_min": 89,
-      "genres": [
-        "Fantasy",
-        "Rodinný"
-      ],
-      "director": [
-        "Cecilie A. Mosli"
-      ],
-      "screenwriter": [
-        "Siv Rajendram Eliassen",
-        "Anna Bache-Wiig",
-        "Karsten Fullu",
-        "Kamilla Krogsveen"
-      ],
-      "cast": [
-        "Astrid S",
-        "Cengiz Al",
-        "Ellen Dorrit Petersen",
-        "Ingrid Unnur Giæver",
-        "Thorbjørn Harr",
-        "Nasrin Khusrawi",
-        "Nils Jørgen Kaalstad",
-        "Bjørn Sundquist"
-      ],
-      "production_company": [
-        "Storm Films",
-        "Friland Produksjon AS"
-      ],
-      "poster_path": "/8FjhnhaQGsLmwHJ88c9frOjVDqC.jpg",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/4823O2X1.jpg",
-      "backdrop_path": "/cVRI4BHo4egESBdWkIfdDJGZ2Hb.jpg",
-      "trailer_youtube_key": "eDerY4O2Yzw",
-      "age_rating": "U",
-      "tmdb_id": 660262,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=T%C5%99i+p%C5%99%C3%A1n%C3%AD+pro+Popelku+2021",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.05, title 1.00)",
-      "match_score": 1.05,
-      "resolved_at": "2026-12-14T21:58:06+00:00"
     },
     {
       "film_id": "ukradena vzducholod",
@@ -7601,31 +7152,6 @@
       "match_reason": "verified against director/runtime (1.05, title 1.00)",
       "match_score": 1.05,
       "resolved_at": "2026-11-14T11:56:35+00:00"
-    },
-    {
-      "film_id": "vyprodano film drink smrtonosna past",
-      "title_cz": "VYPRODÁNO: Film & Drink: Smrtonosná past",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=VYPROD%C3%81NO%3A+Film+%26+Drink%3A+Smrtonosn%C3%A1+past",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'VYPRODÁNO: Film & Drink: Smrtonosná past'",
-      "match_score": 0.0
     },
     {
       "film_id": "vyvoleny",
