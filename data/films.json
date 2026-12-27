@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T11:26:31+00:00",
+  "generated_at": "2026-12-27T11:35:42+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -458,6 +458,31 @@
       "match_reason": "verified against director/runtime (1.05, title 1.00)",
       "match_score": 1.05,
       "resolved_at": "2026-11-18T13:39:55+00:00"
+    },
+    {
+      "film_id": "athimanoharam",
+      "title_cz": "Athimanoharam",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/5247S2R1.jpg",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Athimanoharam",
+      "resolved": false,
+      "match_reason": "no candidate scored above 0.75",
+      "match_score": 0.0
     },
     {
       "film_id": "avengers doomsday",
@@ -1655,54 +1680,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "dobre vibrace",
-      "title_cz": "Dobré vibrace",
-      "title_en": "Good Vibes Only",
-      "original_title": "Pour le plaisir",
-      "year": 2026,
-      "synopsis": "Based on the true story of a married couple who invented a groundbreaking sex toy heralded as forever changing the way women experience pleasure.",
-      "synopsis_language": "en",
-      "runtime_min": 95,
-      "genres": [
-        "Komedie"
-      ],
-      "director": [
-        "Reem Kherici"
-      ],
-      "screenwriter": [
-        "Reem Kherici",
-        "Gari Kikoïne",
-        "David Solal"
-      ],
-      "cast": [
-        "Alexandra Lamy",
-        "François Cluzet",
-        "Mitty Hazanavicius",
-        "Delphine Baril",
-        "François-Xavier Demaison",
-        "Reem Kherici",
-        "Kyan Khojandi",
-        "Camille Aumont Carnel"
-      ],
-      "production_company": [
-        "Vendôme Production",
-        "Baxtory Films",
-        "TF1 Studio",
-        "Studio TF1"
-      ],
-      "poster_path": "/2cWdr2n7VNrLEAer6hMPASIP7Px.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/eJKKygAF718jp1HhGvH3SMoi5Cv.jpg",
-      "trailer_youtube_key": "",
-      "age_rating": "15+",
-      "tmdb_id": 1516724,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Dobr%C3%A9+vibrace+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.01, title 1.00)",
-      "match_score": 1.015,
-      "resolved_at": "2026-11-14T11:56:16+00:00"
-    },
-    {
       "film_id": "dokonale dny",
       "title_cz": "Dokonalé dny",
       "title_en": "Perfect Days",
@@ -2509,59 +2486,6 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Hra o Emu'",
       "match_score": 0.0
-    },
-    {
-      "film_id": "hrabe monte christo",
-      "title_cz": "Hrabě Monte Christo",
-      "title_en": "The Count of Monte Cristo",
-      "original_title": "Le Comte de Monte-Cristo",
-      "year": 2024,
-      "synopsis": "Marseille, 1815. Mladý lodní důstojník Edmond Dantes zažívá nejšťastnější obdobní svého života. Má se stát kapitánem a konečně se oženit s láskou svého života, krásnou Mercedes. Jeho úspěch ale u mnohých vzbuzuje žárlivost. Edmond se stává obětí zákeřného plánu. Ze dne na den je bez soudu uvězněn v kobce pevnosti If, bez naděje na propuštění. Jediný, s kým může Edmond mluvit, je Abbé Faria, vězeň z vedlejší kobky. Abbé se stává Edmondovým přítelem a učitelem. Před smrtí mu Abbé svěří tajemství o ztraceném pokladu. Po dlouhých čtrnácti letech utrpení, zoufalství a beznaděje se Edmondovi podaří uprchnout a najít poklad ukrytý na ostrově Monte Christo. Jediné, po čem Edmond Dantes touží, je zúčtovat se všemi, kteří ho zradili. Nyní, vyzbrojen obrovským majetkem, se bez slitování vydává na cestu pomsty…",
-      "synopsis_language": "cs",
-      "runtime_min": 179,
-      "genres": [
-        "Dobrodružný",
-        "Akční",
-        "Drama"
-      ],
-      "director": [
-        "Alexandre de La Patellière",
-        "Matthieu Delaporte"
-      ],
-      "screenwriter": [
-        "Alexandre de La Patellière",
-        "Matthieu Delaporte"
-      ],
-      "cast": [
-        "Pierre Niney",
-        "Bastien Bouillon",
-        "Anaïs Demoustier",
-        "Laurent Lafitte",
-        "Pierfrancesco Favino",
-        "Patrick Mille",
-        "Vassili Schneider",
-        "Julien de Saint Jean"
-      ],
-      "production_company": [
-        "Chapter 2",
-        "Pathé",
-        "M6 Films",
-        "Fargo Films",
-        "Logical Content Ventures",
-        "uMedia",
-        "uFund"
-      ],
-      "poster_path": "/nvaGoKd12ADMRkQz9gTK5vI0Q9W.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/bxT8jFcWNuWK5LmVo1oGhAm4dnZ.jpg",
-      "trailer_youtube_key": "Yxt30gNT100",
-      "age_rating": "12+",
-      "tmdb_id": 1084736,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Hrab%C4%9B+Monte+Christo+2024",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.00, title 1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-14T21:58:01+00:00"
     },
     {
       "film_id": "hunger games usvit sklizne",
@@ -6488,55 +6412,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-19T10:27:53+00:00"
-    },
-    {
-      "film_id": "spider man zbrusu zbrusu novy den",
-      "title_cz": "Spider-Man: (Zbrusu) Zbrusu nový den",
-      "title_en": "Spider-Man: Brand New Day",
-      "original_title": "Spider-Man: Brand New Day",
-      "year": 2026,
-      "synopsis": "Peter Parker dnes žije osamělý život. Jeho oběť pro záchranu multivesmíru jej vymazala z paměti a srdcí nejbližších přátel, a tak se z něj stal Spider-Man na plný úvazek. Ochrana města si však vybírá svoji daň a Petr čelí nečekaným fyzickým následkům. Zatímco bojuje o holý život, ve městě se vynořuje temná hrozba s nevídanou mocí. Dokáže Peter zachránit New York, když riskuje, že ztratí i to poslední, co mu zbylo – sama sebe?",
-      "synopsis_language": "cs",
-      "runtime_min": 145,
-      "genres": [
-        "Vědeckofantastický",
-        "Akční",
-        "Dobrodružný"
-      ],
-      "director": [
-        "Destin Daniel Cretton"
-      ],
-      "screenwriter": [
-        "Erik Sommers",
-        "Chris McKenna"
-      ],
-      "cast": [
-        "Tom Holland",
-        "Sadie Sink",
-        "Tramell Tillman",
-        "Zendaya",
-        "Jacob Batalon",
-        "Jon Bernthal",
-        "Mark Ruffalo",
-        "Florence Pugh"
-      ],
-      "production_company": [
-        "Marvel Studios",
-        "Columbia Pictures",
-        "Pascal Pictures",
-        "TSG Entertainment"
-      ],
-      "poster_path": "/4yIR61TftQu9Rk5EVJaHbhO5Dqc.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/r08LxMJCbf1SiJIWeyH9aJmdqwC.jpg",
-      "trailer_youtube_key": "P3uI5sLosKU",
-      "age_rating": "12+",
-      "tmdb_id": 969681,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Spider-Man%3A+%28Zbrusu%29+Zbrusu+nov%C3%BD+den+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (0.88, title 0.88)",
-      "match_score": 0.881,
-      "resolved_at": "2026-11-27T14:40:53+00:00"
     },
     {
       "film_id": "stastni spolu",
