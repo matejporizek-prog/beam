@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:35:42+00:00",
+  "generated_at": "2026-12-28T13:53:45+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -1892,31 +1892,6 @@
       "resolved_at": "2026-09-09T09:26:09+00:00"
     },
     {
-      "film_id": "duna cast treti english friendly",
-      "title_cz": "Duna: Část třetí (English friendly)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Duna%3A+%C4%8C%C3%A1st+t%C5%99et%C3%AD+%28English+friendly%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Duna: Část třetí (English friendly)'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "dve deci tuse",
       "title_cz": "Dvě deci tuše",
       "title_en": "A Pint of Ink",
@@ -2276,6 +2251,58 @@
       "resolved_at": "2026-09-16T09:40:24+00:00"
     },
     {
+      "film_id": "general golian",
+      "title_cz": "Generál Golian",
+      "title_en": "The General",
+      "original_title": "Generál Golian",
+      "year": 2026,
+      "synopsis": "Píše se rok 1944. Po deseti letech marných pokusů se manželům Golianovým konečně narodí vytoužené dítě. Má to jen jeden háček. Stane se tak uprostřed zuřící 2. světové války, jen 3 týdny před tím, než vypukne velké ozbrojené povstání, kterému má velit právě Jan Golian. Manželé stojí před velkým dilematem: hrdinství nebo rodina? V sázce je nejen budoucnost Slovenska, ale i budoucnost jejich syna. V zemi, která je stále spojencem nacistického Německa, padá na ramena jednoho muže hlavní zodpovědnost za průběh událostí, které se později zapíší do dějin jako Slovenské národní povstání.",
+      "synopsis_language": "cs",
+      "runtime_min": 136,
+      "genres": [
+        "Historický",
+        "Drama"
+      ],
+      "director": [
+        "Juraj Štepka"
+      ],
+      "screenwriter": [
+        "Jan Gardner",
+        "Juraj Štepka",
+        "Peter Rajčák"
+      ],
+      "cast": [
+        "Ondrej Hraška",
+        "Anna Prášilová Fialová",
+        "Milan Mikulčík",
+        "Rainer Wöss",
+        "Robert Ritter",
+        "Matúš Kvietik",
+        "Leona Skleničková",
+        "Juraj Bača"
+      ],
+      "production_company": [
+        "Bright Sight Pictures",
+        "Bona Idea",
+        "Inicio Films",
+        "STVR",
+        "CINETECH",
+        "Česká televize",
+        "Studio 727"
+      ],
+      "poster_path": "/A4PuRauX4hwYeTtq5MF2DFIBw41.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/g5VfdK41IOtrFRsA6ePeAmszN4V.jpg",
+      "trailer_youtube_key": "2arlQRan_9E",
+      "age_rating": "12+",
+      "tmdb_id": 1545360,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Gener%C3%A1l+Golian+2026",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-28T13:53:42+00:00"
+    },
+    {
       "film_id": "hasit ohnem",
       "title_cz": "Hasit ohněm",
       "title_en": "Light it Before it Burns",
@@ -2602,6 +2629,31 @@
       "resolved_at": "2026-12-26T11:26:16+00:00"
     },
     {
+      "film_id": "iron boy",
+      "title_cz": "Iron Boy",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Iron+Boy",
+      "resolved": false,
+      "match_reason": "no candidate scored above 0.75",
+      "match_score": 0.516
+    },
+    {
       "film_id": "iron boy titulky tady vary",
       "title_cz": "Iron Boy TITULKY TADY VARY",
       "title_en": "",
@@ -2625,42 +2677,6 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Iron Boy TITULKY TADY VARY'",
       "match_score": 0.0
-    },
-    {
-      "film_id": "ivetka a hora",
-      "title_cz": "Ivetka a hora",
-      "title_en": "Ivetka a hora",
-      "original_title": "Ivetka a hora",
-      "year": 2008,
-      "synopsis": "Příběh dívky a ženy, která se pět let setkávala a rozmlouvala s Pannou Marií.",
-      "synopsis_language": "cs",
-      "runtime_min": 83,
-      "genres": [
-        "Dokumentární"
-      ],
-      "director": [
-        "Vít Janeček",
-        "Jan Gogola ml."
-      ],
-      "screenwriter": [
-        "Vít Janeček"
-      ],
-      "cast": [],
-      "production_company": [
-        "Negativ",
-        "Česká televize"
-      ],
-      "poster_path": "/1piDtifkuKSBmgBkj3cjQg4zRYM.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/hh5fryU8UV5AqHCcj9vgjbIkVw7.jpg",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": 456406,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Ivetka+a+hora+2008",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-08T16:12:48+00:00"
     },
     {
       "film_id": "ja herec",
@@ -2874,6 +2890,56 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-08T16:12:50+00:00"
+    },
+    {
+      "film_id": "josephine",
+      "title_cz": "Josephine",
+      "title_en": "Josephine",
+      "original_title": "Josephine",
+      "year": 2026,
+      "synopsis": "After an eight-year-old girl witnesses a brutal assault, her trauma manifests in violent behaviour, straining her parents' relationship as they struggle to seek justice and restore a sense of safety.",
+      "synopsis_language": "en",
+      "runtime_min": 121,
+      "genres": [
+        "Drama",
+        "Krimi"
+      ],
+      "director": [
+        "Beth de Araújo"
+      ],
+      "screenwriter": [
+        "Beth de Araújo"
+      ],
+      "cast": [
+        "Mason Reeves",
+        "Channing Tatum",
+        "Gemma Chan",
+        "Philip Ettinger",
+        "Syra McCarthy",
+        "Eleanore Pienta",
+        "Dana Millican",
+        "Michael Angelo Covino"
+      ],
+      "production_company": [
+        "Kaplan Morrison",
+        "Vibrato",
+        "Kinematics",
+        "Spark Features",
+        "Yintai Entertainment",
+        "Free Association",
+        "MACRO"
+      ],
+      "poster_path": "/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
+      "trailer_youtube_key": "d7NLG3IfowQ",
+      "age_rating": "R (US)",
+      "tmdb_id": 1299329,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Josephine+2026",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.00, title 1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-28T13:53:43+00:00"
     },
     {
       "film_id": "josephine titulky tady vary",
@@ -3253,6 +3319,55 @@
       "resolved_at": "2026-10-26T10:47:31+00:00"
     },
     {
+      "film_id": "kojot vraci uder",
+      "title_cz": "Kojot vrací úder",
+      "title_en": "Coyote vs. Acme",
+      "original_title": "Coyote vs. Acme",
+      "year": 2026,
+      "synopsis": "Celé roky padal z útesů, vybuchoval, přejížděly ho kamiony a na vlastní kůži testoval snad každý nebezpečný výrobek, který kdy opustil továrnu ACME. A zatímco Kojot Vilda sbíral jednu životní ránu za druhou, jeho staří známí z Looney Tunes si užívali slávu a dostávali hlavní role – nejen Kačer Daffy, ale i kanárek Tweety, nemluvě o Bugs Bunnym, který si vysloužil dokonce hvězdu na Hollywoodském chodníku slávy. A on? Pořád někde padá do rokle. Jenže s tím je konec! Po letech marného pronásledování Ptáka Uličníka a jeho nesnesitelného „mig, mig“ se Kojot Vilda rozhodne vzít spravedlnost do svých rukou a vrátit úder. S pomocí právníka, který má k úspěchu asi stejně daleko jako on k chycení Ptáka Uličníka, vyráží do boje proti ACME!",
+      "synopsis_language": "cs",
+      "runtime_min": 103,
+      "genres": [
+        "Komedie",
+        "Dobrodružný",
+        "Rodinný",
+        "Animovaný"
+      ],
+      "director": [
+        "Dave Green"
+      ],
+      "screenwriter": [
+        "Samy Burch"
+      ],
+      "cast": [
+        "Will Forte",
+        "Lana Condor",
+        "John Cena",
+        "Tone Bell",
+        "Martha Kelly",
+        "Luis Guzmán",
+        "P.J. Byrne",
+        "John Early"
+      ],
+      "production_company": [
+        "Troll Court Entertainment",
+        "Keylight Pictures",
+        "Warner Animation Group",
+        "Warner Bros. Pictures"
+      ],
+      "poster_path": "/fFjf76Ngjf8BXCDsGPhIqpZUAkY.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/rueyXwlewVPAP5NkqCUJx4RjhqB.jpg",
+      "trailer_youtube_key": "kMsiD1Nky5I",
+      "age_rating": "U",
+      "tmdb_id": 1204680,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Kojot+vrac%C3%AD+%C3%BAder+2026",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-28T13:53:44+00:00"
+    },
+    {
       "film_id": "kralovska opera cosi fan tutte 2026 27",
       "title_cz": "Královská opera: COSÌ FAN TUTTE (2026/27)",
       "title_en": "",
@@ -3375,31 +3490,6 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=Kr%C3%A1lovsk%C3%BD+balet%3A+LABUT%C3%8D+JEZERO+%282026%2F27%29",
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Královský balet: LABUTÍ JEZERO (2026/27)'",
-      "match_score": 0.0
-    },
-    {
-      "film_id": "kralovsky balet louskacek 2026 27",
-      "title_cz": "Královský balet: LOUSKÁČEK (2026/27)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Kr%C3%A1lovsk%C3%BD+balet%3A+LOUSK%C3%81%C4%8CEK+%282026%2F27%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Královský balet: LOUSKÁČEK (2026/27)'",
       "match_score": 0.0
     },
     {
@@ -3701,54 +3791,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-18T10:56:39+00:00"
-    },
-    {
-      "film_id": "mala morska vila",
-      "title_cz": "Malá mořská víla",
-      "title_en": "The Little Mermaid",
-      "original_title": "The Little Mermaid",
-      "year": 1989,
-      "synopsis": "Dcera krále moří se jmenuje Ariel, je jí šestnáct let a je zamilovaná do prince Erika, kterému zachránila život, když jeho loď ztroskotala v bouři. Protože vládce podmořské říše nemá pro náklonnost své dcery k lidem pochopení, musí se Ariel obrátit se žádostí o pomoc na zlou čarodějnici. Ta ji na tři dny přičaruje nohy pod podmínkou, že jí víla daruje svůj krásný hlas. A ještě je tu jeden háček, pokud princ dívku do tří dnů z lásky nepolíbí, stane se z ní opět mořská panna s ploutví a její duše navěky propadne zlé čarodějnici. Bůhví jak by to dopadlo, kdyby Ariel nepomáhali její legrační přátelé krab, racek a rybka.",
-      "synopsis_language": "cs",
-      "runtime_min": 83,
-      "genres": [
-        "Animovaný",
-        "Rodinný",
-        "Fantasy"
-      ],
-      "director": [
-        "John Musker",
-        "Ron Clements"
-      ],
-      "screenwriter": [
-        "John Musker",
-        "Ron Clements"
-      ],
-      "cast": [
-        "Jodi Benson",
-        "Samuel E. Wright",
-        "Pat Carroll",
-        "Christopher Daniel Barnes",
-        "Kenneth Mars",
-        "Buddy Hackett",
-        "Jason Marin",
-        "René Auberjonois"
-      ],
-      "production_company": [
-        "Silver Screen Partners IV",
-        "Walt Disney Feature Animation"
-      ],
-      "poster_path": "/pGvw2si9HzLKVq1E4gw9NIdulVQ.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/qGZXYHvWR1TYOU9raCaEABrj9m7.jpg",
-      "trailer_youtube_key": "ZGZX5-PAwR8",
-      "age_rating": "U",
-      "tmdb_id": 10144,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Mal%C3%A1+mo%C5%99sk%C3%A1+v%C3%ADla+1989",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.00, title 1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-07T16:38:45+00:00"
     },
     {
       "film_id": "malupien olsovy spas",
@@ -4593,6 +4635,59 @@
       "match_score": 0.0
     },
     {
+      "film_id": "nezne monstrum",
+      "title_cz": "Něžné monstrum",
+      "title_en": "Gentle Monster",
+      "original_title": "Gentle Monster",
+      "year": 2026,
+      "synopsis": "After relocating with her family to the countryside, a renowned pianist uncovers a life-shattering truth that forces her to confront the complexities of love, trust, and deception.",
+      "synopsis_language": "en",
+      "runtime_min": 115,
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "director": [
+        "Marie Kreutzer"
+      ],
+      "screenwriter": [
+        "Marie Kreutzer"
+      ],
+      "cast": [
+        "Léa Seydoux",
+        "Laurence Rupp",
+        "Malo Blanchet",
+        "Jella Haase",
+        "Catherine Deneuve",
+        "Anton Rubtsov",
+        "Nils Strunk",
+        "Sylvester Groth"
+      ],
+      "production_company": [
+        "Film AG",
+        "Komplizen Film",
+        "Kazak Productions",
+        "Kjellson & Wik",
+        "Film i Väst",
+        "ZDF/Arte",
+        "DESMAR",
+        "mk2 Films",
+        "IPR.VC",
+        "ORF"
+      ],
+      "poster_path": "/v7sbP2qv8ezCfo9FOI6DVUXDSaw.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/A8ZP4aE0gq9FrHydF9HU4LCmrtF.jpg",
+      "trailer_youtube_key": "VZNH5XSIgD4",
+      "age_rating": "15+",
+      "tmdb_id": 1473148,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=N%C4%9B%C5%BEn%C3%A9+monstrum+2026",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-28T13:53:44+00:00"
+    },
+    {
       "film_id": "nizka ocekavani",
       "title_cz": "Nízká očekávání",
       "title_en": "",
@@ -5323,31 +5418,6 @@
       "resolved_at": "2026-12-19T10:27:50+00:00"
     },
     {
-      "film_id": "piemule a staroverci",
-      "title_cz": "Piemule a Starověrci",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Piemule+a+Starov%C4%9Brci",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Piemule a Starověrci'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "pitoma priroda",
       "title_cz": "Pitomá příroda",
       "title_en": "Stupid Nature",
@@ -5511,54 +5581,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-08T16:12:56+00:00"
-    },
-    {
-      "film_id": "poklad na stribrnem jezere",
-      "title_cz": "Poklad na Stříbrném jezeře",
-      "title_en": "Treasure of Silver Lake",
-      "original_title": "Der Schatz im Silbersee",
-      "year": 1962,
-      "synopsis": "U Stříbrného jezera, kdesi vysoko v horách, je prý ukryto pohádkové bohatství, které střeží duchové starých Indiánů. Není to ale pouze legenda? Bandité vedení Cornelem Brinkleyem věří, že poklad skutečně existuje. A neštítí se ani vraždy, když se rozhodnou získat plán cesty k němu. Tajná indiánská mapa má však dvě části - tu druhou chtějí bandité násilím získat na Buttlerově farmě. Do cesty se jim postaví rudý náčelník Vinnetou a jeho pokrevní bratr Old Shatterhand. Ďábelskou lstí se však Brinkleyova banda o cestě ke Stříbrnému jezeru přesto dovídá a začíná dramatický souboj s časem: kdo projde dříve územím nepřátelských Utahů a získá legendární poklad?",
-      "synopsis_language": "cs",
-      "runtime_min": 107,
-      "genres": [
-        "Western",
-        "Dobrodružný"
-      ],
-      "director": [
-        "Harald Reinl"
-      ],
-      "screenwriter": [
-        "Harald G. Petersson"
-      ],
-      "cast": [
-        "Lex Barker",
-        "Pierre Brice",
-        "Götz George",
-        "Karin Dor",
-        "Herbert Lom",
-        "Marianne Hoppe",
-        "Ralf Wolter",
-        "Eddi Arent"
-      ],
-      "production_company": [
-        "Jadran film",
-        "Société Nouvelle de Cinématographie",
-        "Rialto Film",
-        "Taurus Film",
-        "Constantin Film"
-      ],
-      "poster_path": "/en9wBCz7fyjctk9QVCHJywRHzZF.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/rNqagxqo0c4FF4no7mlArTKlf24.jpg",
-      "trailer_youtube_key": "2ABAq6xugQs",
-      "age_rating": "",
-      "tmdb_id": 5636,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Poklad+na+St%C5%99%C3%ADbrn%C3%A9m+jeze%C5%99e+1962",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-19T10:27:51+00:00"
     },
     {
       "film_id": "pomoc neviditelnych",
@@ -6251,51 +6273,6 @@
       "resolved_at": "2026-12-26T11:26:25+00:00"
     },
     {
-      "film_id": "sestry z kourove sauny",
-      "title_cz": "Sestry z kouřové sauny",
-      "title_en": "Smoke Sauna Sisterhood",
-      "original_title": "Savvusanna sõsarad",
-      "year": 2023,
-      "synopsis": "V příšeří estonské kouřové sauny, fenoménu zapsaném v seznamu UNESCO, sdílí několik žen svoje nejskrytější tajemství a intimní zkušenosti. Starodávnými rituály smývají stud skrytý v jejich tělech a díky pocitu sesterské sounáležitosti znovu získávají sílu. Dokument Anny Hints oceněný v Sundance cenou za režii je mystickou výpravou do prostoru, kde člověk může svobodně čelit vnitřním démonům a úzkostem. Je to fascinující pocta kouřové sauně, místu protkanému tradicemi, oslava ženské sounáležitosti i svébytný očistný rituál.",
-      "synopsis_language": "cs",
-      "runtime_min": 89,
-      "genres": [
-        "Dokumentární"
-      ],
-      "director": [
-        "Anna Hints"
-      ],
-      "screenwriter": [
-        "Anna Hints"
-      ],
-      "cast": [
-        "Kadi Kivilo",
-        "Maria Meresaar",
-        "Elsa Saks",
-        "Marianne Liiv",
-        "Eva Kübar",
-        "Liis Kuresoo",
-        "Eda Veeroja",
-        "Maria Aasa"
-      ],
-      "production_company": [
-        "Alexandra Film",
-        "Kepler 22 Productions",
-        "Ursus Parvus"
-      ],
-      "poster_path": "/nBDh2zx5SAbB51dANknK6giGY6z.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/aTZSKUTk76AixSdClXUb2qC8ZEV.jpg",
-      "trailer_youtube_key": "FsEpIaTAvIs",
-      "age_rating": "18+",
-      "tmdb_id": 1058688,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Sestry+z+kou%C5%99ov%C3%A9+sauny+2023",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-05T14:01:01+00:00"
-    },
-    {
       "film_id": "silena noc 2",
       "title_cz": "Šílená noc 2",
       "title_en": "Violent Night 2",
@@ -6770,55 +6747,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "ticha pritelkyne",
-      "title_cz": "Tichá přítelkyně",
-      "title_en": "Silent Friend",
-      "original_title": "Silent Friend",
-      "year": 2026,
-      "synopsis": "V srdci botanické zahrady univerzitního města v Německu stojí majestátný jinan – prastará matka zahrady a tichá svědkyně tří epoch a tří lidských osudů hledajících svobodu a spojení s živým srdcem zahrady. V roce 2020 pod její korunou neurovědec z Hongkongu zahajuje nečekaný experiment. O půl století dříve prochází mladý muž proměnou díky prostému poutu s rostlinou. A v roce 1908 skrze nenápadné fotografie odkrývá první studentka tamní univerzity neuvěřitelné vzorce vesmíru. Ildikó Enyedi, jedna z nejoriginálnějších osobností současného filmu, se vrací s fascinující filmovou meditací. Skrze uhrančivé svědectví jinanu nás přivádí k té nejprostší otázce: co znamená být člověkem a skutečně někam patřit?",
-      "synopsis_language": "cs",
-      "runtime_min": 147,
-      "genres": [
-        "Drama"
-      ],
-      "director": [
-        "Ildikó Enyedi"
-      ],
-      "screenwriter": [
-        "Ildikó Enyedi"
-      ],
-      "cast": [
-        "Tony Leung Chiu-wai",
-        "Luna Wedler",
-        "Enzo Brumm",
-        "Sylvester Groth",
-        "Martin Wuttke",
-        "Johannes Hegemann",
-        "Rainer Bock",
-        "Léa Seydoux"
-      ],
-      "production_company": [
-        "Pandora Film",
-        "Galatée Films",
-        "Inforg-M&M Film",
-        "Rediance",
-        "ZDF/Arte",
-        "ARTE France Cinéma",
-        "Allons Voir"
-      ],
-      "poster_path": "/7lub1FqcCpcnEmTy8Ohhp6pqxQI.jpg",
-      "poster_fallback_url": "https://www.kinosvetozor.cz/uploads/images/movies/2026/05/29/158b7a24807c297d6715bb753cb2feec.jpg",
-      "backdrop_path": "/iOIc1rD53iF5D5y5pVGEs8uUTVc.jpg",
-      "trailer_youtube_key": "TaRZnpAmtJk",
-      "age_rating": "U",
-      "tmdb_id": 1168719,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Tich%C3%A1+p%C5%99%C3%ADtelkyn%C4%9B+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-12-06T14:10:12+00:00"
-    },
-    {
       "film_id": "toy story 5 pribeh hracek",
       "title_cz": "Toy Story 5: Příběh hraček",
       "title_en": "Toy Story 5",
@@ -6911,6 +6839,55 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-08T16:13:00+00:00"
+    },
+    {
+      "film_id": "unos prezidenta",
+      "title_cz": "Únos prezidenta",
+      "title_en": "The Kidnapping of a President",
+      "original_title": "Presidentin kyyditys",
+      "year": 2026,
+      "synopsis": "In October 1930, a group of officers belonging to the Finnish army's top leadership decided, after a night of drinking, to kidnap Finland's retired first president, Ståhlberg. The Finnish people were divided in the aftermath of the civil war, and the political atmosphere was turbulent and tense. However, the kidnapping went wrong right from the start when the incompetent henchmen recruited for the job were forced to take the president's stubborn wife, Ester Ståhlberg, with them.",
+      "synopsis_language": "en",
+      "runtime_min": 87,
+      "genres": [
+        "Komedie",
+        "Drama",
+        "Historický"
+      ],
+      "director": [
+        "Samuli Valkama"
+      ],
+      "screenwriter": [
+        "Samuli Valkama",
+        "John Lundsten"
+      ],
+      "cast": [
+        "Jussi Vatanen",
+        "Aku Sipola",
+        "Pertti Sveholm",
+        "Riitta Havukainen",
+        "Elias Salonen",
+        "Alvari Stenbäck",
+        "Markus Misukka",
+        "Alex Paul Pukk"
+      ],
+      "production_company": [
+        "TACK Films",
+        "Bionaut",
+        "Labyrint Film",
+        "Münchhausen Films"
+      ],
+      "poster_path": "/mPDcWVVDZs3AlwOG6xVowJoFIIF.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/haQfpQpOdVxXgcfwjtdpTvnhskf.jpg",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1412214,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=%C3%9Anos+prezidenta+2026",
+      "resolved": true,
+      "match_reason": "verified against director/runtime (1.00, title 1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-28T13:53:45+00:00"
     },
     {
       "film_id": "usmev",
@@ -7583,31 +7560,6 @@
       "resolved_at": "2026-10-16T09:31:13+00:00"
     },
     {
-      "film_id": "wildwood tajemstvi zakazaneho lesa english friendly",
-      "title_cz": "Wildwood: Tajemství zakázaného lesa (English friendly)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Wildwood%3A+Tajemstv%C3%AD+zak%C3%A1zan%C3%A9ho+lesa+%28English+friendly%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Wildwood: Tajemství zakázaného lesa (English friendly)'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "wirbel",
       "title_cz": "Wirbel",
       "title_en": "Wirbel",
@@ -7807,53 +7759,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-19T10:27:54+00:00"
-    },
-    {
-      "film_id": "zivot je krasny 1946",
-      "title_cz": "Život je krásný (1946)",
-      "title_en": "It's a Wonderful Life",
-      "original_title": "It's a Wonderful Life",
-      "year": 1946,
-      "synopsis": "Na počátku příběhu slyšíme modlitby za muže jménem George Bailey (James Stewart), který chce v předvečer Štědrého dne z vlastní vůle ukončit život. Protože se za něj modlí mnoho lidí, nebeské síly je vyslyší a chystají se na Zem vyslat svého zástupce Clarence, který se, aby mohl pomoci, musí seznámit s celým Georgeovým životem. Společně s ním divák sleduje nejdůležitější okamžiky v životě dobráckého chlapce/muže, jehož dospělý život nenaplňovalo téměř nic jiného, než pomáhání svým blízkým a obyvatelům malého městečka Bedford Falls. Hlavní zápornou postavou je potom zahořklý, pouze po majetku toužící podnikatel Henry F. Potter (Lionel Barrymore). Georgeovu životní lásku Mary Hatch výborně ztvárnila krásná Donna Reed. Život je krásný je odpovědí režiséra Franka Capry na noirové snímky ze čtyřicátých let. Ve své (poválečné) době nebyl film přijat příliš dobře, americkou vánoční klasikou se stal až v průběhu let. Nutno říct, že zcela zaslouženě.",
-      "synopsis_language": "cs",
-      "runtime_min": 130,
-      "genres": [
-        "Drama",
-        "Rodinný",
-        "Fantasy"
-      ],
-      "director": [
-        "Frank Capra"
-      ],
-      "screenwriter": [
-        "Frances Goodrich",
-        "Frank Capra",
-        "Albert Hackett"
-      ],
-      "cast": [
-        "James Stewart",
-        "Donna Reed",
-        "Lionel Barrymore",
-        "Thomas Mitchell",
-        "Henry Travers",
-        "Beulah Bondi",
-        "Frank Faylen",
-        "Ward Bond"
-      ],
-      "production_company": [
-        "Liberty Films"
-      ],
-      "poster_path": "/bSqt9rhDZx1Q7UZ86dBPKdNomp2.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-      "trailer_youtube_key": "iLR3gZrU2Xo",
-      "age_rating": "PG (US)",
-      "tmdb_id": 1585,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=%C5%BDivot+je+kr%C3%A1sn%C3%BD+%281946%29+1946",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.00, title 1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-19T10:27:55+00:00"
     },
     {
       "film_id": "ztratili jsme stalina",

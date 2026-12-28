@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:35:43+00:00",
+  "generated_at": "2026-12-28T13:53:47+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "premieres": [
     {
@@ -2843,6 +2843,94 @@
       "match_score": 1.0,
       "resolved_at": "2026-12-14T21:58:08+00:00",
       "release_date": "2027-05-13"
+    },
+    {
+      "film_id": "kralovsky balet labuti jezero",
+      "title_cz": "Královský balet: Labutí jezero",
+      "title_en": "The Royal Ballet: Swan Lake",
+      "original_title": "The Royal Ballet: Swan Lake",
+      "year": 2027,
+      "synopsis": "Princezna Odetta je spoutána kletbou, zlý čaroděj Von Rothbart ji proměnil v labuť. Kouzlo může zlomit pouze slib věčné lásky. Když ji potká princ Siegfried, je okamžitě uchvácen její křehkou krásou a slíbí, že ji osvobodí. Von Rothbart ale osnuje intriky, aby plány milenců zmařil.  Inscenace Liama Scarletta pro Královský balet spojuje velkolepou Čajkovského partituru s malebnou scénografií Johna Macfarlanea, čímž vytváří nesmrtelnou baletní podívanou o lásce, zradě a odpuštění.",
+      "synopsis_language": "cs",
+      "runtime_min": 205,
+      "genres": [
+        "Hudební",
+        "Drama",
+        "Romantický"
+      ],
+      "director": [],
+      "screenwriter": [],
+      "cast": [
+        "Fumi Kaneko",
+        "Vadim Muntagirov",
+        "Artists of the Royal Ballet",
+        "Darcey Bussell",
+        "Petroc Trelawny",
+        "Koen Kessels",
+        "Orchestra of the Royal Opera House"
+      ],
+      "production_company": [
+        "Royal Opera House"
+      ],
+      "poster_path": "/utJmzJIHMmXdqaXyGQJIieyDQKH.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/aq5F71VSjJwrvZwt5uhwD8xGwKF.jpg",
+      "trailer_youtube_key": "AGiz527A6Vo",
+      "age_rating": "",
+      "tmdb_id": 1702782,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Kr%C3%A1lovsk%C3%BD+balet%3A+Labut%C3%AD+jezero+2027",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-28T13:53:46+00:00",
+      "release_date": "2027-05-25"
+    },
+    {
+      "film_id": "star wars starfighter",
+      "title_cz": "Star Wars: Starfighter",
+      "title_en": "Star Wars: Starfighter",
+      "original_title": "Star Wars: Starfighter",
+      "year": 2027,
+      "synopsis": "When cynical rogue Kade Auberon is confronted by his mysterious past, he is hurled into a dangerous adventure across the galaxy that puts him on a crash course with destiny.",
+      "synopsis_language": "en",
+      "runtime_min": null,
+      "genres": [
+        "Vědeckofantastický",
+        "Dobrodružný",
+        "Akční"
+      ],
+      "director": [
+        "Shawn Levy"
+      ],
+      "screenwriter": [
+        "Jonathan Tropper"
+      ],
+      "cast": [
+        "Ryan Gosling",
+        "Flynn Gray",
+        "Mia Goth",
+        "Matt Smith",
+        "Aaron Pierre",
+        "Jamael Westman",
+        "Daniel Ings",
+        "Amy Adams"
+      ],
+      "production_company": [
+        "Lucasfilm Ltd.",
+        "21 Laps Entertainment"
+      ],
+      "poster_path": "/rUK3Q0MvGoUHmqh2ARsmyEWJGZZ.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/oVjiUAsIQ4WZ9W6p7ElnXneoho3.jpg",
+      "trailer_youtube_key": "-2--8j4JRcI",
+      "age_rating": "",
+      "tmdb_id": 1417668,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Star+Wars%3A+Starfighter+2027",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-28T13:53:47+00:00",
+      "release_date": "2027-05-27"
     }
   ]
 }
