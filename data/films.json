@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T13:53:45+00:00",
+  "generated_at": "2026-12-29T13:20:18+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -2629,6 +2629,41 @@
       "resolved_at": "2026-12-26T11:26:16+00:00"
     },
     {
+      "film_id": "indes galantes",
+      "title_cz": "Indes galantes",
+      "title_en": "Gallant Indies",
+      "original_title": "Indes galantes",
+      "year": 2021,
+      "synopsis": "Stéphane Lissner, director of the Paris Opera, entrusts the staging of the opera-ballet Les Indes galantes to the visual artist Clément Cogitore.  Based on the experience of his short film Les Indes galantes, the artist updates Jean-Philippe Rameau's baroque masterpiece (1735) by bringing together lyric song and urban dance.  The choreography is entrusted to Bintou Dembélé who supervises dancers from krump, popping, voguing or even experimental hip hop.  From rehearsals to the Premiere, Philippe Béziat films the meeting of urban dancers with the lyric institution and invites the spectator to share a human and artistic experience.",
+      "synopsis_language": "en",
+      "runtime_min": 108,
+      "genres": [
+        "Dokumentární",
+        "Hudební"
+      ],
+      "director": [
+        "Philippe Béziat"
+      ],
+      "screenwriter": [],
+      "cast": [
+        "Clément Cogitore"
+      ],
+      "production_company": [
+        "Les Films Pelléas"
+      ],
+      "poster_path": "/uX4eGQ2gLdpVn7bqwk0Jwb2Ki5G.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "/hN6gDwBDWStnK78cD7jOtYkWeWa.jpg",
+      "trailer_youtube_key": "vk4yHOTJxhY",
+      "age_rating": "",
+      "tmdb_id": 722282,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Indes+galantes+2021",
+      "resolved": true,
+      "match_reason": "title match, unverified (1.00)",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-29T13:20:18+00:00"
+    },
+    {
       "film_id": "iron boy",
       "title_cz": "Iron Boy",
       "title_en": "",
@@ -4759,50 +4794,6 @@
       "resolved_at": "2026-08-05T22:28:25+02:00"
     },
     {
-      "film_id": "omylem jsem napsala knihu",
-      "title_cz": "Omylem jsem napsala knihu",
-      "title_en": "I Accidentally Wrote a Book",
-      "original_title": "Véletlenül írtam egy könyvet",
-      "year": 2025,
-      "synopsis": "Nina loves to make up stories, she wants to become a writer. Though she has her creative talent from her filmmaker father, there’s just one problem: Her clumsy magician brother Junior is bored of her stories. And since her mother died early, it’s difficult for Nina when a new love comes into her dad’s life. With the guidance of a bohemian writer next door, Nina uses writing to process the loss of her mother and open her heart to a new family member and first love. And suddenly, Nina realizes, her life is becoming a novel!",
-      "synopsis_language": "en",
-      "runtime_min": 98,
-      "genres": [
-        "Rodinný"
-      ],
-      "director": [
-        "Nóra Lakos"
-      ],
-      "screenwriter": [
-        "Nóra Lakos"
-      ],
-      "cast": [
-        "Villő Demeter",
-        "László Mátray",
-        "Vivien Rujder",
-        "Kati Zsurzs",
-        "Bonca Hárs",
-        "Réka Tenki",
-        "Rozi Lovas",
-        "Zoltán Mucsi"
-      ],
-      "production_company": [
-        "Juno11 Pictures",
-        "BIND"
-      ],
-      "poster_path": "/fFya2L7H7XK333IISu1Ds8BFFWd.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/6a3B40De7ZEfiQoQgbdveNSssRd.jpg",
-      "trailer_youtube_key": "suqQOjGG_eU",
-      "age_rating": "",
-      "tmdb_id": 1142501,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Omylem+jsem+napsala+knihu+2025",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-14T21:58:02+00:00"
-    },
-    {
       "film_id": "opusteny",
       "title_cz": "Opuštěný",
       "title_en": "Forsaken",
@@ -4898,54 +4889,6 @@
       "match_reason": "verified against director/runtime (1.05, title 1.00)",
       "match_score": 1.05,
       "resolved_at": "2026-12-18T10:56:40+00:00"
-    },
-    {
-      "film_id": "osviceni",
-      "title_cz": "Osvícení",
-      "title_en": "The Shining",
-      "original_title": "The Shining",
-      "year": 1980,
-      "synopsis": "Neúspěšný spisovatel Jack Torrance přijme práci správce v luxusním horském hotelu Overlook, který je přes zimu zcela odříznutý od světa. Pro muže je to vítaná příležitost najít klid na práci. Jenže od první chvíle se zdá být něco v nepořádku...",
-      "synopsis_language": "cs",
-      "runtime_min": 144,
-      "genres": [
-        "Horor",
-        "Thriller"
-      ],
-      "director": [
-        "Stanley Kubrick"
-      ],
-      "screenwriter": [
-        "Diane Johnson",
-        "Stanley Kubrick"
-      ],
-      "cast": [
-        "Jack Nicholson",
-        "Shelley Duvall",
-        "Danny Lloyd",
-        "Scatman Crothers",
-        "Barry Nelson",
-        "Philip Stone",
-        "Joe Turkel",
-        "Anne Jackson"
-      ],
-      "production_company": [
-        "Warner Bros. Pictures",
-        "Peregrine",
-        "Hawk Films",
-        "The Producer Circle Co."
-      ],
-      "poster_path": "/9PtPnOJSH6pewElRlJPGqC5Gd3W.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
-      "trailer_youtube_key": "jAE7dNurHR4",
-      "age_rating": "R (US)",
-      "tmdb_id": 694,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Osv%C3%ADcen%C3%AD+1980",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-19T10:27:50+00:00"
     },
     {
       "film_id": "otec matka sestra bratr",
@@ -5928,31 +5871,6 @@
       "match_reason": "verified against director/runtime (1.00, title 1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-10-02T10:53:22+00:00"
-    },
-    {
-      "film_id": "primetime english friendly",
-      "title_cz": "Primetime (English friendly)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Primetime+%28English+friendly%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Primetime (English friendly)'",
-      "match_score": 0.0
     },
     {
       "film_id": "priprav sve srdce",
