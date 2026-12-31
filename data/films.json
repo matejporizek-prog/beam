@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:34:40+00:00",
+  "generated_at": "2026-12-31T12:52:42+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "films": [
     {
@@ -178,31 +178,6 @@
       "match_reason": "verified against director/runtime (1.05, title 1.00)",
       "match_score": 1.05,
       "resolved_at": "2026-12-07T16:38:38+00:00"
-    },
-    {
-      "film_id": "angry birds ve filmu 3 english friendly",
-      "title_cz": "Angry Birds ve filmu 3 (English friendly)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Angry+Birds+ve+filmu+3+%28English+friendly%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Angry Birds ve filmu 3 (English friendly)'",
-      "match_score": 0.0
     },
     {
       "film_id": "arco",
@@ -498,31 +473,6 @@
       "resolved_at": "2026-10-03T10:12:42+00:00"
     },
     {
-      "film_id": "avengers doomsday dabing atmos iv",
-      "title_cz": "Avengers: Doomsday DABING ATMOS IV",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Avengers%3A+Doomsday+DABING+ATMOS+IV",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Avengers: Doomsday DABING ATMOS IV'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "avengers doomsday dabing iv",
       "title_cz": "Avengers: Doomsday DABING IV",
       "title_en": "",
@@ -545,6 +495,31 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=Avengers%3A+Doomsday+DABING+IV",
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Avengers: Doomsday DABING IV'",
+      "match_score": 0.0
+    },
+    {
+      "film_id": "avengers doomsday dabing tdl iv",
+      "title_cz": "Avengers: Doomsday DABING TDL IV",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Avengers%3A+Doomsday+DABING+TDL+IV",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Avengers: Doomsday DABING TDL IV'",
       "match_score": 0.0
     },
     {
@@ -573,6 +548,31 @@
       "match_score": 0.0
     },
     {
+      "film_id": "avengers doomsday titulky atmos iv",
+      "title_cz": "Avengers: Doomsday TITULKY ATMOS IV",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Avengers%3A+Doomsday+TITULKY+ATMOS+IV",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Avengers: Doomsday TITULKY ATMOS IV'",
+      "match_score": 0.0
+    },
+    {
       "film_id": "avengers doomsday titulky iv",
       "title_cz": "Avengers: Doomsday TITULKY IV",
       "title_en": "",
@@ -595,31 +595,6 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=Avengers%3A+Doomsday+TITULKY+IV",
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Avengers: Doomsday TITULKY IV'",
-      "match_score": 0.0
-    },
-    {
-      "film_id": "avengers doomsday titulky tdl iv",
-      "title_cz": "Avengers: Doomsday TITULKY TDL IV",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Avengers%3A+Doomsday+TITULKY+TDL+IV",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Avengers: Doomsday TITULKY TDL IV'",
       "match_score": 0.0
     },
     {
@@ -1238,54 +1213,6 @@
       "resolved_at": "2026-12-26T11:26:14+00:00"
     },
     {
-      "film_id": "comedie francaise",
-      "title_cz": "Comédie-Française",
-      "title_en": "Comédie-Française",
-      "original_title": "De la Comédie-Française",
-      "year": 2026,
-      "synopsis": "At the Comédie-Française, there is one golden rule: the play is never canceled. Unfortunately for Nina, everything else is—just three hours before the premiere of her first staging. An actor is stuck on a train, tensions explode, equipment breaks down, egos clash, and panic sets in. With no way out and time slipping away, Nina must hold the show together at all costs. Will she make it until the curtain rises?",
-      "synopsis_language": "en",
-      "runtime_min": 75,
-      "genres": [
-        "Komedie"
-      ],
-      "director": [
-        "Bertrand Usclat",
-        "Martin Darondeau"
-      ],
-      "screenwriter": [
-        "Bertrand Usclat",
-        "Martin Darondeau",
-        "Clémence Dargent",
-        "Pauline Clément"
-      ],
-      "cast": [
-        "Pauline Clément",
-        "Laurent Stocker",
-        "Julien Frison",
-        "Marina Hands",
-        "Adeline D'Hermy",
-        "Danièle Lebrun",
-        "Sefa Yeboah",
-        "Christian Hecq"
-      ],
-      "production_company": [
-        "Atelier de Production",
-        "Zinc"
-      ],
-      "poster_path": "/3ykToOKrgIlKBOkxpRscXNAkzET.jpg",
-      "poster_fallback_url": "https://www.kinolucerna.cz/uploads/images/movies/2026/10/03/142330434c56cb43988458da0e8d2f7f.jpg",
-      "backdrop_path": "/5ikboX1fj7GVjVpgcdkR4E6j16A.jpg",
-      "trailer_youtube_key": "vYSoVcuFxNg",
-      "age_rating": "12+",
-      "tmdb_id": 1496491,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Com%C3%A9die-Fran%C3%A7aise+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.15, title 1.00)",
-      "match_score": 1.15,
-      "resolved_at": "2026-11-13T12:51:52+00:00"
-    },
-    {
       "film_id": "dance club",
       "title_cz": "Dance Club",
       "title_en": "The Dance Club",
@@ -1659,36 +1586,6 @@
       "resolved_at": "2026-12-17T11:27:05+00:00"
     },
     {
-      "film_id": "doktor na tripu",
-      "title_cz": "Doktor na tripu",
-      "title_en": "Doktor na tripu",
-      "original_title": "Doktor na tripu",
-      "year": 2025,
-      "synopsis": "Každý čtvrtý člověk si během života projde nějakou formou duševního onemocnění. Deprese, úzkosti a další psychické potíže nejsou pouze individuálními problémy – jsou odrazem stresujícího a rychle se měnícího tempa moderní společnosti. Tibor, Richard a Lucie se dlouhé roky potýkají s depresí. Jejich cesta byla plná frustrace a beznaděje. Podobně jako tisícům dalších pacientů jim tradiční antidepresiva nepřinesla žádnou úlevu. Když už se zdálo, že možnost změny není, objevila se nová naděje: přelomový výzkum pod vedením MUDr. Tomáše Páleníčka a mezinárodního vědeckého týmu. Jejich cíl je ambiciózní: zjistit, zda psychedelické látky mohou přinést skutečnou změnu v životech lidí s depresí a otevřít dveře novým alternativním metodám léčby. Výsledky z laboratoří se vydávají ověřit do srdce amazonského pralesa. Zkušenosti tamějších původních obyvatel mohou v jejich bádání představovat zásadní průlom.",
-      "synopsis_language": "cs",
-      "runtime_min": 84,
-      "genres": [
-        "Dokumentární"
-      ],
-      "director": [
-        "David Čálek"
-      ],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "/bg5FpwOk960iAOR4GieAnJ7wk1I.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "12+",
-      "tmdb_id": 1481648,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Doktor+na+tripu+2025",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-08T16:12:47+00:00"
-    },
-    {
       "film_id": "donnie darko",
       "title_cz": "Donnie Darko",
       "title_en": "Donnie Darko",
@@ -1734,51 +1631,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-07T16:38:40+00:00"
-    },
-    {
-      "film_id": "dovzenko prvni pohled",
-      "title_cz": "Dovženko. První pohled",
-      "title_en": "Dovzhenko. First Sight",
-      "original_title": "Довженко. Перший погляд",
-      "year": 2026,
-      "synopsis": "Ukrainian Odesa, 1926: a city recovering from the war, a city where jazz sounds and cinema is born. Young artist Sashko Dovzhenko seeks freedom in art - and stumbles upon a system that does not forgive dreams. His first film may be his last. And he does not yet know that soon his name will be known to the whole world.",
-      "synopsis_language": "en",
-      "runtime_min": null,
-      "genres": [
-        "Historický",
-        "Thriller",
-        "Dobrodružný"
-      ],
-      "director": [
-        "Kostiantyn Konovalov"
-      ],
-      "screenwriter": [
-        "Kostiantyn Konovalov",
-        "Serhiy Trymbach"
-      ],
-      "cast": [
-        "Hryhorii Baklanov",
-        "Maksym Samchyk",
-        "Polina Vasylyna",
-        "Bohdan Beniuk",
-        "Roman Yasynovskyi",
-        "Vadym Makhomed"
-      ],
-      "production_company": [
-        "Odesa Film Studio",
-        "Artbox"
-      ],
-      "poster_path": "/4QSTIKVtgDJEYIuesAENSKMDT14.jpg",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/0664S2SX1.jpg",
-      "backdrop_path": "/3Y0nJgdInp3nWJpJ00jCjDwXwS8.jpg",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": 1483101,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Dov%C5%BEenko.+Prvn%C3%AD+pohled+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.00, title 1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-01T23:27:27+00:00"
     },
     {
       "film_id": "duna cast treti",
@@ -2717,54 +2569,6 @@
       "resolved_at": "2026-12-26T11:26:18+00:00"
     },
     {
-      "film_id": "jeji soukrome peklo",
-      "title_cz": "Její soukromé peklo",
-      "title_en": "Her Private Hell",
-      "original_title": "Her Private Hell",
-      "year": 2026,
-      "synopsis": "Když tajemná mlha zahalí futuristickou metropoli a vypustí smrtící a nepolapitelnou bytost, mladá žena sužovaná problémy se vydává hledat svého otce. Její pátrání se protne s osudem amerického vojáka, který se vydal na strastiplnou odyseu, aby zachránil svou dceru z pekla.",
-      "synopsis_language": "cs",
-      "runtime_min": 109,
-      "genres": [
-        "Horor",
-        "Thriller",
-        "Vědeckofantastický"
-      ],
-      "director": [
-        "Nicolas Winding Refn"
-      ],
-      "screenwriter": [
-        "Nicolas Winding Refn",
-        "Esti Giordani"
-      ],
-      "cast": [
-        "Sophie Thatcher",
-        "Charles Melton",
-        "Havana Rose Liu",
-        "Kristine Froseth",
-        "Shioli Kutsuna",
-        "Aoi Yamada",
-        "Dougray Scott",
-        "Diego Calva"
-      ],
-      "production_company": [
-        "NEON",
-        "byNWR",
-        "Pillow"
-      ],
-      "poster_path": "/kiFacg75KVjy0AM3S4QmbPas8zL.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/hS4FcOM5y71FurkBQgDLTBxmWZh.jpg",
-      "trailer_youtube_key": "C7E-0t1TfzM",
-      "age_rating": "15+",
-      "tmdb_id": 1469342,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Jej%C3%AD+soukrom%C3%A9+peklo+2026",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-08T16:12:49+00:00"
-    },
-    {
       "film_id": "jeste nejsem kym chci byt",
       "title_cz": "Ještě nejsem, kým chci být",
       "title_en": "I'm Not Everything I Want to Be",
@@ -2999,31 +2803,6 @@
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Kdyby se holubi proměnili ve zlato (English friendly)'",
       "match_score": 0.0
-    },
-    {
-      "film_id": "king",
-      "title_cz": "KING",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "https://www.cinemacity.cz/xmedia-cw/repo/feats/posters/0118S3SX1.jpg",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=KING",
-      "resolved": false,
-      "match_reason": "best candidate 'King Kong' only scored 0.63",
-      "match_score": 0.63
     },
     {
       "film_id": "kluci to vidi jinak nez holky",
@@ -4216,57 +3995,6 @@
       "resolved_at": "2026-12-26T11:26:22+00:00"
     },
     {
-      "film_id": "nebe nad berlinem",
-      "title_cz": "Nebe nad Berlínem",
-      "title_en": "Wings of Desire",
-      "original_title": "Der Himmel über Berlin",
-      "year": 1987,
-      "synopsis": "Nebe nad Berlínem je německý dramatický film režiséra Wima Wenderse z roku 1987. Děj filmu se odehrává v Berlíně a vypráví příběh dvou andělů Damiela a Cassiela a cirkusové artistky Marion.",
-      "synopsis_language": "cs",
-      "runtime_min": 127,
-      "genres": [
-        "Drama",
-        "Fantasy",
-        "Romantický"
-      ],
-      "director": [
-        "Wim Wenders"
-      ],
-      "screenwriter": [
-        "Peter Handke",
-        "Richard Reitinger",
-        "Wim Wenders",
-        "Bernard Eisenschitz"
-      ],
-      "cast": [
-        "Bruno Ganz",
-        "Solveig Dommartin",
-        "Otto Sander",
-        "Curt Bois",
-        "Peter Falk",
-        "Hans Martin Stier",
-        "Elmar Wilms",
-        "Sigurd Rachman"
-      ],
-      "production_company": [
-        "Road Movies",
-        "Argos films",
-        "WDR",
-        "Wim Wenders Stiftung"
-      ],
-      "poster_path": "/xgPuxj2BHLQ4tPyLwsBr1Jk3sBr.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/7TlGXrB4WQ3wbpOCUQnBXseCuOl.jpg",
-      "trailer_youtube_key": "0iAzYofuItM",
-      "age_rating": "U",
-      "tmdb_id": 144,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Nebe+nad+Berl%C3%ADnem+1987",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-19T10:27:49+00:00"
-    },
-    {
       "film_id": "neco jako rodina",
       "title_cz": "Něco jako rodina",
       "title_en": "Něco jako rodina",
@@ -4821,31 +4549,6 @@
       "resolved_at": "2026-12-05T14:00:57+00:00"
     },
     {
-      "film_id": "papirovy tygr english friendly",
-      "title_cz": "Papírový tygr (English friendly)",
-      "title_en": "",
-      "original_title": "",
-      "year": null,
-      "synopsis": "",
-      "synopsis_language": "",
-      "runtime_min": null,
-      "genres": [],
-      "director": [],
-      "screenwriter": [],
-      "cast": [],
-      "production_company": [],
-      "poster_path": "",
-      "poster_fallback_url": "",
-      "backdrop_path": "",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": null,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Pap%C3%ADrov%C3%BD+tygr+%28English+friendly%29",
-      "resolved": false,
-      "match_reason": "TMDb returned no results for 'Papírový tygr (English friendly)'",
-      "match_score": 0.0
-    },
-    {
       "film_id": "par parmenu",
       "title_cz": "Pár Pařmenů",
       "title_en": "",
@@ -4927,51 +4630,6 @@
       "match_reason": "verified against director/runtime (1.11, title 0.96)",
       "match_score": 1.112,
       "resolved_at": "2026-11-10T13:14:51+00:00"
-    },
-    {
-      "film_id": "pet svestek",
-      "title_cz": "Pět švestek",
-      "title_en": "What a Way To Go",
-      "original_title": "Pět švestek",
-      "year": 2026,
-      "synopsis": "Věra žije sama a už ji v životě zdánlivě nic nečeká. Zasteskne se jí po době, kdy bývala  opravdu šťastná – když jezdila s přáteli na moře. Ze staré party však zbyly jen trosky a není  jisté, zda takové dobrodružství vůbec zvládnou. Přesto zatouží ještě jednou společně vyplout  na otevřené moře vstříc idylickým zátokám a západům slunce. Netuší, že největším  ohrožením jejich výpravy nebude moře, ani staré křivdy, které během cesty vyplují napovrch,  ale vlastní děti, které nemají pro bláznivý výlet starých rodičů pochopení.",
-      "synopsis_language": "cs",
-      "runtime_min": 100,
-      "genres": [
-        "Komedie"
-      ],
-      "director": [
-        "Jan Svěrák"
-      ],
-      "screenwriter": [
-        "Jan Svěrák"
-      ],
-      "cast": [
-        "Lenka Termerová",
-        "Oldřich Kaiser",
-        "Jan Vlasák",
-        "Dana Syslová",
-        "Petr Kostka",
-        "Petra Špalková",
-        "Petr Lněnička",
-        "Judit Pecháček"
-      ],
-      "production_company": [
-        "Biograf Jan Svěrák",
-        "Portobello Pictures",
-        "prima+"
-      ],
-      "poster_path": "/9WzSp58KeedU8NHcAcJkqYNYnuv.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/oPn4zwOQQYGaddNfoUAqdkc7Gvm.jpg",
-      "trailer_youtube_key": "Kmjyl3BhWM0",
-      "age_rating": "U",
-      "tmdb_id": 1678214,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C4%9Bt+%C5%A1vestek+2026",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-19T10:27:50+00:00"
     },
     {
       "film_id": "pitoma priroda",
@@ -5361,6 +5019,31 @@
       "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99edpremi%C3%A9ra%3A+Club+Kid",
       "resolved": false,
       "match_reason": "TMDb returned no results for 'Předpremiéra: Club Kid'",
+      "match_score": 0.0
+    },
+    {
+      "film_id": "predpremiera club kid english friendly",
+      "title_cz": "Předpremiéra: Club Kid (English Friendly)",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=P%C5%99edpremi%C3%A9ra%3A+Club+Kid+%28English+Friendly%29",
+      "resolved": false,
+      "match_reason": "TMDb returned no results for 'Předpremiéra: Club Kid (English Friendly)'",
       "match_score": 0.0
     },
     {
@@ -5774,6 +5457,31 @@
       "resolved_at": "2026-11-03T12:36:55+00:00"
     },
     {
+      "film_id": "scandi",
+      "title_cz": "SCANDI | Árru",
+      "title_en": "",
+      "original_title": "",
+      "year": null,
+      "synopsis": "",
+      "synopsis_language": "",
+      "runtime_min": null,
+      "genres": [],
+      "director": [],
+      "screenwriter": [],
+      "cast": [],
+      "production_company": [],
+      "poster_path": "",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": null,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=SCANDI+%7C+%C3%81rru",
+      "resolved": false,
+      "match_reason": "no candidate scored above 0.75",
+      "match_score": 0.545
+    },
+    {
       "film_id": "sepot lesa",
       "title_cz": "Šepot lesa",
       "title_en": "Whispering Forest",
@@ -5997,55 +5705,6 @@
       "match_score": 0.0
     },
     {
-      "film_id": "sv mikulas a ztraceny dopis",
-      "title_cz": "Sv. Mikuláš a ztracený dopis",
-      "title_en": "A December Tale 2: The Lost Letter",
-      "original_title": "S Миколай та загублений лист",
-      "year": 2026,
-      "synopsis": "Whilst preparing for yet another round of spreading holiday cheer, saint Nicholas discovers an unopened letter that had been sent to him by a young boy named Borys 30 years ago. Now the latter is a sucssesful businessman who had lost the abbility to see the joys and whimsy of life after being severly beaten down by the world around him. The legendary giftgiver enters a race against time to help the broken man regain his childlike wonder, or else one will forever loose the abbility to feel joy and the other, his magical powers.",
-      "synopsis_language": "en",
-      "runtime_min": null,
-      "genres": [
-        "Rodinný",
-        "Komedie",
-        "Drama",
-        "Dobrodružný",
-        "Romantický",
-        "Fantasy"
-      ],
-      "director": [
-        "Oleksandr Kirienko"
-      ],
-      "screenwriter": [
-        "В’ячеслав Островцев",
-        "Oleksandr Brahin"
-      ],
-      "cast": [
-        "Viktor Zhdanov",
-        "Artemii Yehorov",
-        "Олександр Швець",
-        "Tetiana Malkova",
-        "Iryna Kudashova",
-        "Ivan Blindar",
-        "Iryna Soponaru",
-        "Mykhailo Kukuyuk"
-      ],
-      "production_company": [
-        "Big Hand Films"
-      ],
-      "poster_path": "/a38CR1ZdxVLvXyPyIkKzB6zuJYR.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/kgPx7q2buMBgxAXCdrIrrZwxlfp.jpg",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": 1658835,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Sv.+Mikul%C3%A1%C5%A1+a+ztracen%C3%BD+dopis+2026",
-      "resolved": true,
-      "match_reason": "verified against director/runtime (1.00, title 1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-03T04:35:44+00:00"
-    },
-    {
       "film_id": "tady vary 5",
       "title_cz": "TADY VARY 5 | Artificial",
       "title_en": "",
@@ -6233,53 +5892,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-26T11:26:26+00:00"
-    },
-    {
-      "film_id": "ukradena vzducholod",
-      "title_cz": "Ukradená vzducholoď",
-      "title_en": "The Stolen Airship",
-      "original_title": "Ukradená vzducholoď",
-      "year": 1967,
-      "synopsis": "Pět pražských kluků se na Jubilejní výstavě roku 1891 schází na pražském Výstavišti, kde vidí fantastický zázrak řiditelnou vzducholoď podnikatele Findejse. Kvůli reklamě nabízí chlapcům let zdarma, ale když se hlásí platící zájemci, chce je vyhnat. Kluci se nedají ze vzducholodi vypudit a najednou se ocitají nad městem. Ovšem vzducholoď řiditelná není!",
-      "synopsis_language": "cs",
-      "runtime_min": 88,
-      "genres": [
-        "Dobrodružný",
-        "Vědeckofantastický",
-        "Animovaný"
-      ],
-      "director": [
-        "Karel Zeman"
-      ],
-      "screenwriter": [
-        "Radovan Krátký",
-        "Karel Zeman"
-      ],
-      "cast": [
-        "Michal Pospíšil",
-        "Hanuš Bor",
-        "Jan Čížek",
-        "Josef Stráník",
-        "Jan Malát",
-        "Jitka Zelenohorská",
-        "Čestmír Řanda",
-        "Stanislav Šimek"
-      ],
-      "production_company": [
-        "Filmové studio Barrandov",
-        "Filmové studio Gottwaldov"
-      ],
-      "poster_path": "/wXdUdZmIG4j903O4Q94GaaD0Ss.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/1ZImvLT963I33DiXepfrGectO2C.jpg",
-      "trailer_youtube_key": "CL88C96qNuY",
-      "age_rating": "",
-      "tmdb_id": 71504,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Ukraden%C3%A1+vzducholo%C4%8F+1967",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-08T16:13:00+00:00"
     },
     {
       "film_id": "unos prezidenta",
@@ -7132,50 +6744,6 @@
       "match_reason": "title match, unverified (1.00)",
       "match_score": 1.0,
       "resolved_at": "2026-12-26T11:26:31+00:00"
-    },
-    {
-      "film_id": "zeme odkud prichazim",
-      "title_cz": "Země, odkud přicházím",
-      "title_en": "The Country I Come From",
-      "original_title": "Le pays d'où je viens",
-      "year": 1956,
-      "synopsis": "Francouzský barevný film vynikajícího režiséra Marcela Carného, který zde vytvořil poetický vánoční příběh v němž se realita všedního života prolíná s motivy téměř pohádkovými. Mladý příslušník šlechtického rodu Percevalů je nespokojen s prostředím a životem k němuž ho jeho původ zavazuje. Pronásledován pochopy strýce Ludvíka, se dostane na svém útěku právě na Štědrý večer do městečka Saint Parfait. Ke svému úžasu zjistí, že je dokonalým dvojníkem místního hudebníka Juliena Barera, který miluje krásnou číšnici Marinettu, ale je příliš nesmělý a neodvažuje se jí vyznat lásku. Perceval se rozhodne zasáhnout. Jako Barerův dvojník vyvolá v městečku mnohé zmatky, ale nakonec se mu podaří zajistit štěstí mladého párku. Poté stejně tajemně, jako se zjevil, opět zmizí, zanechávaje po sobě nejistotu, byl-li skutečností nebo pouhým přeludem Štědrovečerní fantasie.",
-      "synopsis_language": "cs",
-      "runtime_min": 94,
-      "genres": [
-        "Fantasy",
-        "Komedie"
-      ],
-      "director": [
-        "Marcel Carné"
-      ],
-      "screenwriter": [
-        "Jacques Emmanuel",
-        "Marcel Achard",
-        "Marcel Carné"
-      ],
-      "cast": [
-        "Gilbert Bécaud",
-        "Françoise Arnoul",
-        "Jean Toulout",
-        "Claude Brasseur",
-        "André Gabriello",
-        "Marcel Bozzuffi",
-        "Jacques Dhéry",
-        "Camille Guérini"
-      ],
-      "production_company": [],
-      "poster_path": "/avEtC8uqIMQGUZYStsJ6c4RiJVp.jpg",
-      "poster_fallback_url": "",
-      "backdrop_path": "/aad0vbfiAcN6xt10x8RNi4QR7ot.jpg",
-      "trailer_youtube_key": "",
-      "age_rating": "",
-      "tmdb_id": 147402,
-      "csfd_url": "https://www.csfd.cz/hledat/?q=Zem%C4%9B%2C+odkud+p%C5%99ich%C3%A1z%C3%ADm+1956",
-      "resolved": true,
-      "match_reason": "title match, unverified (1.00)",
-      "match_score": 1.0,
-      "resolved_at": "2026-12-19T10:27:54+00:00"
     },
     {
       "film_id": "ztratili jsme stalina",

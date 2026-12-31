@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:34:42+00:00",
+  "generated_at": "2026-12-31T12:52:44+00:00",
   "attribution": "This product uses the TMDb API but is not endorsed or certified by TMDb.",
   "premieres": [
     {
@@ -1630,6 +1630,48 @@
       "match_score": 1.0,
       "resolved_at": "2026-12-03T04:35:47+00:00",
       "release_date": "2027-02-04"
+    },
+    {
+      "film_id": "bestie",
+      "title_cz": "Bestie",
+      "title_en": "The Beast",
+      "original_title": "Beštia",
+      "year": 2027,
+      "synopsis": "Když bylo po vyhlášení amnestie v roce 1990 propuštěno mnoho nebezpečných zločinců, byl začínajícímu bratislavskému detektivovi Richardu Krauzovi přidělen případ, jaký Slovensko dosud nezažilo – sériového vraha žen, jehož krvavá stopa se táhla přes půl Evropy a kterého žádné běžně používané metody nedokázaly odhalit. Pomohla jim revoluční inovace – analýza DNA.",
+      "synopsis_language": "cs",
+      "runtime_min": null,
+      "genres": [
+        "Krimi",
+        "Thriller"
+      ],
+      "director": [
+        "Peter Bebjak"
+      ],
+      "screenwriter": [],
+      "cast": [
+        "Tomáš Maštalír",
+        "Martin Klinčúch",
+        "Alexander Bárta",
+        "Michal Kubovčík",
+        "Ján Jackuliak",
+        "Patrik Holekši"
+      ],
+      "production_company": [
+        "Continental Film",
+        "DNA Production"
+      ],
+      "poster_path": "/pSpo6m8Q4jypqk3IvcdOfV1IJjd.jpg",
+      "poster_fallback_url": "",
+      "backdrop_path": "",
+      "trailer_youtube_key": "",
+      "age_rating": "",
+      "tmdb_id": 1759099,
+      "csfd_url": "https://www.csfd.cz/hledat/?q=Bestie+2027",
+      "resolved": true,
+      "match_reason": "TMDb discover: upcoming CZ theatrical release",
+      "match_score": 1.0,
+      "resolved_at": "2026-12-31T12:52:44+00:00",
+      "release_date": "2027-02-11"
     },
     {
       "film_id": "bobule a bobulky",
